@@ -1,8 +1,8 @@
 {
   "status": "usable",
-  "rows": 4497,
-  "races": 656,
-  "winners": 416,
+  "rows": 4524,
+  "races": 659,
+  "winners": 419,
   "date_min": "2026-08-22",
   "date_max": "2026-09-20",
   "feature_missing_rate": {
