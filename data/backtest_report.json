@@ -1,160 +1,166 @@
 {
-  "data_rows": 7145,
-  "evaluated_races_heuristic": 424,
+  "data_rows": 7231,
+  "evaluated_races_heuristic": 428,
   "heuristic": {
-    "races": 424,
-    "top1_hit_rate": 0.25,
-    "top3_coverage": 0.5235849056603774,
-    "brier_score": 0.09798327148848168,
-    "log_loss": 0.3414204679604896
+    "races": 428,
+    "top1_hit_rate": 0.24766355140186916,
+    "top3_coverage": 0.5233644859813084,
+    "brier_score": 0.0983405211749314,
+    "log_loss": 0.34241032039765856
   },
   "heuristic_calibration": [
     {
       "bin": "0.0-0.1",
-      "count": 3061,
-      "mean_predicted": 0.046444,
-      "observed_win_rate": 0.073832
+      "count": 3075,
+      "mean_predicted": 0.046511,
+      "observed_win_rate": 0.073821
     },
     {
       "bin": "0.1-0.2",
-      "count": 719,
-      "mean_predicted": 0.141893,
-      "observed_win_rate": 0.095967
+      "count": 731,
+      "mean_predicted": 0.141989,
+      "observed_win_rate": 0.097127
     },
     {
       "bin": "0.2-0.3",
       "count": 251,
-      "mean_predicted": 0.245176,
+      "mean_predicted": 0.244765,
       "observed_win_rate": 0.143426
     },
     {
       "bin": "0.3-0.4",
-      "count": 159,
-      "mean_predicted": 0.342942,
-      "observed_win_rate": 0.144654
+      "count": 168,
+      "mean_predicted": 0.344429,
+      "observed_win_rate": 0.142857
     },
     {
       "bin": "0.4-0.5",
-      "count": 118,
-      "mean_predicted": 0.448678,
-      "observed_win_rate": 0.237288
+      "count": 119,
+      "mean_predicted": 0.447529,
+      "observed_win_rate": 0.235294
     },
     {
       "bin": "0.5-0.6",
-      "count": 106,
-      "mean_predicted": 0.548182,
-      "observed_win_rate": 0.160377
+      "count": 104,
+      "mean_predicted": 0.548221,
+      "observed_win_rate": 0.163462
     },
     {
       "bin": "0.6-0.7",
-      "count": 109,
-      "mean_predicted": 0.652096,
-      "observed_win_rate": 0.165138
+      "count": 114,
+      "mean_predicted": 0.651015,
+      "observed_win_rate": 0.157895
     },
     {
       "bin": "0.7-0.8",
-      "count": 62,
-      "mean_predicted": 0.741614,
-      "observed_win_rate": 0.112903
+      "count": 58,
+      "mean_predicted": 0.743492,
+      "observed_win_rate": 0.12069
     },
     {
       "bin": "0.8-0.9",
-      "count": 36,
-      "mean_predicted": 0.823254,
-      "observed_win_rate": 0.055556
+      "count": 38,
+      "mean_predicted": 0.823029,
+      "observed_win_rate": 0.052632
     },
     {
       "bin": "0.9-1.0",
-      "count": 4621,
-      "mean_predicted": 0.133737,
-      "observed_win_rate": 0.092188
+      "count": 4658,
+      "mean_predicted": 0.134178,
+      "observed_win_rate": 0.092314
     }
   ],
   "lightgbm_oos": {
     "method": "expanding-window LightGBM, strict pre-date OOS",
     "metrics": {
-      "races": 232,
-      "top1_hit_rate": 0.25862068965517243,
-      "top3_coverage": 0.5387931034482759,
-      "brier_score": 0.08751291753888477,
-      "log_loss": 0.3107664685131774
+      "races": 234,
+      "top1_hit_rate": 0.24786324786324787,
+      "top3_coverage": 0.5341880341880342,
+      "brier_score": 0.08777019404233215,
+      "log_loss": 0.3113136827843161
     },
     "calibration": [
       {
         "bin": "0.0-0.1",
-        "count": 1453,
-        "mean_predicted": 0.073603,
-        "observed_win_rate": 0.069511
+        "count": 1442,
+        "mean_predicted": 0.073663,
+        "observed_win_rate": 0.067268
       },
       {
         "bin": "0.1-0.2",
-        "count": 825,
-        "mean_predicted": 0.136886,
-        "observed_win_rate": 0.107879
+        "count": 867,
+        "mean_predicted": 0.13744,
+        "observed_win_rate": 0.110727
       },
       {
         "bin": "0.2-0.3",
-        "count": 209,
-        "mean_predicted": 0.239887,
-        "observed_win_rate": 0.119617
+        "count": 197,
+        "mean_predicted": 0.237612,
+        "observed_win_rate": 0.126904
       },
       {
         "bin": "0.3-0.4",
-        "count": 95,
-        "mean_predicted": 0.336946,
-        "observed_win_rate": 0.147368
+        "count": 102,
+        "mean_predicted": 0.334201,
+        "observed_win_rate": 0.127451
       },
       {
         "bin": "0.4-0.5",
-        "count": 52,
-        "mean_predicted": 0.467695,
-        "observed_win_rate": 0.057692
+        "count": 53,
+        "mean_predicted": 0.471455,
+        "observed_win_rate": 0.056604
       },
       {
         "bin": "0.5-0.6",
         "count": 45,
-        "mean_predicted": 0.520444,
-        "observed_win_rate": 0.022222
+        "mean_predicted": 0.520181,
+        "observed_win_rate": 0.044444
       },
       {
         "bin": "0.6-0.7",
-        "count": 2,
-        "mean_predicted": 0.61859,
-        "observed_win_rate": 0.5
+        "count": 1,
+        "mean_predicted": 0.60583,
+        "observed_win_rate": 0.0
+      },
+      {
+        "bin": "0.7-0.8",
+        "count": 1,
+        "mean_predicted": 0.719234,
+        "observed_win_rate": 0.0
       },
       {
         "bin": "0.9-1.0",
-        "count": 5171,
-        "mean_predicted": 0.54941,
-        "observed_win_rate": 0.10849
+        "count": 5247,
+        "mean_predicted": 0.551744,
+        "observed_win_rate": 0.108824
       }
     ],
     "feature_importance_mean_gain": {
-      "agf_score": 6374.085294,
-      "hp": 2654.100112,
-      "weight_score": 1866.008111,
-      "trainer_form": 858.46056,
-      "recent_form": 694.251769,
-      "distance_form": 685.768498,
-      "track_form": 614.574492,
-      "history_count": 581.47794,
-      "jockey_form": 456.541311
+      "agf_score": 6413.89149,
+      "hp": 2757.697304,
+      "weight_score": 1830.780349,
+      "trainer_form": 867.627049,
+      "distance_form": 686.818033,
+      "recent_form": 677.772357,
+      "track_form": 607.503384,
+      "history_count": 561.213576,
+      "jockey_form": 449.196572
     },
-    "oos_rows": 5171,
-    "oos_dates": 75,
+    "oos_rows": 5247,
+    "oos_dates": 76,
     "skipped_dates": [],
     "note": "For each target date, training uses only earlier dates. The final learner is refit on all known pre-target races. Calibration is fitted on a trailing historical slice that also precedes the target date. Same-day history is excluded."
   },
   "comparison": {
-    "heuristic_top1": 0.25,
-    "lightgbm_top1": 0.25862068965517243,
-    "heuristic_top3": 0.5235849056603774,
-    "lightgbm_top3": 0.5387931034482759,
-    "heuristic_brier": 0.09798327148848168,
-    "lightgbm_brier": 0.08751291753888477,
-    "heuristic_log_loss": 0.3414204679604896,
-    "lightgbm_log_loss": 0.3107664685131774,
-    "lightgbm_evaluated_races": 232
+    "heuristic_top1": 0.24766355140186916,
+    "lightgbm_top1": 0.24786324786324787,
+    "heuristic_top3": 0.5233644859813084,
+    "lightgbm_top3": 0.5341880341880342,
+    "heuristic_brier": 0.0983405211749314,
+    "lightgbm_brier": 0.08777019404233215,
+    "heuristic_log_loss": 0.34241032039765856,
+    "lightgbm_log_loss": 0.3113136827843161,
+    "lightgbm_evaluated_races": 234
   },
   "method": "strict pre-date leakage-free historical backtest",
   "data_note": "historical_results.csv contains 2026-08-22 through 2026-09-20 Turkish race results. Same-day prior races are excluded because reliable intra-day ordering is not encoded in the training features."
