@@ -1,242 +1,272 @@
 [
   {
     "race": "1",
-    "field_size": 12,
+    "field_size": 21,
     "top3": [
       {
-        "horse": "OĞUZKANI",
-        "start": "11",
-        "probability": 0.083355,
-        "fair_odds": 11.997,
-        "edge": null
-      },
-      {
-        "horse": "SERTESEN",
+        "horse": "LEGANDARY WARRIOR",
         "start": "1",
-        "probability": 0.083337,
-        "fair_odds": 12.0,
+        "probability": 0.047657,
+        "fair_odds": 20.983,
         "edge": null
       },
       {
-        "horse": "DİSU BEY",
-        "start": "2",
-        "probability": 0.083334,
-        "fair_odds": 12.0,
+        "horse": "SECRET STORM",
+        "start": "3",
+        "probability": 0.04764,
+        "fair_odds": 20.991,
+        "edge": null
+      },
+      {
+        "horse": "ASLAN SAİM",
+        "start": "6",
+        "probability": 0.047628,
+        "fair_odds": 20.996,
         "edge": null
       }
     ],
     "skip_gate": true,
-    "data_quality": 0.333,
+    "data_quality": 0.503,
     "banko_candidate": false
   },
   {
     "race": "2",
-    "field_size": 11,
+    "field_size": 22,
     "top3": [
       {
-        "horse": "KARANİMO",
+        "horse": "SÜPER NİL KG K GKR (K)",
         "start": "4",
-        "probability": 0.090927,
-        "fair_odds": 10.998,
+        "probability": 0.045466,
+        "fair_odds": 21.994,
         "edge": null
       },
       {
-        "horse": "FETTAHZADE",
-        "start": "6",
-        "probability": 0.09091,
-        "fair_odds": 11.0,
+        "horse": "ASİ GÖNÜL",
+        "start": "5",
+        "probability": 0.045466,
+        "fair_odds": 21.994,
         "edge": null
       },
       {
-        "horse": "HAS TARKAN",
-        "start": "7",
-        "probability": 0.09091,
-        "fair_odds": 11.0,
+        "horse": "ILGAZ WIND",
+        "start": "5",
+        "probability": 0.045463,
+        "fair_odds": 21.996,
         "edge": null
       }
     ],
     "skip_gate": true,
-    "data_quality": 0.364,
+    "data_quality": 0.474,
     "banko_candidate": false
   },
   {
     "race": "3",
-    "field_size": 12,
+    "field_size": 18,
     "top3": [
       {
-        "horse": "BARLABEY",
-        "start": "1",
-        "probability": 0.083359,
-        "fair_odds": 11.996,
-        "edge": null
-      },
-      {
-        "horse": "ASLAN ARAS",
+        "horse": "TUMBULKARAÜZÜM",
         "start": "3",
-        "probability": 0.083338,
-        "fair_odds": 11.999,
+        "probability": 0.055566,
+        "fair_odds": 17.997,
         "edge": null
       },
       {
-        "horse": "KRAL YENİKÖYLÜ",
-        "start": "5",
-        "probability": 0.083334,
-        "fair_odds": 12.0,
+        "horse": "BELALI CİBEK",
+        "start": "9",
+        "probability": 0.055566,
+        "fair_odds": 17.997,
+        "edge": null
+      },
+      {
+        "horse": "SAADIN KASIRGASI",
+        "start": "2",
+        "probability": 0.055561,
+        "fair_odds": 17.998,
         "edge": null
       }
     ],
     "skip_gate": true,
-    "data_quality": 0.417,
+    "data_quality": 0.508,
     "banko_candidate": false
   },
   {
     "race": "4",
-    "field_size": 13,
+    "field_size": 26,
     "top3": [
       {
-        "horse": "QUEEN OF ALBANY",
-        "start": "10",
-        "probability": 0.076984,
-        "fair_odds": 12.99,
-        "edge": null
-      },
-      {
-        "horse": "BULUTKAR",
-        "start": "11",
-        "probability": 0.076949,
-        "fair_odds": 12.996,
-        "edge": null
-      },
-      {
-        "horse": "RISING PEARL",
+        "horse": "ABANOZ",
         "start": "6",
-        "probability": 0.07693,
-        "fair_odds": 12.999,
+        "probability": 0.038484,
+        "fair_odds": 25.985,
+        "edge": null
+      },
+      {
+        "horse": "TRUE ACTION",
+        "start": "2",
+        "probability": 0.038484,
+        "fair_odds": 25.985,
+        "edge": null
+      },
+      {
+        "horse": "FINAL LEGEND",
+        "start": "5",
+        "probability": 0.038472,
+        "fair_odds": 25.993,
         "edge": null
       }
     ],
     "skip_gate": true,
-    "data_quality": 0.494,
+    "data_quality": 0.533,
     "banko_candidate": false
   },
   {
     "race": "5",
-    "field_size": 11,
+    "field_size": 27,
     "top3": [
       {
-        "horse": "BRAVE ATHENA",
+        "horse": "ASTAKOS",
         "start": "2",
-        "probability": 0.090935,
-        "fair_odds": 10.997,
+        "probability": 0.037046,
+        "fair_odds": 26.994,
         "edge": null
       },
       {
-        "horse": "PERSIAN MEMO",
-        "start": "7",
-        "probability": 0.090917,
-        "fair_odds": 10.999,
+        "horse": "HUNTER MAN",
+        "start": "6",
+        "probability": 0.037043,
+        "fair_odds": 26.995,
         "edge": null
       },
       {
-        "horse": "CORAL REEFS",
-        "start": "3",
-        "probability": 0.090916,
-        "fair_odds": 10.999,
+        "horse": "MEYDAN OKU",
+        "start": "1",
+        "probability": 0.037041,
+        "fair_odds": 26.997,
         "edge": null
       }
     ],
     "skip_gate": true,
-    "data_quality": 0.545,
+    "data_quality": 0.439,
     "banko_candidate": false
   },
   {
     "race": "6",
-    "field_size": 10,
+    "field_size": 20,
     "top3": [
       {
-        "horse": "GOLDEN SAIL",
-        "start": "3",
-        "probability": 0.10003,
-        "fair_odds": 9.997,
+        "horse": "DRAGON BLUE",
+        "start": "2",
+        "probability": 0.050031,
+        "fair_odds": 19.987,
         "edge": null
       },
       {
-        "horse": "STEEL STRONG",
+        "horse": "REFLECTED GLORY",
+        "start": "5",
+        "probability": 0.050022,
+        "fair_odds": 19.991,
+        "edge": null
+      },
+      {
+        "horse": "VOICE OF KHAN",
         "start": "7",
-        "probability": 0.100018,
-        "fair_odds": 9.998,
-        "edge": null
-      },
-      {
-        "horse": "CAN ALUŞ",
-        "start": "4",
-        "probability": 0.100009,
-        "fair_odds": 9.999,
+        "probability": 0.050016,
+        "fair_odds": 19.994,
         "edge": null
       }
     ],
     "skip_gate": true,
-    "data_quality": 0.429,
+    "data_quality": 0.55,
     "banko_candidate": false
   },
   {
     "race": "7",
-    "field_size": 12,
+    "field_size": 19,
     "top3": [
       {
-        "horse": "BAŞKATAY",
-        "start": "1",
-        "probability": 0.083362,
-        "fair_odds": 11.996,
-        "edge": null
-      },
-      {
-        "horse": "SONKARINCA",
+        "horse": "FLINT",
         "start": "4",
-        "probability": 0.083332,
-        "fair_odds": 12.0,
+        "probability": 0.052643,
+        "fair_odds": 18.996,
         "edge": null
       },
       {
-        "horse": "TUĞRA ÇINAR",
-        "start": "5",
-        "probability": 0.083332,
-        "fair_odds": 12.0,
+        "horse": "SMART CHILDREN",
+        "start": "2",
+        "probability": 0.05264,
+        "fair_odds": 18.997,
+        "edge": null
+      },
+      {
+        "horse": "KATARSİS",
+        "start": "1",
+        "probability": 0.052636,
+        "fair_odds": 18.998,
         "edge": null
       }
     ],
     "skip_gate": true,
-    "data_quality": 0.286,
+    "data_quality": 0.421,
     "banko_candidate": false
   },
   {
     "race": "8",
-    "field_size": 15,
+    "field_size": 32,
     "top3": [
       {
-        "horse": "PERSONA NON GRATA",
-        "start": "9",
-        "probability": 0.06668,
-        "fair_odds": 14.997,
+        "horse": "SHAERA",
+        "start": "11",
+        "probability": 0.031268,
+        "fair_odds": 31.982,
         "edge": null
       },
       {
-        "horse": "İŞİN ASLI",
-        "start": "7",
+        "horse": "PATRONA HOLİ",
+        "start": "2",
+        "probability": 0.031257,
+        "fair_odds": 31.993,
+        "edge": null
+      },
+      {
+        "horse": "FILIUS VENTUS",
+        "start": "8",
+        "probability": 0.031253,
+        "fair_odds": 31.997,
+        "edge": null
+      }
+    ],
+    "skip_gate": true,
+    "data_quality": 0.46,
+    "banko_candidate": false
+  },
+  {
+    "race": "9",
+    "field_size": 15,
+    "top3": [
+      {
+        "horse": "SUPERLINE",
+        "start": "14",
+        "probability": 0.066691,
+        "fair_odds": 14.995,
+        "edge": null
+      },
+      {
+        "horse": "DANİSKA",
+        "start": "4",
         "probability": 0.06667,
         "fair_odds": 14.999,
         "edge": null
       },
       {
-        "horse": "DRAGON OF SONG",
-        "start": "8",
-        "probability": 0.066668,
-        "fair_odds": 15.0,
+        "horse": "KİP MUSA",
+        "start": "6",
+        "probability": 0.06667,
+        "fair_odds": 14.999,
         "edge": null
       }
     ],
     "skip_gate": true,
-    "data_quality": 0.4,
+    "data_quality": 0.514,
     "banko_candidate": false
   }
 ]
