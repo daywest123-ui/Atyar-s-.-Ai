@@ -80,7 +80,7 @@ def rate(rows, predicate):
         if predicate(r):
             p = int(r["finish_position"])
             vals.append(max(0.0, 100.0 - (p - 1) * 18.0))
-    return sum(vals) / len(vals) if vals else 50.0
+    return sum(vals) / len(vals) if vals else None
 
 def build():
     source = DATA / "historical_results.csv"
@@ -101,10 +101,20 @@ def build():
         int(float(r.get("race_number", 0) or 0)), r.get("horse", "")
     ))
 
-    # Keep only complete race fields and deduplicate horse within a race.
+    # Identify races by date + track + race number. race_id alone may be
+    # missing or inconsistent between source feeds.
+    def race_key(r):
+        day = str(r.get("race_date") or "").strip()
+        track = clean_track(r.get("track"))
+        number = str(r.get("race_number") or "").strip()
+        if day and track and number:
+            return (day, track.casefold(), number)
+        return ("race_id", str(r.get("race_id") or "").strip())
+
+    # Deduplicate a horse only inside its actual race.
     dedup = {}
     for r in raw:
-        key = (r.get("race_id", "").strip(), r.get("horse", "").strip().upper())
+        key = (race_key(r), r.get("horse", "").strip().upper())
         dedup[key] = r
     raw = list(dedup.values())
 
@@ -122,7 +132,8 @@ def build():
         target_track = r.get("track", "")
         target_distance = num(r.get("distance"))
         prior_positions = [int(x["finish_position"]) for x in prior]
-        weight = num(r.get("weight")) or 60.0
+        weight_value = num(r.get("weight"))
+        weight = weight_value if weight_value > 0 else None
         jockey = r.get("jockey", "").strip()
         trainer = r.get("trainer", "").strip()
 
@@ -142,13 +153,27 @@ def build():
             "distance_form": round(rate(prior, lambda x: abs(num(x.get("distance")) - target_distance) <= 200), 3),
             "jockey_form": round(rate(prior, lambda x: x.get("jockey", "").strip() == jockey), 3),
             "trainer_form": round(rate(prior, lambda x: x.get("trainer", "").strip() == trainer), 3),
-            "weight_score": round(max(0.0, min(100.0, 100.0 - abs(weight - 60.0) * 4)), 3),
-            "agf_score": num(r.get("agf_score")),
+            # Weight score is filled relative to the actual race field below.
+            "weight_score": None,
+            "agf_score": num(r.get("agf_score")) if str(r.get("agf_score") or "").strip() else None,
             "history_count": len(prior),
-            "hp": num(r.get("hp")),
+            "hp": num(r.get("hp")) if str(r.get("hp") or "").strip() else None,
         })
 
-    races = {r["race_id"] for r in rows}
+    by_race = defaultdict(list)
+    for row in rows:
+        by_race[race_key(row)].append(row)
+    for group in by_race.values():
+        weights = [num(row.get("weight")) for row in group if num(row.get("weight")) > 0]
+        if not weights:
+            continue
+        field_mean = sum(weights) / len(weights)
+        for row in group:
+            carried = num(row.get("weight"))
+            if carried > 0:
+                row["weight_score"] = round(max(0.0, min(100.0, 50.0 - (carried - field_mean) * 8.0)), 3)
+
+    races = {race_key(r) for r in rows}
     dates = {r["race_date"] for r in rows}
     if len(races) < 20:
         raise SystemExit(f"Temiz eğitim verisi en az 20 yarış gerektirir; bulunan: {len(races)}")
