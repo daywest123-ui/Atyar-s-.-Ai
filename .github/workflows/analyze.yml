@@ -17,7 +17,7 @@ permissions:
 # Prevent overlapping scheduled/manual runs from racing on shared data commits.
 concurrency:
   group: at-yarisi-ai-${{ github.ref }}
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   analyze:
