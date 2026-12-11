@@ -193,6 +193,53 @@ def optimize(rows: list[dict], budget: int = 720, unit_cost: int = 1) -> dict:
         }
 
     races = races[:6]
+
+    # Fail closed when the field is effectively random or the underlying data
+    # is too thin. A coupon must not be presented as an analysis result when
+    # the model is assigning near-uniform probabilities to every runner.
+    blocked_races = []
+    for race in races:
+        quality_values = [
+            max(0.0, min(1.0, float(r.get("data_quality", 0.0) or 0.0)))
+            for r in race
+        ]
+        quality = sum(quality_values) / max(len(quality_values), 1)
+        probabilities = sorted((_p(r) for r in race), reverse=True)
+        prior = 1.0 / max(len(race), 1)
+        top_probability = probabilities[0] if probabilities else 0.0
+        if quality < 0.50:
+            blocked_races.append({
+                "race": _race_key(race[0]) if race else "unknown",
+                "reason": "low_data_quality",
+                "mean_data_quality": round(quality, 3),
+            })
+        elif top_probability < prior * 1.08:
+            blocked_races.append({
+                "race": _race_key(race[0]) if race else "unknown",
+                "reason": "probabilities_near_uniform",
+                "mean_data_quality": round(quality, 3),
+                "top_probability": round(top_probability, 6),
+                "uniform_prior": round(prior, 6),
+            })
+
+    if blocked_races:
+        return {
+            "status": "blocked_low_confidence",
+            "race_count": 6,
+            "budget": budget,
+            "unit_cost": unit_cost,
+            "candidate_counts": [],
+            "requested_combinations": 0,
+            "returned_combinations": 0,
+            "budget_used": 0,
+            "primary_coverage_estimate": 0.0,
+            "primary_coupon": [],
+            "legs": [],
+            "blocked_races": blocked_races,
+            "combinations": [],
+            "coverage_note": "Veri kalitesi veya olasılık ayrışması yetersiz; kupon üretilmedi.",
+        }
+
     # Candidate counts are reduced before Cartesian expansion.
     candidates = _coverage_candidates(races, budget, unit_cost)
     counts = [len(x) for x in candidates]

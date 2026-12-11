@@ -58,7 +58,29 @@ def pos(value):
 
 
 def clean_key(value):
-    return re.sub(r"[^a-z0-9çğıöşü]", "", str(value).lower())
+    value = str(value or "").strip().casefold()
+    value = value.translate(str.maketrans({"ı":"i","ş":"s","ğ":"g","ü":"u","ö":"o","ç":"c"}))
+    return re.sub(r"[^a-z0-9]", "", value)
+
+
+def is_domestic_track(track: str) -> bool:
+    key = clean_key(track)
+    return any(token in key for token in (
+        "adana", "ankara", "antalya", "bursa", "diyarbakir",
+        "elazig", "istanbul", "izmir", "kocaeli", "sanliurfa",
+    ))
+
+
+def pick_exact(obj, aliases):
+    """Pick only exact normalized keys; fuzzy matches are unsafe for horse/result fields."""
+    if not isinstance(obj, dict):
+        return None
+    normalized = {clean_key(k): v for k, v in obj.items()}
+    for alias in aliases:
+        key = clean_key(alias)
+        if key in normalized:
+            return normalized[key]
+    return None
 
 
 def pick(obj, aliases):
@@ -101,46 +123,52 @@ def walk_records(node, context=None):
 
 
 def parse_ebayi_full(payload, d: date, track: str) -> list[dict]:
+    """Parse only well-formed Turkish result rows from the public e-Bayi JSON.
+
+    The old fuzzy aliases could mistake purse/metadata fields for horse names,
+    yielding records with distance=0 and a money amount as the horse. Those rows
+    are rejected rather than entering the training archive.
+    """
+    if not is_domestic_track(track):
+        return []
+
     out = []
     seen = set()
+    horse_aliases = ["ATADI", "ATADI3", "AT_ADI", "HORSE_NAME", "HORSE"]
+    finish_aliases = ["SONUCNO", "FINISHPOSITION", "FINISH_POSITION", "RESULT", "DERECE_SIRA"]
 
     for obj, context in walk_records(payload):
-        horse = pick(obj, [
-            "ATADI", "AT_ADI", "AT", "HORSE", "HORSE_NAME", "NAME",
-            "ATADI3", "AtAdi", "AtAdi3",
-        ])
-        finish = pick(obj, [
-            "SONUCNO", "SONUC", "SIRA", "SIRANO", "FINISH", "FINISHPOSITION",
-            "RESULT", "DERECE_SIRA",
-        ])
-        if horse is None or finish is None:
+        horse_value = pick_exact(obj, horse_aliases)
+        finish_value = pick_exact(obj, finish_aliases)
+        if horse_value is None or finish_value is None:
             continue
 
-        horse = str(horse).strip()
-        finish_no = pos(finish)
-        if not horse or finish_no is None:
+        horse = str(horse_value).strip()
+        finish_no = pos(finish_value)
+        if (
+            len(horse) < 2
+            or not re.search(r"[A-Za-zÇĞİÖŞÜçğıöşü]", horse)
+            or finish_no is None
+            or finish_no < 1
+            or finish_no > 30
+        ):
             continue
 
-        race_no = pos(
-            pick(obj, ["KOSUNO", "RACENO", "RACE_NO", "RACE", "KOSU"])
-            or context.get("race_number")
-        )
-        if race_no is None:
+        race_value = pick_exact(obj, ["KOSUNO", "RACENO", "RACE_NO", "RACE", "KOSU"])
+        race_no = pos(race_value or context.get("race_number"))
+        distance_value = pick_exact(obj, ["MESAFE", "DISTANCE", "UZUNLUK"])
+        distance = pos(distance_value or context.get("distance")) or 0
+        if race_no is None or distance < 1000:
             continue
 
-        distance = pos(
-            pick(obj, ["MESAFE", "DISTANCE", "UZUNLUK"])
-            or context.get("distance")
-        ) or 0
+        jockey = str(pick_exact(obj, ["JOKEY", "JOKEYADI", "JOCKEY", "JOKEYAD"]) or "").strip()
+        trainer = str(pick_exact(obj, ["ANTRENOR", "ANTRENORADI", "TRAINER"]) or "").strip()
+        weight = num(pick_exact(obj, ["KILO", "WEIGHT"]))
+        hp = num(pick_exact(obj, ["HC", "HP", "HANDIKAPPUANI", "HANDIKAP"]))
+        agf = num(pick_exact(obj, ["AGF", "AGFORAN", "AGF_ORAN"]))
+        odds = num(pick_exact(obj, ["GNY", "GANYAN", "ODDS", "ORAN"]))
 
-        jockey = str(pick(obj, ["JOKEY", "JOKEYADI", "JOCKEY", "JOKEYAD"]) or "").strip()
-        trainer = str(pick(obj, ["ANTRENOR", "ANTRENORADI", "TRAINER"]) or "").strip()
-        weight = num(pick(obj, ["KILO", "WEIGHT"]))
-        hp = num(pick(obj, ["HC", "HP", "HANDIKAPPUANI", "HANDIKAP"]))
-        agf = num(pick(obj, ["AGF", "AGFORAN", "AGF_ORAN"]))
-        odds = num(pick(obj, ["GNY", "GANYAN", "ODDS", "ORAN"]))
-
-        key = (d.isoformat(), track, race_no, horse, finish_no)
+        key = (d.isoformat(), clean_key(track), race_no, clean_key(horse))
         if key in seen:
             continue
         seen.add(key)
@@ -184,7 +212,7 @@ def fetch_ebayi_day(d: date) -> list[dict]:
             continue
         key = pick(item, ["KEY", "key", "KOD", "CODE"])
         name = pick(item, ["AD", "ad", "YER", "name"])
-        if key is not None:
+        if key is not None and is_domestic_track(str(name or key)):
             tracks.append((str(key), str(name or key)))
 
     if not tracks:
@@ -280,6 +308,20 @@ def fetch_tjk_city(sid: int, name: str, d: date) -> list[dict]:
     return []
 
 
+
+def valid_historical_row(row: dict) -> bool:
+    horse = str(row.get("horse") or "").strip()
+    finish = pos(row.get("finish_position"))
+    distance = num(row.get("distance"))
+    return (
+        is_domestic_track(str(row.get("track") or ""))
+        and len(horse) >= 2
+        and bool(re.search(r"[A-Za-zÇĞİÖŞÜçğıöşü]", horse))
+        and finish is not None and 1 <= finish <= 30
+        and distance >= 1000
+    )
+
+
 def load_existing(path: Path) -> dict[tuple[str, str], dict]:
     existing = {}
     if not path.exists():
@@ -303,22 +345,35 @@ def main():
     start = end - timedelta(days=days - 1)
     dates = [start + timedelta(days=i) for i in range(days)]
     path = DATA / "historical_results.csv"
-    existing = load_existing(path)
+
+    # Purge previously archived malformed/non-Turkish rows before rebuilding.
+    existing = {
+        key: row for key, row in load_existing(path).items()
+        if valid_historical_row(row)
+    }
 
     for d in dates:
         rows = []
         try:
             rows = fetch_ebayi_day(d)
-            print(f"[backfill] e-Bayi day {d}: {len(rows)} rows / "
+            print(f"[backfill] e-Bayi Turkish day {d}: {len(rows)} valid rows / "
                   f"{len({r['race_id'] for r in rows})} races")
         except Exception as exc:
             print(f"[backfill] e-Bayi failed {d}: {exc}")
 
-        if not rows:
+        # e-Bayi can return partial cards. Supplement every Turkish track not
+        # represented in the validated result set with the official TJK HTML feed.
+        covered = [clean_key(r.get("track", "")) for r in rows]
+        missing_tracks = [
+            (sid, name) for sid, name in DOMESTIC.items()
+            if not any(clean_key(name) in key or key in clean_key(name) for key in covered)
+        ]
+        if missing_tracks:
+            print(f"[backfill] TJK fallback {d}: {', '.join(name for _, name in missing_tracks)}")
             with ThreadPoolExecutor(max_workers=5) as pool:
                 futures = [
                     pool.submit(fetch_tjk_city, sid, name, d)
-                    for sid, name in DOMESTIC.items()
+                    for sid, name in missing_tracks
                 ]
                 for future in as_completed(futures):
                     try:
@@ -326,8 +381,11 @@ def main():
                     except Exception as exc:
                         print(f"[backfill] TJK task failed {d}: {exc}")
 
+        # Final validation protects the archive from malformed source rows.
+        rows = [row for row in rows if valid_historical_row(row)]
         for row in rows:
-            existing[(row["race_id"], row["horse"])] = row
+            key = (row["race_id"], row["horse"])
+            existing[key] = row
 
         save_rows(path, existing)
         print(

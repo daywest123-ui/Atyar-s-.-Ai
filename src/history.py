@@ -72,8 +72,24 @@ def _load_history_index() -> dict[str, list[dict]]:
                 "odds": _num(raw.get("odds")) or 0.0,
             })
 
-    for rows in index.values():
-        rows.sort(key=lambda row: row["race_date"], reverse=True)
+    # TJK result archives can contain repeated rows. Deduplicate at race grain
+    # before calculating form so one duplicated result cannot double its weight.
+    for horse_key, rows in list(index.items()):
+        unique = {}
+        for row in rows:
+            key = (
+                row.get("race_date", ""),
+                str(row.get("race_number", "")),
+                _norm(row.get("hippodrome_id", "")),
+                _norm(row.get("horse_name", "")),
+            )
+            quality = sum(bool(row.get(k)) for k in ("jockey", "trainer", "distance", "weight", "hp", "AGF1", "odds"))
+            previous = unique.get(key)
+            if previous is None or quality > previous[0]:
+                unique[key] = (quality, row)
+        cleaned = [item[1] for item in unique.values()]
+        cleaned.sort(key=lambda row: row["race_date"], reverse=True)
+        index[horse_key] = cleaned
     return index
 
 

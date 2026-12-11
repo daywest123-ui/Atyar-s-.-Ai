@@ -1,0 +1,100 @@
+from __future__ import annotations
+
+import csv
+import sys
+import tempfile
+import unittest
+from datetime import date
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
+
+import history
+from results_backfill import parse_ebayi_full
+from sixli_optimizer import optimize
+
+
+class DataIntegrityTests(unittest.TestCase):
+    def test_ebayi_parser_accepts_valid_domestic_result(self):
+        payload = {
+            "kosular": [{
+                "RACENO": 1,
+                "MESAFE": 1200,
+                "atlar": [{
+                    "ATADI": "HIZLI AT",
+                    "SONUCNO": 1,
+                    "JOKEYADI": "A. JOKEY",
+                    "KILO": 56,
+                }],
+            }]
+        }
+        rows = parse_ebayi_full(payload, date(2026, 12, 1), "Bursa Osmangazi Hipodromu")
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["horse"], "HIZLI AT")
+        self.assertEqual(rows[0]["distance"], 1200)
+
+    def test_ebayi_parser_rejects_money_as_horse_and_missing_distance(self):
+        payload = {
+            "kosular": [{
+                "RACENO": 1,
+                "MESAFE": 0,
+                "atlar": [{
+                    "ATADI": "1.500.000",
+                    "SONUCNO": 1,
+                }],
+            }]
+        }
+        rows = parse_ebayi_full(payload, date(2026, 12, 1), "Bursa")
+        self.assertEqual(rows, [])
+
+    def test_history_index_deduplicates_same_race_horse(self):
+        content = (
+            "race_id,race_date,race_number,track,distance,horse,finish_position,jockey,trainer,weight,hp,agf_score,odds\n"
+            "r1,2026-11-01,1,Bursa,1200,HIZLI AT,1,A JOKEY,A ANTRENOR,56,60,12,2.5\n"
+            "r1,2026-11-01,1,Bursa,1200,HIZLI AT,1,A JOKEY,A ANTRENOR,56,60,12,2.5\n"
+        )
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "historical_results.csv"
+            path.write_text(content, encoding="utf-8")
+            original = history.HISTORY_FILE
+            history.HISTORY_FILE = path
+            try:
+                index = history._load_history_index()
+            finally:
+                history.HISTORY_FILE = original
+        self.assertEqual(len(index["hizliat"]), 1)
+
+    def test_optimizer_blocks_uniform_low_signal_races(self):
+        rows = []
+        for race_no in range(1, 7):
+            for horse_no in range(1, 4):
+                rows.append({
+                    "race": str(race_no),
+                    "horse": f"HORSE {horse_no}",
+                    "start": horse_no,
+                    "model_probability": 1 / 3,
+                    "data_quality": 0.80,
+                })
+        result = optimize(rows, budget=64)
+        self.assertEqual(result["status"], "blocked_low_confidence")
+        self.assertEqual(result["combinations"], [])
+
+    def test_optimizer_allows_separated_high_quality_races(self):
+        rows = []
+        for race_no in range(1, 7):
+            for horse_no, probability in enumerate((0.60, 0.25, 0.15), start=1):
+                rows.append({
+                    "race": str(race_no),
+                    "horse": f"HORSE {horse_no}",
+                    "start": horse_no,
+                    "model_probability": probability,
+                    "data_quality": 0.85,
+                })
+        result = optimize(rows, budget=64)
+        self.assertEqual(result["status"], "ok")
+        self.assertTrue(result["combinations"])
+
+
+if __name__ == "__main__":
+    unittest.main()
