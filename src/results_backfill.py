@@ -242,23 +242,33 @@ def fetch_ebayi_day(d: date) -> list[dict]:
     if not tracks:
         raise RuntimeError("e-Bayi yarislar.json şehir listesi boş.")
 
-    rows = []
-    for key, name in tracks:
+    def fetch_track(item: tuple[str, str]) -> list[dict]:
+        key, name = item
+        worker = requests.Session()
+        worker.headers.update(HEADERS)
         try:
-            r = session.get(
+            response = worker.get(
                 f"{EBAYI}/sonuclar/{ds}/full/{key}.json",
-                timeout=(8, 25),
+                timeout=(8, 18),
             )
-            r.raise_for_status()
-            payload = r.json()
+            response.raise_for_status()
+            payload = response.json()
             parsed = parse_ebayi_full(payload, d, name)
-            rows.extend(parsed)
             if parsed:
                 print(f"[backfill] e-Bayi {d} {name}: {len(parsed)} rows")
             else:
                 print(f"[backfill] e-Bayi schema mismatch {d} {name} key={key}: type={type(payload).__name__} top_keys={sorted(payload.keys())[:40] if isinstance(payload, dict) else 'n/a'} shapes={sample_object_shapes(payload)}")
+            return parsed
         except Exception as exc:
             print(f"[backfill] e-Bayi {d} {name}: {exc}")
+            return []
+
+    # Independent track payloads are fetched with bounded concurrency.
+    rows = []
+    with ThreadPoolExecutor(max_workers=min(5, len(tracks))) as pool:
+        futures = [pool.submit(fetch_track, item) for item in tracks]
+        for future in as_completed(futures):
+            rows.extend(future.result())
 
     return rows
 
@@ -309,29 +319,22 @@ def parse_tjk_html(html: str, d: date, track: str) -> list[dict]:
 def fetch_tjk_city(sid: int, name: str, d: date) -> list[dict]:
     ds = d.strftime("%d.%m.%Y")
     for era in ("yesterday", "past"):
-        try:
-            r = requests.get(
-                f"{TJK}{RESULTS_CITY}",
-                params={"Era": era, "SehirId": sid, "QueryParameter_Tarih": ds, "SehirAdi": name},
-                headers=HEADERS,
-                timeout=(5, 12),
-            )
-            r.raise_for_status()
-            rows = parse_tjk_html(r.text, d, name)
-            if rows:
-                return rows
-            r = requests.get(
-                f"{TJK}{RESULTS_DATA}",
-                params={"Era": era, "SehirId": sid, "QueryParameter_Tarih": ds, "SehirAdi": name},
-                headers=HEADERS,
-                timeout=(5, 12),
-            )
-            r.raise_for_status()
-            rows = parse_tjk_html(r.text, d, name)
-            if rows:
-                return rows
-        except Exception as exc:
-            print(f"[backfill] TJK {d} {name} {era}: {exc}")
+        for endpoint in (RESULTS_CITY, RESULTS_DATA):
+            try:
+                response = requests.get(
+                    f"{TJK}{endpoint}",
+                    params={"Era": era, "SehirId": sid, "QueryParameter_Tarih": ds, "SehirAdi": name},
+                    headers=HEADERS,
+                    timeout=(5, 10),
+                )
+                response.raise_for_status()
+                rows = parse_tjk_html(response.text, d, name)
+                if rows:
+                    print(f"[backfill] TJK success {d} {name} era={era} endpoint={endpoint}: {len(rows)} rows")
+                    return rows
+            except Exception as exc:
+                # Keep trying the alternate endpoint even if this one errors.
+                print(f"[backfill] TJK {d} {name} era={era} endpoint={endpoint}: {exc}")
     return []
 
 
