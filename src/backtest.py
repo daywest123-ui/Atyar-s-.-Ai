@@ -58,7 +58,7 @@ def build_leakage_free_rows():
         prior = [x for x in by_horse[name] if x.get("race_date", "") < r.get("race_date", "")]
         target_track = r.get("track", "")
         target_distance = num(r.get("distance"))
-        weight = num(r.get("weight")) or 60.0
+        weight = num(r.get("weight"))
         hp = num(r.get("hp"))
 
         def scoped(predicate):
@@ -67,7 +67,7 @@ def build_leakage_free_rows():
                 for x in prior
                 if predicate(x) and num(x.get("finish_position")) > 0
             ]
-            return form_score(vals, 18.0) if vals else 50.0
+            return form_score(vals, 18.0) if vals else None
 
         rows.append({
             "race_id": r.get("race_id", ""),
@@ -84,11 +84,25 @@ def build_leakage_free_rows():
             "distance_form": scoped(lambda x: abs(num(x.get("distance")) - target_distance) <= 200),
             "jockey_form": scoped(lambda x: x.get("jockey", "").strip() == r.get("jockey", "").strip()),
             "trainer_form": scoped(lambda x: x.get("trainer", "").strip() == r.get("trainer", "").strip()),
-            "weight_score": max(0.0, min(100.0, 100.0 - abs(weight - 60.0) * 4)),
+            "weight_score": None,
             "agf_score": min(100.0, max(0.0, num(r.get("agf_score")))),
             "history_count": len(prior),
             "hp": hp,
         })
+    # Relative carried weight is evaluated within each race, not against an
+    # arbitrary universal 60 kg reference. Missing weights remain unavailable.
+    by_race = defaultdict(list)
+    for row in rows:
+        by_race[row["race_id"]].append(row)
+    for group in by_race.values():
+        weights = [num(row.get("weight")) for row in group if num(row.get("weight")) > 0]
+        if not weights:
+            continue
+        field_mean = sum(weights) / len(weights)
+        for row in group:
+            weight = num(row.get("weight"))
+            if weight > 0:
+                row["weight_score"] = max(0.0, min(100.0, 50.0 - (weight - field_mean) * 8.0))
     return rows
 
 

@@ -143,7 +143,7 @@ def _parse_tjk_program(html: str, race_date: date) -> list[dict]:
                 "distance_form": None,
                 "jockey_form": None,
                 "trainer_form": None,
-                "weight_score": round(max(0.0, min(100.0, 100.0 - abs(weight - 60.0) * 4)), 2) if weight > 0 else None,
+                "weight_score": None,
                 "distance": distance,
                 "scratched": scratched,
             })
