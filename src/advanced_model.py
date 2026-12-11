@@ -10,6 +10,14 @@ FEATURES = (
 )
 
 
+def race_group_key(row: dict) -> str:
+    """Identify a race by date + track + race number, never by race number alone."""
+    race = row.get("race_number") or row.get("race") or row.get("race_id") or "unknown"
+    track = row.get("track") or row.get("hippodrome") or "unknown-track"
+    day = row.get("date") or row.get("race_date") or "unknown-date"
+    return "|".join(str(x).strip() for x in (day, track, race))
+
+
 def _f(row: dict, key: str) -> float:
     try:
         return float(row.get(key, 0) or 0)
@@ -142,7 +150,7 @@ def enrich(rows: list[dict]) -> list[dict]:
 
     by_race: dict[str, list[int]] = defaultdict(list)
     for i, row in enumerate(rows):
-        race = str(row.get("race") or row.get("race_id") or "unknown")
+        race = race_group_key(row)
         by_race[race].append(i)
 
     out = [dict(r) for r in rows]

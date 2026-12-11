@@ -11,6 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
 import history
+from advanced_model import race_group_key
 from results_backfill import parse_ebayi_full
 from sixli_optimizer import optimize
 
@@ -64,6 +65,12 @@ class DataIntegrityTests(unittest.TestCase):
             finally:
                 history.HISTORY_FILE = original
         self.assertEqual(len(index["hizliat"]), 1)
+
+    def test_race_group_key_separates_same_race_number_across_tracks(self):
+        bursa = {"date": "2026-12-11", "track": "Bursa", "race_number": 1}
+        adana = {"date": "2026-12-11", "track": "Adana", "race_number": 1}
+        self.assertNotEqual(race_group_key(bursa), race_group_key(adana))
+        self.assertEqual(race_group_key(bursa), race_group_key({"date": "2026-12-11", "track": "Bursa", "race": "1"}))
 
     def test_optimizer_blocks_uniform_low_signal_races(self):
         rows = []

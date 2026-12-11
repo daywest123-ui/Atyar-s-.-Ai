@@ -4,7 +4,7 @@ import json
 from collections import defaultdict
 from pathlib import Path
 
-from advanced_model import enrich, race_summary
+from advanced_model import enrich, race_summary, race_group_key
 from external_intelligence import merge_external_signals, build_source_report, load_signals
 from sixli_optimizer import build_budgets
 
@@ -28,7 +28,7 @@ def run() -> None:
 
     grouped: dict[str, list[dict]] = defaultdict(list)
     for row in ranked:
-        key = str(row.get("race") or row.get("race_id") or "unknown")
+        key = race_group_key(row)
         grouped[key].append(row)
 
     summaries = [race_summary(v) for v in grouped.values()]
