@@ -56,6 +56,11 @@ def pos(value):
     m = re.search(r"(?<!\d)(\d{1,2})(?!\d)", str(value or ""))
     return int(m.group()) if m else None
 
+def int_value(value):
+    """Parse race distances and IDs up to four digits without truncating 1200m."""
+    m = re.search(r"\d{1,4}", str(value or ""))
+    return int(m.group()) if m else None
+
 
 def clean_key(value):
     value = str(value or "").strip().casefold()
@@ -155,9 +160,9 @@ def parse_ebayi_full(payload, d: date, track: str) -> list[dict]:
             continue
 
         race_value = pick_exact(obj, ["KOSUNO", "RACENO", "RACE_NO", "RACE", "KOSU"])
-        race_no = pos(race_value or context.get("race_number"))
+        race_no = int_value(race_value or context.get("race_number"))
         distance_value = pick_exact(obj, ["MESAFE", "DISTANCE", "UZUNLUK"])
-        distance = pos(distance_value or context.get("distance")) or 0
+        distance = int_value(distance_value or context.get("distance")) or 0
         if race_no is None or distance < 1000:
             continue
 
