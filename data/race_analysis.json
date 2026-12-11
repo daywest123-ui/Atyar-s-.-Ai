@@ -6,22 +6,22 @@
       {
         "horse": "ÇUBUKLU",
         "start": "2",
-        "probability": 0.12505,
-        "fair_odds": 7.997,
+        "probability": 0.125037,
+        "fair_odds": 7.998,
         "edge": null
       },
       {
-        "horse": "ELİFLİ",
-        "start": "5",
-        "probability": 0.125044,
-        "fair_odds": 7.997,
+        "horse": "NOTİON",
+        "start": "3",
+        "probability": 0.125007,
+        "fair_odds": 8.0,
         "edge": null
       },
       {
-        "horse": "DERMANCAN",
-        "start": "6",
-        "probability": 0.125044,
-        "fair_odds": 7.997,
+        "horse": "DİYARLI DELİBAŞ",
+        "start": "7",
+        "probability": 0.125007,
+        "fair_odds": 8.0,
         "edge": null
       }
     ],
@@ -36,22 +36,22 @@
       {
         "horse": "SELLY SU",
         "start": "9",
-        "probability": 0.09101,
-        "fair_odds": 10.988,
+        "probability": 0.090949,
+        "fair_odds": 10.995,
         "edge": null
       },
       {
-        "horse": "ÇORLİ",
-        "start": "3",
-        "probability": 0.090942,
-        "fair_odds": 10.996,
+        "horse": "ÇİLLİ CAFER",
+        "start": "4",
+        "probability": 0.090931,
+        "fair_odds": 10.997,
         "edge": null
       },
       {
-        "horse": "ASALETHAN",
-        "start": "5",
-        "probability": 0.090916,
-        "fair_odds": 10.999,
+        "horse": "NALDÖKEN",
+        "start": "2",
+        "probability": 0.090925,
+        "fair_odds": 10.998,
         "edge": null
       }
     ],
@@ -66,7 +66,14 @@
       {
         "horse": "LITTLE FLORENTINA",
         "start": "1",
-        "probability": 0.083353,
+        "probability": 0.083354,
+        "fair_odds": 11.997,
+        "edge": null
+      },
+      {
+        "horse": "TOUCH THE LEONI",
+        "start": "11",
+        "probability": 0.083354,
         "fair_odds": 11.997,
         "edge": null
       },
@@ -75,13 +82,6 @@
         "start": "2",
         "probability": 0.083353,
         "fair_odds": 11.997,
-        "edge": null
-      },
-      {
-        "horse": "DREAM SHIP",
-        "start": "4",
-        "probability": 0.083335,
-        "fair_odds": 12.0,
         "edge": null
       }
     ],
@@ -94,24 +94,24 @@
     "field_size": 8,
     "top3": [
       {
-        "horse": "GENÇAY NALAN",
-        "start": "2",
-        "probability": 0.12503,
+        "horse": "CROWN JEWEL",
+        "start": "4",
+        "probability": 0.125034,
         "fair_odds": 7.998,
         "edge": null
       },
       {
-        "horse": "CROWN JEWEL",
-        "start": "4",
-        "probability": 0.125007,
-        "fair_odds": 8.0,
+        "horse": "İCRA",
+        "start": "3",
+        "probability": 0.125016,
+        "fair_odds": 7.999,
         "edge": null
       },
       {
         "horse": "BOREAL",
         "start": "6",
-        "probability": 0.125,
-        "fair_odds": 8.0,
+        "probability": 0.125016,
+        "fair_odds": 7.999,
         "edge": null
       }
     ],
@@ -124,24 +124,24 @@
     "field_size": 9,
     "top3": [
       {
-        "horse": "KOPUK UÇURTMA",
-        "start": "2",
-        "probability": 0.111164,
-        "fair_odds": 8.996,
+        "horse": "NEFESİMOL",
+        "start": "9",
+        "probability": 0.111143,
+        "fair_odds": 8.997,
         "edge": null
       },
       {
-        "horse": "AL SEHER",
-        "start": "3",
-        "probability": 0.111164,
-        "fair_odds": 8.996,
+        "horse": "KURUÇAY",
+        "start": "7",
+        "probability": 0.111132,
+        "fair_odds": 8.998,
         "edge": null
       },
       {
-        "horse": "GEWRE",
-        "start": "6",
-        "probability": 0.11116,
-        "fair_odds": 8.996,
+        "horse": "SÜTLİMAN",
+        "start": "1",
+        "probability": 0.111125,
+        "fair_odds": 8.999,
         "edge": null
       }
     ],
@@ -154,23 +154,23 @@
     "field_size": 8,
     "top3": [
       {
-        "horse": "BORN HERO KG DB SK BB",
-        "start": "3",
-        "probability": 0.125026,
-        "fair_odds": 7.998,
-        "edge": null
-      },
-      {
         "horse": "RUS FARUK",
         "start": "6",
-        "probability": 0.125023,
-        "fair_odds": 7.999,
+        "probability": 0.125032,
+        "fair_odds": 7.998,
         "edge": null
       },
       {
         "horse": "YILMAKENAN",
         "start": "2",
-        "probability": 0.12501,
+        "probability": 0.125027,
+        "fair_odds": 7.998,
+        "edge": null
+      },
+      {
+        "horse": "MEVLÜDE HATUN",
+        "start": "7",
+        "probability": 0.12502,
         "fair_odds": 7.999,
         "edge": null
       }
@@ -186,22 +186,22 @@
       {
         "horse": "GOLDEN RHYTHM",
         "start": "4",
-        "probability": 0.076942,
-        "fair_odds": 12.997,
-        "edge": null
-      },
-      {
-        "horse": "GOOD LUCK LADY",
-        "start": "6",
-        "probability": 0.076928,
-        "fair_odds": 12.999,
+        "probability": 0.076966,
+        "fair_odds": 12.993,
         "edge": null
       },
       {
         "horse": "NOBIL BIGTIME",
         "start": "1",
-        "probability": 0.076922,
-        "fair_odds": 13.0,
+        "probability": 0.076955,
+        "fair_odds": 12.995,
+        "edge": null
+      },
+      {
+        "horse": "GOOD LUCK LADY",
+        "start": "6",
+        "probability": 0.076929,
+        "fair_odds": 12.999,
         "edge": null
       }
     ],

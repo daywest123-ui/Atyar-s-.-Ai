@@ -21,7 +21,7 @@
         "race": "2",
         "reason": "probabilities_near_uniform",
         "mean_data_quality": 0.532,
-        "top_probability": 0.09101,
+        "top_probability": 0.090949,
         "uniform_prior": 0.090909
       },
       {
@@ -38,14 +38,14 @@
         "race": "5",
         "reason": "probabilities_near_uniform",
         "mean_data_quality": 0.651,
-        "top_probability": 0.111164,
+        "top_probability": 0.111143,
         "uniform_prior": 0.111111
       },
       {
         "race": "6",
         "reason": "probabilities_near_uniform",
         "mean_data_quality": 0.643,
-        "top_probability": 0.125026,
+        "top_probability": 0.125032,
         "uniform_prior": 0.125
       }
     ],
@@ -74,7 +74,7 @@
         "race": "2",
         "reason": "probabilities_near_uniform",
         "mean_data_quality": 0.532,
-        "top_probability": 0.09101,
+        "top_probability": 0.090949,
         "uniform_prior": 0.090909
       },
       {
@@ -91,14 +91,14 @@
         "race": "5",
         "reason": "probabilities_near_uniform",
         "mean_data_quality": 0.651,
-        "top_probability": 0.111164,
+        "top_probability": 0.111143,
         "uniform_prior": 0.111111
       },
       {
         "race": "6",
         "reason": "probabilities_near_uniform",
         "mean_data_quality": 0.643,
-        "top_probability": 0.125026,
+        "top_probability": 0.125032,
         "uniform_prior": 0.125
       }
     ],
@@ -127,7 +127,7 @@
         "race": "2",
         "reason": "probabilities_near_uniform",
         "mean_data_quality": 0.532,
-        "top_probability": 0.09101,
+        "top_probability": 0.090949,
         "uniform_prior": 0.090909
       },
       {
@@ -144,14 +144,14 @@
         "race": "5",
         "reason": "probabilities_near_uniform",
         "mean_data_quality": 0.651,
-        "top_probability": 0.111164,
+        "top_probability": 0.111143,
         "uniform_prior": 0.111111
       },
       {
         "race": "6",
         "reason": "probabilities_near_uniform",
         "mean_data_quality": 0.643,
-        "top_probability": 0.125026,
+        "top_probability": 0.125032,
         "uniform_prior": 0.125
       }
     ],
