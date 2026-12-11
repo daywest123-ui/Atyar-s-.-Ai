@@ -13,6 +13,7 @@ sys.path.insert(0, str(ROOT / "src"))
 import history
 from advanced_model import baseline_score, race_group_key
 from backtest import _calibration
+from build_training import rate
 from collector import _parse_ebayi_full
 from results_backfill import parse_ebayi_full
 from sixli_optimizer import optimize
@@ -124,6 +125,13 @@ class DataIntegrityTests(unittest.TestCase):
         self.assertIsNone(rows[0]["jockey_form"])
         self.assertIsNone(rows[0]["trainer_form"])
         self.assertIsNone(rows[0]["weight_score"])
+
+    def test_training_rate_does_not_invent_neutral_history(self):
+        self.assertIsNone(rate([], lambda row: True))
+        self.assertIsNone(rate(
+            [{"finish_position": 1}],
+            lambda row: False,
+        ))
 
     def test_baseline_does_not_inject_missing_hp_as_neutral_evidence(self):
         row = {"recent_form": 80, "hp": None, "history_count": 0}
