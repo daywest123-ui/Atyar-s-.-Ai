@@ -4,29 +4,29 @@
     "field_size": 8,
     "top3": [
       {
+        "horse": "ERSELEFE",
+        "start": "1",
+        "probability": 0.125696,
+        "fair_odds": 7.956,
+        "edge": null
+      },
+      {
         "horse": "ÇUBUKLU",
         "start": "2",
-        "probability": 0.125037,
-        "fair_odds": 7.998,
+        "probability": 0.125109,
+        "fair_odds": 7.993,
         "edge": null
       },
       {
-        "horse": "NOTİON",
-        "start": "3",
-        "probability": 0.125007,
-        "fair_odds": 8.0,
-        "edge": null
-      },
-      {
-        "horse": "DİYARLI DELİBAŞ",
-        "start": "7",
-        "probability": 0.125007,
-        "fair_odds": 8.0,
+        "horse": "GÜNDEĞER",
+        "start": "8",
+        "probability": 0.124922,
+        "fair_odds": 8.005,
         "edge": null
       }
     ],
     "skip_gate": true,
-    "data_quality": 0.5,
+    "data_quality": 0.591,
     "banko_candidate": false
   },
   {
@@ -34,29 +34,29 @@
     "field_size": 11,
     "top3": [
       {
+        "horse": "NALDÖKEN",
+        "start": "2",
+        "probability": 0.091284,
+        "fair_odds": 10.955,
+        "edge": null
+      },
+      {
         "horse": "SELLY SU",
         "start": "9",
-        "probability": 0.090949,
-        "fair_odds": 10.995,
+        "probability": 0.091273,
+        "fair_odds": 10.956,
         "edge": null
       },
       {
         "horse": "ÇİLLİ CAFER",
         "start": "4",
-        "probability": 0.090931,
-        "fair_odds": 10.997,
-        "edge": null
-      },
-      {
-        "horse": "NALDÖKEN",
-        "start": "2",
-        "probability": 0.090925,
-        "fair_odds": 10.998,
+        "probability": 0.091163,
+        "fair_odds": 10.969,
         "edge": null
       }
     ],
     "skip_gate": true,
-    "data_quality": 0.532,
+    "data_quality": 0.537,
     "banko_candidate": false
   },
   {
@@ -64,29 +64,29 @@
     "field_size": 12,
     "top3": [
       {
-        "horse": "LITTLE FLORENTINA",
-        "start": "1",
-        "probability": 0.083354,
-        "fair_odds": 11.997,
-        "edge": null
-      },
-      {
         "horse": "TOUCH THE LEONI",
         "start": "11",
-        "probability": 0.083354,
-        "fair_odds": 11.997,
+        "probability": 0.083631,
+        "fair_odds": 11.957,
         "edge": null
       },
       {
-        "horse": "ZEY ZEY",
-        "start": "2",
-        "probability": 0.083353,
-        "fair_odds": 11.997,
+        "horse": "LADY GALA",
+        "start": "6",
+        "probability": 0.083465,
+        "fair_odds": 11.981,
+        "edge": null
+      },
+      {
+        "horse": "DREAM SHIP",
+        "start": "4",
+        "probability": 0.083448,
+        "fair_odds": 11.984,
         "edge": null
       }
     ],
     "skip_gate": true,
-    "data_quality": 0.333,
+    "data_quality": 0.303,
     "banko_candidate": false
   },
   {
@@ -94,29 +94,29 @@
     "field_size": 8,
     "top3": [
       {
-        "horse": "CROWN JEWEL",
-        "start": "4",
-        "probability": 0.125034,
-        "fair_odds": 7.998,
-        "edge": null
-      },
-      {
         "horse": "İCRA",
         "start": "3",
-        "probability": 0.125016,
-        "fair_odds": 7.999,
+        "probability": 0.126119,
+        "fair_odds": 7.929,
         "edge": null
       },
       {
-        "horse": "BOREAL",
-        "start": "6",
-        "probability": 0.125016,
-        "fair_odds": 7.999,
+        "horse": "CROWN JEWEL",
+        "start": "4",
+        "probability": 0.125126,
+        "fair_odds": 7.992,
+        "edge": null
+      },
+      {
+        "horse": "MEGA LOVE",
+        "start": "1",
+        "probability": 0.124814,
+        "fair_odds": 8.012,
         "edge": null
       }
     ],
     "skip_gate": true,
-    "data_quality": 0.482,
+    "data_quality": 0.489,
     "banko_candidate": false
   },
   {
@@ -124,29 +124,29 @@
     "field_size": 9,
     "top3": [
       {
-        "horse": "NEFESİMOL",
-        "start": "9",
-        "probability": 0.111143,
-        "fair_odds": 8.997,
-        "edge": null
-      },
-      {
-        "horse": "KURUÇAY",
-        "start": "7",
-        "probability": 0.111132,
-        "fair_odds": 8.998,
-        "edge": null
-      },
-      {
         "horse": "SÜTLİMAN",
         "start": "1",
-        "probability": 0.111125,
-        "fair_odds": 8.999,
+        "probability": 0.111873,
+        "fair_odds": 8.939,
+        "edge": null
+      },
+      {
+        "horse": "AL SEHER",
+        "start": "3",
+        "probability": 0.111187,
+        "fair_odds": 8.994,
+        "edge": null
+      },
+      {
+        "horse": "PRENSES MEHLİKA",
+        "start": "4",
+        "probability": 0.111172,
+        "fair_odds": 8.995,
         "edge": null
       }
     ],
     "skip_gate": true,
-    "data_quality": 0.651,
+    "data_quality": 0.707,
     "banko_candidate": false
   },
   {
@@ -154,29 +154,29 @@
     "field_size": 8,
     "top3": [
       {
-        "horse": "RUS FARUK",
-        "start": "6",
-        "probability": 0.125032,
-        "fair_odds": 7.998,
-        "edge": null
-      },
-      {
         "horse": "YILMAKENAN",
         "start": "2",
-        "probability": 0.125027,
-        "fair_odds": 7.998,
+        "probability": 0.126064,
+        "fair_odds": 7.933,
         "edge": null
       },
       {
-        "horse": "MEVLÜDE HATUN",
-        "start": "7",
-        "probability": 0.12502,
+        "horse": "RUS FARUK",
+        "start": "6",
+        "probability": 0.125255,
+        "fair_odds": 7.984,
+        "edge": null
+      },
+      {
+        "horse": "AFTER BURNER",
+        "start": "1",
+        "probability": 0.125016,
         "fair_odds": 7.999,
         "edge": null
       }
     ],
     "skip_gate": true,
-    "data_quality": 0.643,
+    "data_quality": 0.727,
     "banko_candidate": false
   },
   {
@@ -184,29 +184,29 @@
     "field_size": 13,
     "top3": [
       {
-        "horse": "GOLDEN RHYTHM",
-        "start": "4",
-        "probability": 0.076966,
-        "fair_odds": 12.993,
-        "edge": null
-      },
-      {
         "horse": "NOBIL BIGTIME",
         "start": "1",
-        "probability": 0.076955,
-        "fair_odds": 12.995,
+        "probability": 0.077572,
+        "fair_odds": 12.891,
         "edge": null
       },
       {
-        "horse": "GOOD LUCK LADY",
-        "start": "6",
-        "probability": 0.076929,
-        "fair_odds": 12.999,
+        "horse": "MUSHU",
+        "start": "9",
+        "probability": 0.076984,
+        "fair_odds": 12.99,
+        "edge": null
+      },
+      {
+        "horse": "DİANAA",
+        "start": "3",
+        "probability": 0.07696,
+        "fair_odds": 12.994,
         "edge": null
       }
     ],
     "skip_gate": true,
-    "data_quality": 0.297,
+    "data_quality": 0.266,
     "banko_candidate": false
   }
 ]

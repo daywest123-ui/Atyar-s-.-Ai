@@ -4802,9 +4802,12 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-12-04-İzmir Şirinyer Hipodromu-2,2026-12-04,2,İzmir Şirinyer Hipodromu,1900.0,AŞKBAZ,MUSTAFA TEKPETEK,MUSTAFA KAYA,52.0,3,0.0,50.0,50.0,50.0,50.0,68.0,8.52,0,31.0
 2026-12-04-İzmir Şirinyer Hipodromu-2,2026-12-04,2,İzmir Şirinyer Hipodromu,1900.0,CİHAN ŞAHI,ÖMER FARUK ÖZEN,OKAN TAŞDEMİR,56.0,2,0.0,50.0,50.0,50.0,50.0,84.0,2.46,0,34.0
 2026-12-04-İzmir Şirinyer Hipodromu-2,2026-12-04,2,İzmir Şirinyer Hipodromu,1900.0,ERSELEFE,MUSTAFA ÇİÇEK,KEMAL ALTIN,58.0,1,25.0,50.0,0.0,50.0,50.0,92.0,10.93,4,48.0
+2026-12-04-2-İzmir Şirinyer Hipodromu,2026-12-04,2,İzmir Şirinyer Hipodromu,1900.0,ERSELEFE,MUSTAFA ÇİÇEK,KEMAL ALTIN,58.0,1,25.0,50.0,0.0,50.0,50.0,92.0,10.93,4,48.0
 2026-12-04-İzmir Şirinyer Hipodromu-2,2026-12-04,2,İzmir Şirinyer Hipodromu,1900.0,GÜNDEĞER,ONUR YILDIZ,FATİH TOSUN,54.0,4,0.0,50.0,50.0,50.0,50.0,76.0,1.95,0,10.0
+2026-12-04-2-İzmir Şirinyer Hipodromu,2026-12-04,2,İzmir Şirinyer Hipodromu,1900.0,GÜNDEĞER,ONUR YILDIZ,FATİH TOSUN,54.0,4,0.0,50.0,50.0,50.0,50.0,76.0,1.95,0,10.0
 2026-12-04-İzmir Şirinyer Hipodromu-2,2026-12-04,2,İzmir Şirinyer Hipodromu,1900.0,GÜRLER EFE,SİNAN AKŞIN,OKAN TAŞDEMİR,53.0,9,0.0,50.0,50.0,50.0,50.0,72.0,0.61,0,0.0
 2026-12-04-İzmir Şirinyer Hipodromu-2,2026-12-04,2,İzmir Şirinyer Hipodromu,1900.0,KOPUK UÇURTMA,YİĞİTCAN GÖKÇE,SEYİT GÖKÇE,53.0,6,10.0,50.0,50.0,50.0,50.0,72.0,21.26,2,61.0
+2026-12-04-2-İzmir Şirinyer Hipodromu,2026-12-04,2,İzmir Şirinyer Hipodromu,1900.0,KOPUK UÇURTMA,YİĞİTCAN GÖKÇE,SEYİT GÖKÇE,53.0,6,10.0,50.0,50.0,50.0,50.0,72.0,21.26,2,61.0
 2026-12-04-İzmir Şirinyer Hipodromu-2,2026-12-04,2,İzmir Şirinyer Hipodromu,1900.0,SUARTE,HÜSEYİN ŞİMŞEK,ALİCAN ÖKSÜZLER,54.0,8,0.0,50.0,50.0,50.0,50.0,76.0,0.59,0,0.0
 2026-12-04-İzmir Şirinyer Hipodromu-3,2026-12-04,3,İzmir Şirinyer Hipodromu,1600.0,AYDİNÇ,YASİN ŞEREF GÜMÜŞ,SEYİT GÖKÇE,56.0,1,0.0,50.0,50.0,50.0,50.0,84.0,22.33,0,48.0
 2026-12-04-İzmir Şirinyer Hipodromu-3,2026-12-04,3,İzmir Şirinyer Hipodromu,1600.0,GUREGH,ÖMER FARUK ÖZEN,MİTHAT YÜKSEL YILDIRIM,59.5,9,10.0,50.0,0.0,50.0,50.0,98.0,4.54,1,49.0
@@ -4861,6 +4864,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-12-04-İzmir Şirinyer Hipodromu-8,2026-12-04,8,İzmir Şirinyer Hipodromu,2000.0,MARY JANE,NEVZAT AVCİ,FAHRETTİN CEYLAN,56.0,8,0.0,50.0,50.0,50.0,50.0,84.0,13.99,0,31.0
 2026-12-04-İzmir Şirinyer Hipodromu-8,2026-12-04,8,İzmir Şirinyer Hipodromu,2000.0,THREE LETTER,BARAN ÇETİN,SEZGİN CAN GÖZÜNGÜ,52.0,11,0.0,50.0,50.0,50.0,0.0,68.0,0.44,1,17.0
 2026-12-04-İzmir Şirinyer Hipodromu-8,2026-12-04,8,İzmir Şirinyer Hipodromu,2000.0,YILMAKENAN,ONUR YILDIZ,İBRAHİM HALİL BAYDAN,55.0,1,55.0,50.0,46.0,50.0,50.0,80.0,13.91,2,43.0
+2026-12-04-8-İzmir Şirinyer Hipodromu,2026-12-04,8,İzmir Şirinyer Hipodromu,2000.0,YILMAKENAN,ONUR YILDIZ,İBRAHİM HALİL BAYDAN,55.0,1,55.0,50.0,46.0,50.0,50.0,80.0,13.91,2,43.0
 2026-12-04-İzmir Şirinyer Hipodromu-8,2026-12-04,8,İzmir Şirinyer Hipodromu,2000.0,ÇEPNİ,ALİCAN İNCİ,ABDULLAH ATAŞ,55.0,3,0.0,50.0,50.0,50.0,50.0,80.0,11.64,0,61.0
 2026-12-05-Adana Yeşiloba Hipodromu-1,2026-12-05,1,Adana Yeşiloba Hipodromu,1300.0,GRINGA,FATİH SULTAN MEHMET SANSAR,İSMET TEKİNALP,60.0,7,0.0,50.0,50.0,50.0,50.0,100.0,0.0,0,61.0
 2026-12-05-Adana Yeşiloba Hipodromu-1,2026-12-05,1,Adana Yeşiloba Hipodromu,1300.0,KARDAHA,MEHMET AKYAVUZ,SAMET AKYAVUZ,61.0,2,50.0,50.0,0.0,50.0,100.0,96.0,0.0,4,71.0
