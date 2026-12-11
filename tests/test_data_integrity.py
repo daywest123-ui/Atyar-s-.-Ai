@@ -12,8 +12,9 @@ sys.path.insert(0, str(ROOT / "src"))
 
 import history
 from advanced_model import baseline_score, race_group_key
-from backtest import _calibration
+from backtest import _calibration, _race_groups
 from build_training import rate
+from archive_results import filtered, performance
 from collector import _parse_ebayi_full
 from results_backfill import parse_ebayi_full
 from sixli_optimizer import optimize
@@ -125,6 +126,18 @@ class DataIntegrityTests(unittest.TestCase):
         self.assertIsNone(rows[0]["jockey_form"])
         self.assertIsNone(rows[0]["trainer_form"])
         self.assertIsNone(rows[0]["weight_score"])
+
+    def test_archive_features_do_not_invent_neutral_scores(self):
+        self.assertIsNone(performance([]))
+        self.assertIsNone(filtered([], lambda row: True))
+
+    def test_backtest_race_groups_use_date_track_and_race_number(self):
+        rows = [
+            {"race_id": "collision", "race_date": "2026-12-11", "track": "Bursa", "race_number": 1, "horse": "A"},
+            {"race_id": "collision", "race_date": "2026-12-11", "track": "Adana", "race_number": 1, "horse": "B"},
+        ]
+        groups = _race_groups(rows)
+        self.assertEqual(len(groups), 2)
 
     def test_training_rate_does_not_invent_neutral_history(self):
         self.assertIsNone(rate([], lambda row: True))
