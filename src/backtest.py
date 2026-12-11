@@ -93,7 +93,7 @@ def build_leakage_free_rows():
     # arbitrary universal 60 kg reference. Missing weights remain unavailable.
     by_race = defaultdict(list)
     for row in rows:
-        by_race[row["race_id"]].append(row)
+        by_race[_race_key(row)].append(row)
     for group in by_race.values():
         weights = [num(row.get("weight")) for row in group if num(row.get("weight")) > 0]
         if not weights:
@@ -122,10 +122,19 @@ def heuristic_probs(group):
     return [p / total for p in probs]
 
 
+def _race_key(row):
+    race_date = str(row.get("race_date") or row.get("date") or "")
+    track = str(row.get("track") or row.get("hippodrome_id") or "")
+    race_number = str(row.get("race_number") or row.get("race") or "")
+    if race_date and track and race_number:
+        return (race_date, track, race_number)
+    return (str(row.get("race_id") or ""),)
+
+
 def _race_groups(rows):
     grouped = defaultdict(list)
     for r in rows:
-        grouped[r["race_id"]].append(r)
+        grouped[_race_key(r)].append(r)
     return grouped
 
 
@@ -288,7 +297,8 @@ def evaluate_lightgbm(rows, min_train_dates=12):
         target["probability"] = calibrated
 
         # Convert independent horse scores into a race probability distribution.
-        for race_id, idxs in target.groupby("race_id").groups.items():
+        target["_race_key"] = target.apply(lambda row: "|".join(_race_key(row)), axis=1)
+        for race_id, idxs in target.groupby("_race_key").groups.items():
             idxs = list(idxs)
             scores = [max(float(target.loc[i, "probability"]), 1e-9) for i in idxs]
             total = sum(scores)
