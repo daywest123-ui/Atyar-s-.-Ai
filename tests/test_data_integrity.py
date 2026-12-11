@@ -12,7 +12,7 @@ sys.path.insert(0, str(ROOT / "src"))
 
 import history
 from advanced_model import baseline_score, race_group_key
-from backtest import _calibration, _race_groups
+from backtest import _binary_metrics, _calibration, _race_groups
 from build_training import rate
 from archive_results import filtered, performance
 from collector import _parse_ebayi_full
@@ -138,6 +138,17 @@ class DataIntegrityTests(unittest.TestCase):
         ]
         groups = _race_groups(rows)
         self.assertEqual(len(groups), 2)
+
+    def test_backtest_metrics_keep_track_identity_when_race_ids_collide(self):
+        rows = [
+            {"race_id": "collision", "race_date": "2026-12-11", "track": "Bursa", "race_number": 1, "horse": "A", "finish_position": 1, "probability": 0.7},
+            {"race_id": "collision", "race_date": "2026-12-11", "track": "Bursa", "race_number": 1, "horse": "B", "finish_position": 2, "probability": 0.3},
+            {"race_id": "collision", "race_date": "2026-12-11", "track": "Adana", "race_number": 1, "horse": "C", "finish_position": 2, "probability": 0.4},
+            {"race_id": "collision", "race_date": "2026-12-11", "track": "Adana", "race_number": 1, "horse": "D", "finish_position": 1, "probability": 0.6},
+        ]
+        metrics = _binary_metrics(rows)
+        self.assertEqual(metrics["races"], 2)
+        self.assertEqual(metrics["top1_hit_rate"], 1.0)
 
     def test_training_rate_does_not_invent_neutral_history(self):
         self.assertIsNone(rate([], lambda row: True))
