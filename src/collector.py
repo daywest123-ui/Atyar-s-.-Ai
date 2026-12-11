@@ -78,7 +78,7 @@ def _link_text(node) -> str:
 def _safe_int(value: str | None) -> int | None:
     if not value:
         return None
-    m = re.search(r"\d+", value)
+    m = re.search(r"\d+", str(value))
     return int(m.group()) if m else None
 
 
