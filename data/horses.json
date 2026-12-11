@@ -22,7 +22,7 @@
     "weight_score": 50.0,
     "distance": 1900,
     "scratched": false,
-    "history_count": 4,
+    "history_count": 2,
     "history_source_status": "local_tjk_archive",
     "history_sample": [
       {
@@ -38,34 +38,6 @@
         "hp": 51.0,
         "AGF1": 0.0,
         "odds": 15.9
-      },
-      {
-        "race_date": "2026-09-08",
-        "race_number": "9",
-        "horse_name": "ERSELEFE",
-        "result": "7",
-        "hippodrome_id": "Kocaeli Kartepe Hipodromu",
-        "distance": 2000.0,
-        "jockey": "YİĞİTCAN GÖKÇE",
-        "trainer": "NİHAT KAYA",
-        "weight": 54.0,
-        "hp": 51.0,
-        "AGF1": 0.0,
-        "odds": 15.9
-      },
-      {
-        "race_date": "2026-08-28",
-        "race_number": "10",
-        "horse_name": "ERSELEFE",
-        "result": "5",
-        "hippodrome_id": "Bursa Osmangazi Hipodromu",
-        "distance": 1400.0,
-        "jockey": "YİĞİTCAN GÖKÇE",
-        "trainer": "ENGİN ALTIN",
-        "weight": 56.0,
-        "hp": 51.0,
-        "AGF1": 0.0,
-        "odds": 31.75
       },
       {
         "race_date": "2026-08-28",
@@ -106,23 +78,9 @@
     "weight_score": 50.0,
     "distance": 1900,
     "scratched": false,
-    "history_count": 2,
+    "history_count": 1,
     "history_source_status": "local_tjk_archive",
     "history_sample": [
-      {
-        "race_date": "2026-09-11",
-        "race_number": "3",
-        "horse_name": "ÇUBUKLU",
-        "result": "5",
-        "hippodrome_id": "Bursa Osmangazi Hipodromu",
-        "distance": 2000.0,
-        "jockey": "ONUR ÖZTÜRK",
-        "trainer": "AHMET ÖCAL",
-        "weight": 58.0,
-        "hp": 36.0,
-        "AGF1": 7.88,
-        "odds": 8.4
-      },
       {
         "race_date": "2026-09-11",
         "race_number": "3",
@@ -189,7 +147,7 @@
     "weight_score": 50.0,
     "distance": 1900,
     "scratched": false,
-    "history_count": 8,
+    "history_count": 4,
     "history_source_status": "local_tjk_archive",
     "history_sample": [
       {
@@ -207,34 +165,6 @@
         "odds": 7.9
       },
       {
-        "race_date": "2026-09-18",
-        "race_number": "7",
-        "horse_name": "İHTİMAL",
-        "result": "17",
-        "hippodrome_id": "Bursa Osmangazi Hipodromu",
-        "distance": 1200.0,
-        "jockey": "AHMET EFEKAN ELMAS",
-        "trainer": "TEKİN BİRİCİK",
-        "weight": 52.0,
-        "hp": 30.0,
-        "AGF1": 9.29,
-        "odds": 7.9
-      },
-      {
-        "race_date": "2026-09-11",
-        "race_number": "3",
-        "horse_name": "İHTİMAL",
-        "result": "2",
-        "hippodrome_id": "Bursa Osmangazi Hipodromu",
-        "distance": 2000.0,
-        "jockey": "CEMAL PASO",
-        "trainer": "TEKİN BİRİCİK",
-        "weight": 52.0,
-        "hp": 8.0,
-        "AGF1": 3.41,
-        "odds": 22.55
-      },
-      {
         "race_date": "2026-09-11",
         "race_number": "3",
         "horse_name": "İHTİMAL",
@@ -261,34 +191,6 @@
         "hp": 8.0,
         "AGF1": 0.0,
         "odds": 38.05
-      },
-      {
-        "race_date": "2026-08-31",
-        "race_number": "10",
-        "horse_name": "İHTİMAL",
-        "result": "8",
-        "hippodrome_id": "Bursa Osmangazi Hipodromu",
-        "distance": 1800.0,
-        "jockey": "SERCAN TIRPAN",
-        "trainer": "TEKİN BİRİCİK",
-        "weight": 52.0,
-        "hp": 8.0,
-        "AGF1": 0.0,
-        "odds": 38.05
-      },
-      {
-        "race_date": "2026-08-24",
-        "race_number": "1",
-        "horse_name": "İHTİMAL",
-        "result": "8",
-        "hippodrome_id": "Bursa Osmangazi Hipodromu",
-        "distance": 2200.0,
-        "jockey": "RÜZGAR YILDIZ",
-        "trainer": "TEKİN BİRİCİK",
-        "weight": 50.0,
-        "hp": 8.0,
-        "AGF1": 0.27,
-        "odds": 62.7
       },
       {
         "race_date": "2026-08-24",
@@ -371,23 +273,9 @@
     "weight_score": 50.0,
     "distance": 1900,
     "scratched": false,
-    "history_count": 2,
+    "history_count": 1,
     "history_source_status": "local_tjk_archive",
     "history_sample": [
-      {
-        "race_date": "2026-08-31",
-        "race_number": "10",
-        "horse_name": "DERMANCAN",
-        "result": "15",
-        "hippodrome_id": "Bursa Osmangazi Hipodromu",
-        "distance": 1800.0,
-        "jockey": "GÖRKEM ÖZÇELİK",
-        "trainer": "KIVANÇ KINAY",
-        "weight": 54.0,
-        "hp": 34.0,
-        "AGF1": 0.0,
-        "odds": 28.7
-      },
       {
         "race_date": "2026-08-31",
         "race_number": "10",
@@ -441,7 +329,7 @@
     "track": "Bursa",
     "jockey": "O.ATMACA",
     "trainer": "",
-    "owner": "YÜK. GÖKTÜRK 18 7 12 000064 7'Lİ PLASE Bu koşudan başlar, 7'Lİ GANYAN Bu koşudan başlar, 1. 3'LÜ GANYAN, 1. ÇİFTE Bu koşudanbaşlar, GANYAN, İKİLİ, SIRALI İKİLİ, ÜÇLÜ BAHİS, PLASE, SABİT GANYAN, SABİT İKİLİ, SABİT SIRALIİKİLİ, SABİT İLK 2, SABİT İLK 3, SABİT İLK 4 2. Koşu 14.30 Handikap 15 /H2, 2 Yaşlı İngilizler, kg 1400m. Kum İkramiye: 1.)490.000TL 2.)196.000TL 3.)98.000TL 4.)49.000TL 5.)24.500TL E.İ.D:1.24.07",
+    "owner": "YÜK. GÖKTÜRK 18 7 12 000064 7'Lİ PLASE Bu koşudan başlar, 7'Lİ GANYAN Bu koşudan başlar, 1. 3'LÜ GANYAN, 1. ÇİFTE Bu koşudanbaşlar, GANYAN, İKİLİ, SIRALI İKİLİ, ÜÇLÜ BAHİS, PLASE, SABİT GANYAN, SABİT İKİLİ, SABİT SIRALIİKİLİ, SABİT İLK 2, SABİT İLK 3, SABİT İLK 4, SABİT KİM GEÇER 2. Koşu 14.30 Handikap 15 /H2, 2 Yaşlı İngilizler, kg 1400m. Kum İkramiye: 1.)490.000TL 2.)196.000TL 3.)98.000TL 4.)49.000TL 5.)24.500TL E.İ.D:1.24.07",
     "age": "4y",
     "form": "",
     "weight": 52.0,
@@ -744,7 +632,7 @@
     "weight_score": 50.0,
     "distance": 1400,
     "scratched": false,
-    "history_count": 4,
+    "history_count": 2,
     "history_source_status": "local_tjk_archive",
     "history_sample": [
       {
@@ -760,34 +648,6 @@
         "hp": 0.0,
         "AGF1": 2.61,
         "odds": 28.9
-      },
-      {
-        "race_date": "2026-09-08",
-        "race_number": "4",
-        "horse_name": "STEEL HUNTER",
-        "result": "7",
-        "hippodrome_id": "Kocaeli Kartepe Hipodromu",
-        "distance": 1400.0,
-        "jockey": "BEKİR MERT MIRIK",
-        "trainer": "ÖMER FARUK TAŞDELEN",
-        "weight": 57.0,
-        "hp": 0.0,
-        "AGF1": 2.61,
-        "odds": 28.9
-      },
-      {
-        "race_date": "2026-08-25",
-        "race_number": "1",
-        "horse_name": "STEEL HUNTER",
-        "result": "8",
-        "hippodrome_id": "Kocaeli Kartepe Hipodromu",
-        "distance": 1200.0,
-        "jockey": "SALİH ÇELİK",
-        "trainer": "ÖMER FARUK TAŞDELEN",
-        "weight": 57.0,
-        "hp": 0.0,
-        "AGF1": 3.61,
-        "odds": 14.85
       },
       {
         "race_date": "2026-08-25",
@@ -884,7 +744,7 @@
     "track": "Bursa",
     "jockey": "A.YILDIZ",
     "trainer": "",
-    "owner": "MUR. DİNİZ 38 84 20 441 6'LI GANYAN Bu koşudan başlar, 2. ÇİFTE Bu koşudan başlar, GANYAN, İKİLİ, SIRALI İKİLİ, SABİTGANYAN, SABİT İKİLİ, SABİT SIRALI İKİLİ, SABİT İLK 2, SABİT İLK 3, SABİT İLK 4, SABİT İLK 5 3. Koşu 15.00 Maiden/Dişi, 2 Yaşlı İngilizler, 57.00 kg 1300m. Kum İkramiye: 1.)545.000TL 2.)218.000TL 3.)109.000TL 4.)54.500TL 5.)27.250TL E.İ.D:1.18.11",
+    "owner": "MUR. DİNİZ 38 84 20 441 6'LI GANYAN Bu koşudan başlar, 2. ÇİFTE Bu koşudan başlar, GANYAN, İKİLİ, SIRALI İKİLİ, SABİTGANYAN, SABİT İKİLİ, SABİT SIRALI İKİLİ, SABİT İLK 2, SABİT İLK 3, SABİT İLK 4, SABİT KİM GEÇER,SABİT İLK 5 3. Koşu 15.00 Maiden/Dişi, 2 Yaşlı İngilizler, 57.00 kg 1300m. Kum İkramiye: 1.)545.000TL 2.)218.000TL 3.)109.000TL 4.)54.500TL 5.)27.250TL E.İ.D:1.18.11",
     "age": "2y",
     "form": "",
     "weight": 53.0,
@@ -1082,7 +942,7 @@
     ]
   },
   {
-    "horse": "EYLÜL MASALI",
+    "horse": "EYLÜL MASALI DB SK (K)",
     "race": "3",
     "race_number": 3,
     "date": "2026-12-11",
@@ -1295,23 +1155,9 @@
     "weight_score": 50.0,
     "distance": 1300,
     "scratched": false,
-    "history_count": 2,
+    "history_count": 1,
     "history_source_status": "local_tjk_archive",
     "history_sample": [
-      {
-        "race_date": "2026-09-11",
-        "race_number": "2",
-        "horse_name": "TOUCH THE LEONI",
-        "result": "3",
-        "hippodrome_id": "Bursa Osmangazi Hipodromu",
-        "distance": 1300.0,
-        "jockey": "CEM ALTUN",
-        "trainer": "AHMET MANTAŞ",
-        "weight": 57.0,
-        "hp": 0.0,
-        "AGF1": 7.83,
-        "odds": 12.2
-      },
       {
         "race_date": "2026-09-11",
         "race_number": "2",
@@ -1599,23 +1445,9 @@
     "weight_score": 50.0,
     "distance": 2000,
     "scratched": false,
-    "history_count": 2,
+    "history_count": 1,
     "history_source_status": "local_tjk_archive",
     "history_sample": [
-      {
-        "race_date": "2026-08-31",
-        "race_number": "3",
-        "horse_name": "BLACK BLAZE",
-        "result": "3",
-        "hippodrome_id": "Bursa Osmangazi Hipodromu",
-        "distance": 1400.0,
-        "jockey": "ALİ YILDIZ",
-        "trainer": "TUNCAY ATEŞ",
-        "weight": 56.0,
-        "hp": 25.0,
-        "AGF1": 2.79,
-        "odds": 20.5
-      },
       {
         "race_date": "2026-08-31",
         "race_number": "3",
@@ -1642,7 +1474,7 @@
     "track": "Bursa",
     "jockey": "İ.DİNAR",
     "trainer": "",
-    "owner": "BAT. ŞOLPAN 39 18 12 068530 4'LÜ GANYAN, 4. ÇİFTE Bu koşudan başlar, GANYAN, İKİLİ, SIRALI İKİLİ, ÜÇLÜ BAHİS, PLASE, SABİTGANYAN, SABİT İKİLİ, SABİT SIRALI İKİLİ, SABİT İLK 2, SABİT İLK 3, SABİT İLK 4 5. Koşu 16.00 Handikap 16/DHÖW/Dişi /H2, 4 ve Yukarı Araplar, kg 2100m. Kum İkramiye: 1.)630.000TL 2.)252.000TL 3.)126.000TL 4.)63.000TL 5.)31.500TL E.İ.D:2.25.90",
+    "owner": "BAT. ŞOLPAN 39 18 12 068530 4'LÜ GANYAN, 4. ÇİFTE Bu koşudan başlar, GANYAN, İKİLİ, SIRALI İKİLİ, ÜÇLÜ BAHİS, PLASE, SABİTGANYAN, SABİT İKİLİ, SABİT SIRALI İKİLİ, SABİT İLK 2, SABİT İLK 3, SABİT İLK 4, SABİT KİM GEÇER 5. Koşu 16.00 Handikap 16/DHÖW/Dişi /H2, 4 ve Yukarı Araplar, kg 2100m. Kum İkramiye: 1.)630.000TL 2.)252.000TL 3.)126.000TL 4.)63.000TL 5.)31.500TL E.İ.D:2.25.90",
     "age": "3y",
     "form": "",
     "weight": 52.0,
@@ -1682,7 +1514,7 @@
     "weight_score": 50.0,
     "distance": 2100,
     "scratched": false,
-    "history_count": 6,
+    "history_count": 3,
     "history_source_status": "local_tjk_archive",
     "history_sample": [
       {
@@ -1700,20 +1532,6 @@
         "odds": 8.7
       },
       {
-        "race_date": "2026-09-14",
-        "race_number": "5",
-        "horse_name": "SÜTLİMAN",
-        "result": "4",
-        "hippodrome_id": "Bursa Osmangazi Hipodromu",
-        "distance": 2200.0,
-        "jockey": "CEMAL PASO",
-        "trainer": "SALİH BAYDAN",
-        "weight": 59.5,
-        "hp": 56.0,
-        "AGF1": 4.9,
-        "odds": 8.7
-      },
-      {
         "race_date": "2026-09-07",
         "race_number": "8",
         "horse_name": "SÜTLİMAN",
@@ -1726,34 +1544,6 @@
         "hp": 48.0,
         "AGF1": 0.0,
         "odds": 14.75
-      },
-      {
-        "race_date": "2026-09-07",
-        "race_number": "8",
-        "horse_name": "SÜTLİMAN",
-        "result": "1",
-        "hippodrome_id": "Bursa Osmangazi Hipodromu",
-        "distance": 1700.0,
-        "jockey": "ONUR YILDIZ",
-        "trainer": "SALİH BAYDAN",
-        "weight": 56.0,
-        "hp": 48.0,
-        "AGF1": 0.0,
-        "odds": 14.75
-      },
-      {
-        "race_date": "2026-08-31",
-        "race_number": "5",
-        "horse_name": "SÜTLİMAN",
-        "result": "5",
-        "hippodrome_id": "Bursa Osmangazi Hipodromu",
-        "distance": 2000.0,
-        "jockey": "CEMAL PASO",
-        "trainer": "SALİH BAYDAN",
-        "weight": 57.0,
-        "hp": 48.0,
-        "AGF1": 23.33,
-        "odds": 3.6
       },
       {
         "race_date": "2026-08-31",
@@ -1794,23 +1584,9 @@
     "weight_score": 50.0,
     "distance": 2100,
     "scratched": false,
-    "history_count": 2,
+    "history_count": 1,
     "history_source_status": "local_tjk_archive",
     "history_sample": [
-      {
-        "race_date": "2026-08-28",
-        "race_number": "10",
-        "horse_name": "KOPUK UÇURTMA",
-        "result": "7",
-        "hippodrome_id": "Bursa Osmangazi Hipodromu",
-        "distance": 1400.0,
-        "jockey": "EFE AKPINAR",
-        "trainer": "YASİN TAŞKIN",
-        "weight": 58.5,
-        "hp": 58.0,
-        "AGF1": 0.0,
-        "odds": 15.85
-      },
       {
         "race_date": "2026-08-28",
         "race_number": "10",
@@ -1892,7 +1668,7 @@
     "weight_score": 50.0,
     "distance": 2100,
     "scratched": false,
-    "history_count": 6,
+    "history_count": 3,
     "history_source_status": "local_tjk_archive",
     "history_sample": [
       {
@@ -1910,20 +1686,6 @@
         "odds": 17.3
       },
       {
-        "race_date": "2026-09-11",
-        "race_number": "7",
-        "horse_name": "PRENSES MEHLİKA",
-        "result": "19",
-        "hippodrome_id": "Bursa Osmangazi Hipodromu",
-        "distance": 1400.0,
-        "jockey": "ONUR ATMACA",
-        "trainer": "KAZIM ŞENGEL",
-        "weight": 61.0,
-        "hp": 56.0,
-        "AGF1": 3.15,
-        "odds": 17.3
-      },
-      {
         "race_date": "2026-08-31",
         "race_number": "5",
         "horse_name": "PRENSES MEHLİKA",
@@ -1936,34 +1698,6 @@
         "hp": 56.0,
         "AGF1": 4.82,
         "odds": 14.05
-      },
-      {
-        "race_date": "2026-08-31",
-        "race_number": "5",
-        "horse_name": "PRENSES MEHLİKA",
-        "result": "4",
-        "hippodrome_id": "Bursa Osmangazi Hipodromu",
-        "distance": 2000.0,
-        "jockey": "ONUR ATMACA",
-        "trainer": "KAZIM ŞENGEL",
-        "weight": 61.0,
-        "hp": 56.0,
-        "AGF1": 4.82,
-        "odds": 14.05
-      },
-      {
-        "race_date": "2026-08-25",
-        "race_number": "3",
-        "horse_name": "PRENSES MEHLİKA",
-        "result": "9",
-        "hippodrome_id": "Kocaeli Kartepe Hipodromu",
-        "distance": 1500.0,
-        "jockey": "UĞUR LEVENT",
-        "trainer": "KAZIM ŞENGEL",
-        "weight": 60.0,
-        "hp": 58.0,
-        "AGF1": 5.25,
-        "odds": 16.65
       },
       {
         "race_date": "2026-08-25",
@@ -2031,23 +1765,9 @@
     "weight_score": 50.0,
     "distance": 2100,
     "scratched": false,
-    "history_count": 2,
+    "history_count": 1,
     "history_source_status": "local_tjk_archive",
     "history_sample": [
-      {
-        "race_date": "2026-08-31",
-        "race_number": "5",
-        "horse_name": "GEWRE",
-        "result": "6",
-        "hippodrome_id": "Bursa Osmangazi Hipodromu",
-        "distance": 2000.0,
-        "jockey": "ONUR YILDIZ",
-        "trainer": "HAKAN DEMİRBAŞ",
-        "weight": 56.0,
-        "hp": 46.0,
-        "AGF1": 8.34,
-        "odds": 8.95
-      },
       {
         "race_date": "2026-08-31",
         "race_number": "5",
@@ -2214,7 +1934,7 @@
     "track": "Bursa",
     "jockey": "O.ATMACA",
     "trainer": "",
-    "owner": "FAT. ÇULCU 29 14 7 308400 [(1)SÜTLİMAN, (5)BEDİZ DE FAUST], ekuridir . 2. 3'LÜ GANYAN, 5. ÇİFTE Bu koşudan başlar, GANYAN, İKİLİ, SIRALI İKİLİ, ÜÇLÜ BAHİS, PLASE, SABİTGANYAN, SABİT İKİLİ, SABİT SIRALI İKİLİ, SABİT İLK 2, SABİT İLK 3, SABİT İLK 4 6. Koşu 16.30 ŞARTLI 5, 3 Yaşlı İngilizler, 58.00 kg 2100m. Kum İkramiye: 1.)630.000TL 2.)252.000TL 3.)126.000TL 4.)63.000TL 5.)31.500TL E.İ.D:2.10.76",
+    "owner": "FAT. ÇULCU 29 14 7 308400 [(1)SÜTLİMAN, (5)BEDİZ DE FAUST], ekuridir . 2. 3'LÜ GANYAN, 5. ÇİFTE Bu koşudan başlar, GANYAN, İKİLİ, SIRALI İKİLİ, ÜÇLÜ BAHİS, PLASE, SABİTGANYAN, SABİT İKİLİ, SABİT SIRALI İKİLİ, SABİT İLK 2, SABİT İLK 3, SABİT İLK 4, SABİT KİM GEÇER 6. Koşu 16.30 ŞARTLI 5, 3 Yaşlı İngilizler, 58.00 kg 2100m. Kum İkramiye: 1.)630.000TL 2.)252.000TL 3.)126.000TL 4.)63.000TL 5.)31.500TL E.İ.D:2.10.76",
     "age": "4y",
     "form": "",
     "weight": 52.0,
@@ -2227,23 +1947,9 @@
     "weight_score": 50.0,
     "distance": 2100,
     "scratched": false,
-    "history_count": 2,
+    "history_count": 1,
     "history_source_status": "local_tjk_archive",
     "history_sample": [
-      {
-        "race_date": "2026-08-31",
-        "race_number": "5",
-        "horse_name": "NEFESİMOL",
-        "result": "3",
-        "hippodrome_id": "Bursa Osmangazi Hipodromu",
-        "distance": 2000.0,
-        "jockey": "RECEP KETME",
-        "trainer": "BAYRAM KOCAKAYA",
-        "weight": 52.0,
-        "hp": 30.0,
-        "AGF1": 2.51,
-        "odds": 23.6
-      },
       {
         "race_date": "2026-08-31",
         "race_number": "5",
@@ -2283,7 +1989,7 @@
     "weight_score": 50.0,
     "distance": 2100,
     "scratched": false,
-    "history_count": 4,
+    "history_count": 2,
     "history_source_status": "local_tjk_archive",
     "history_sample": [
       {
@@ -2299,34 +2005,6 @@
         "hp": 55.0,
         "AGF1": 3.94,
         "odds": 8.55
-      },
-      {
-        "race_date": "2026-09-07",
-        "race_number": "6",
-        "horse_name": "AFTER BURNER",
-        "result": "8",
-        "hippodrome_id": "Bursa Osmangazi Hipodromu",
-        "distance": 1400.0,
-        "jockey": "CEM ALTUN",
-        "trainer": "KENAN KAYALIK",
-        "weight": 52.5,
-        "hp": 55.0,
-        "AGF1": 3.94,
-        "odds": 8.55
-      },
-      {
-        "race_date": "2026-08-24",
-        "race_number": "7",
-        "horse_name": "AFTER BURNER",
-        "result": "3",
-        "hippodrome_id": "Bursa Osmangazi Hipodromu",
-        "distance": 2200.0,
-        "jockey": "EFE AKPINAR",
-        "trainer": "KENAN KAYALIK",
-        "weight": 58.5,
-        "hp": 55.0,
-        "AGF1": 0.0,
-        "odds": 8.7
       },
       {
         "race_date": "2026-08-24",
@@ -2436,7 +2114,7 @@
     "weight_score": 50.0,
     "distance": 2100,
     "scratched": false,
-    "history_count": 4,
+    "history_count": 2,
     "history_source_status": "local_tjk_archive",
     "history_sample": [
       {
@@ -2452,34 +2130,6 @@
         "hp": 49.0,
         "AGF1": 26.78,
         "odds": 2.95
-      },
-      {
-        "race_date": "2026-09-08",
-        "race_number": "1",
-        "horse_name": "LAKE EAGLE",
-        "result": "5",
-        "hippodrome_id": "Kocaeli Kartepe Hipodromu",
-        "distance": 1900.0,
-        "jockey": "EFE AKPINAR",
-        "trainer": "FERDİ KIRAN",
-        "weight": 59.0,
-        "hp": 49.0,
-        "AGF1": 26.78,
-        "odds": 2.95
-      },
-      {
-        "race_date": "2026-08-28",
-        "race_number": "4",
-        "horse_name": "LAKE EAGLE",
-        "result": "1",
-        "hippodrome_id": "Bursa Osmangazi Hipodromu",
-        "distance": 2100.0,
-        "jockey": "CEM ALTUN",
-        "trainer": "FERDİ KIRAN",
-        "weight": 53.5,
-        "hp": 42.0,
-        "AGF1": 18.46,
-        "odds": 4.85
       },
       {
         "race_date": "2026-08-28",
@@ -2618,23 +2268,9 @@
     "weight_score": 50.0,
     "distance": 2100,
     "scratched": false,
-    "history_count": 2,
+    "history_count": 1,
     "history_source_status": "local_tjk_archive",
     "history_sample": [
-      {
-        "race_date": "2026-08-31",
-        "race_number": "9",
-        "horse_name": "MEVLÜDE HATUN",
-        "result": "3",
-        "hippodrome_id": "Bursa Osmangazi Hipodromu",
-        "distance": 1400.0,
-        "jockey": "NEVZAT AVCİ",
-        "trainer": "İBRAHİM KIZILDAĞ",
-        "weight": 56.0,
-        "hp": 26.0,
-        "AGF1": 0.0,
-        "odds": 8.35
-      },
       {
         "race_date": "2026-08-31",
         "race_number": "9",
@@ -2661,7 +2297,7 @@
     "track": "Bursa",
     "jockey": "C.ALTUN",
     "trainer": "",
-    "owner": "İBR. TAŞEL 33 31 10 742604 6. ÇİFTE Bu koşudan başlar, GANYAN, İKİLİ, SIRALI İKİLİ, ÜÇLÜ BAHİS, PLASE, SABİT GANYAN, SABİTİKİLİ, SABİT SIRALI İKİLİ, SABİT İLK 2, SABİT İLK 3, SABİT İLK 4 7. Koşu 17.00 Maiden/Dişi, 2 Yaşlı İngilizler, 57.00 kg 1300m. Kum İkramiye: 1.)545.000TL 2.)218.000TL 3.)109.000TL 4.)54.500TL 5.)27.250TL E.İ.D:1.18.11",
+    "owner": "İBR. TAŞEL 33 31 10 742604 6. ÇİFTE Bu koşudan başlar, GANYAN, İKİLİ, SIRALI İKİLİ, ÜÇLÜ BAHİS, PLASE, SABİT GANYAN, SABİTİKİLİ, SABİT SIRALI İKİLİ, SABİT İLK 2, SABİT İLK 3, SABİT İLK 4, SABİT KİM GEÇER 7. Koşu 17.00 Maiden/Dişi, 2 Yaşlı İngilizler, 57.00 kg 1300m. Kum İkramiye: 1.)545.000TL 2.)218.000TL 3.)109.000TL 4.)54.500TL 5.)27.250TL E.İ.D:1.18.11",
     "age": "3y",
     "form": "",
     "weight": 53.0,
@@ -2716,7 +2352,7 @@
     "weight_score": 50.0,
     "distance": 1300,
     "scratched": false,
-    "history_count": 4,
+    "history_count": 2,
     "history_source_status": "local_tjk_archive",
     "history_sample": [
       {
@@ -2732,34 +2368,6 @@
         "hp": 0.0,
         "AGF1": 14.21,
         "odds": 5.95
-      },
-      {
-        "race_date": "2026-09-08",
-        "race_number": "4",
-        "horse_name": "NOBIL BIGTIME",
-        "result": "3",
-        "hippodrome_id": "Kocaeli Kartepe Hipodromu",
-        "distance": 1400.0,
-        "jockey": "AKIN SÖZEN",
-        "trainer": "NURHAN BAKIR",
-        "weight": 57.0,
-        "hp": 0.0,
-        "AGF1": 14.21,
-        "odds": 5.95
-      },
-      {
-        "race_date": "2026-08-25",
-        "race_number": "4",
-        "horse_name": "NOBIL BIGTIME",
-        "result": "3",
-        "hippodrome_id": "Kocaeli Kartepe Hipodromu",
-        "distance": 1200.0,
-        "jockey": "MAHMUT TURAN",
-        "trainer": "NURHAN BAKIR",
-        "weight": 57.0,
-        "hp": 0.0,
-        "AGF1": 0.5,
-        "odds": 41.75
       },
       {
         "race_date": "2026-08-25",

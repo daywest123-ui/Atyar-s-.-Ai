@@ -4,24 +4,24 @@
     "field_size": 8,
     "top3": [
       {
-        "horse": "ELİFLİ",
-        "start": "5",
-        "probability": 0.125063,
-        "fair_odds": 7.996,
-        "edge": null
-      },
-      {
-        "horse": "İHTİMAL",
-        "start": "4",
-        "probability": 0.124999,
-        "fair_odds": 8.0,
-        "edge": null
-      },
-      {
         "horse": "ÇUBUKLU",
         "start": "2",
-        "probability": 0.124997,
-        "fair_odds": 8.0,
+        "probability": 0.12505,
+        "fair_odds": 7.997,
+        "edge": null
+      },
+      {
+        "horse": "ELİFLİ",
+        "start": "5",
+        "probability": 0.125044,
+        "fair_odds": 7.997,
+        "edge": null
+      },
+      {
+        "horse": "DERMANCAN",
+        "start": "6",
+        "probability": 0.125044,
+        "fair_odds": 7.997,
         "edge": null
       }
     ],
@@ -66,14 +66,14 @@
       {
         "horse": "LITTLE FLORENTINA",
         "start": "1",
-        "probability": 0.083354,
+        "probability": 0.083353,
         "fair_odds": 11.997,
         "edge": null
       },
       {
         "horse": "ZEY ZEY",
         "start": "2",
-        "probability": 0.083354,
+        "probability": 0.083353,
         "fair_odds": 11.997,
         "edge": null
       },
@@ -96,15 +96,15 @@
       {
         "horse": "GENÇAY NALAN",
         "start": "2",
-        "probability": 0.125031,
+        "probability": 0.12503,
         "fair_odds": 7.998,
         "edge": null
       },
       {
         "horse": "CROWN JEWEL",
         "start": "4",
-        "probability": 0.125008,
-        "fair_odds": 7.999,
+        "probability": 0.125007,
+        "fair_odds": 8.0,
         "edge": null
       },
       {
@@ -124,24 +124,24 @@
     "field_size": 9,
     "top3": [
       {
+        "horse": "KOPUK UÇURTMA",
+        "start": "2",
+        "probability": 0.111164,
+        "fair_odds": 8.996,
+        "edge": null
+      },
+      {
         "horse": "AL SEHER",
         "start": "3",
-        "probability": 0.111179,
-        "fair_odds": 8.995,
+        "probability": 0.111164,
+        "fair_odds": 8.996,
         "edge": null
       },
       {
         "horse": "GEWRE",
         "start": "6",
-        "probability": 0.111112,
-        "fair_odds": 9.0,
-        "edge": null
-      },
-      {
-        "horse": "MEVHİDE HANIM",
-        "start": "8",
-        "probability": 0.111112,
-        "fair_odds": 9.0,
+        "probability": 0.11116,
+        "fair_odds": 8.996,
         "edge": null
       }
     ],
@@ -200,7 +200,7 @@
       {
         "horse": "NOBIL BIGTIME",
         "start": "1",
-        "probability": 0.076925,
+        "probability": 0.076922,
         "fair_odds": 13.0,
         "edge": null
       }
