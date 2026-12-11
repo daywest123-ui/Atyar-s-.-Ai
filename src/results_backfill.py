@@ -139,8 +139,8 @@ def parse_ebayi_full(payload, d: date, track: str) -> list[dict]:
 
     out = []
     seen = set()
-    horse_aliases = ["ATADI", "ATADI3", "AT_ADI", "HORSE_NAME", "HORSE"]
-    finish_aliases = ["SONUCNO", "FINISHPOSITION", "FINISH_POSITION", "RESULT", "DERECE_SIRA"]
+    horse_aliases = ["AD", "ATADI", "ATADI3", "AT_ADI", "HORSE_NAME", "HORSE"]
+    finish_aliases = ["SONUC", "SONUCNO", "FINISHPOSITION", "FINISH_POSITION", "RESULT", "DERECE_SIRA"]
 
     for obj, context in walk_records(payload):
         horse_value = pick_exact(obj, horse_aliases)

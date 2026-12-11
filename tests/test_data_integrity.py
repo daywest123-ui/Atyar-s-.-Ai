@@ -35,6 +35,35 @@ class DataIntegrityTests(unittest.TestCase):
         self.assertEqual(rows[0]["horse"], "HIZLI AT")
         self.assertEqual(rows[0]["distance"], 1200)
 
+    def test_ebayi_parser_accepts_current_tjk_schema(self):
+        # Current e-Bayi payload: race objects under kosular, horse rows under atlar.
+        payload = {
+            "agf": [],
+            "hava": {},
+            "kosular": [{
+                "RACENO": 3,
+                "MESAFE": 1400,
+                "atlar": [{
+                    "AD": "ÖRNEK ŞAMPİYON",
+                    "SONUC": 1,
+                    "JOKEYADI": "ÖRNEK JOKEY",
+                    "ANTRENORADI": "ÖRNEK ANTRENÖR",
+                    "KILO": 57,
+                    "HANDIKAP": 72,
+                    "AGF1": 18.4,
+                    "GANYAN": 2.75,
+                }],
+            }],
+        }
+        rows = parse_ebayi_full(payload, date(2026, 12, 10), "Bursa Osmangazi Hipodromu")
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["horse"], "ÖRNEK ŞAMPİYON")
+        self.assertEqual(rows[0]["finish_position"], 1)
+        self.assertEqual(rows[0]["race_number"], 3)
+        self.assertEqual(rows[0]["distance"], 1400)
+        self.assertEqual(rows[0]["hp"], 72)
+        self.assertEqual(rows[0]["agf_score"], 18.4)
+
     def test_ebayi_parser_rejects_money_as_horse_and_missing_distance(self):
         payload = {
             "kosular": [{
