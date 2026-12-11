@@ -36,22 +36,22 @@
       {
         "horse": "SERDENİZ",
         "start": "4",
-        "probability": 0.071461,
-        "fair_odds": 13.994,
-        "edge": null
-      },
-      {
-        "horse": "KRAL YAZICI",
-        "start": "3",
-        "probability": 0.071458,
-        "fair_odds": 13.994,
+        "probability": 0.071846,
+        "fair_odds": 13.919,
         "edge": null
       },
       {
         "horse": "YAĞIZALP",
         "start": "11",
-        "probability": 0.071457,
-        "fair_odds": 13.995,
+        "probability": 0.071574,
+        "fair_odds": 13.972,
+        "edge": null
+      },
+      {
+        "horse": "AKMERİÇ",
+        "start": "8",
+        "probability": 0.071461,
+        "fair_odds": 13.994,
         "edge": null
       }
     ],
@@ -64,24 +64,24 @@
     "field_size": 10,
     "top3": [
       {
-        "horse": "LORD SEYFO",
-        "start": "5",
-        "probability": 0.100482,
-        "fair_odds": 9.952,
-        "edge": null
-      },
-      {
-        "horse": "BABA RACİ",
-        "start": "2",
-        "probability": 0.100116,
-        "fair_odds": 9.988,
-        "edge": null
-      },
-      {
         "horse": "SIMAZE",
         "start": "4",
-        "probability": 0.100039,
-        "fair_odds": 9.996,
+        "probability": 0.100523,
+        "fair_odds": 9.948,
+        "edge": null
+      },
+      {
+        "horse": "LORD SEYFO",
+        "start": "5",
+        "probability": 0.100232,
+        "fair_odds": 9.977,
+        "edge": null
+      },
+      {
+        "horse": "RÜZGAR UĞUR",
+        "start": "1",
+        "probability": 0.100015,
+        "fair_odds": 9.998,
         "edge": null
       }
     ],
@@ -94,24 +94,24 @@
     "field_size": 12,
     "top3": [
       {
-        "horse": "GARBIN AFAKI",
-        "start": "1",
-        "probability": 0.083659,
-        "fair_odds": 11.953,
+        "horse": "DOLCE MARE",
+        "start": "4",
+        "probability": 0.083566,
+        "fair_odds": 11.967,
         "edge": null
       },
       {
         "horse": "SILLAGE",
         "start": "6",
-        "probability": 0.083588,
-        "fair_odds": 11.963,
+        "probability": 0.083536,
+        "fair_odds": 11.971,
         "edge": null
       },
       {
         "horse": "QUEEN AZRA",
         "start": "10",
-        "probability": 0.083542,
-        "fair_odds": 11.97,
+        "probability": 0.08343,
+        "fair_odds": 11.986,
         "edge": null
       }
     ],
@@ -154,24 +154,24 @@
     "field_size": 13,
     "top3": [
       {
-        "horse": "ÜNAL GÖZ",
-        "start": "1",
-        "probability": 0.077082,
-        "fair_odds": 12.973,
-        "edge": null
-      },
-      {
         "horse": "HERKÜLBEY",
         "start": "4",
-        "probability": 0.077041,
-        "fair_odds": 12.98,
+        "probability": 0.077274,
+        "fair_odds": 12.941,
         "edge": null
       },
       {
         "horse": "ARKANBERK",
         "start": "11",
-        "probability": 0.077041,
-        "fair_odds": 12.98,
+        "probability": 0.077274,
+        "fair_odds": 12.941,
+        "edge": null
+      },
+      {
+        "horse": "ÜNAL GÖZ",
+        "start": "1",
+        "probability": 0.077196,
+        "fair_odds": 12.954,
         "edge": null
       }
     ],
@@ -184,24 +184,24 @@
     "field_size": 9,
     "top3": [
       {
-        "horse": "PEARL OF GOD",
-        "start": "6",
-        "probability": 0.111496,
-        "fair_odds": 8.969,
+        "horse": "LOVESICK GRILS",
+        "start": "2",
+        "probability": 0.11171,
+        "fair_odds": 8.952,
         "edge": null
       },
       {
-        "horse": "LOVESICK GRILS",
-        "start": "2",
+        "horse": "PEARL OF GOD",
+        "start": "6",
         "probability": 0.111386,
         "fair_odds": 8.978,
         "edge": null
       },
       {
-        "horse": "OKLOHAMA",
-        "start": "1",
-        "probability": 0.111052,
-        "fair_odds": 9.005,
+        "horse": "ZELAL HANIM",
+        "start": "4",
+        "probability": 0.111064,
+        "fair_odds": 9.004,
         "edge": null
       }
     ],
@@ -244,24 +244,24 @@
     "field_size": 18,
     "top3": [
       {
-        "horse": "SOUTHERN SECRET",
-        "start": "1",
-        "probability": 0.055923,
-        "fair_odds": 17.882,
-        "edge": null
-      },
-      {
         "horse": "ALPHECCA",
         "start": "2",
-        "probability": 0.055629,
-        "fair_odds": 17.976,
+        "probability": 0.05572,
+        "fair_odds": 17.947,
         "edge": null
       },
       {
         "horse": "KARAMAÇABEY",
         "start": "7",
-        "probability": 0.055582,
-        "fair_odds": 17.992,
+        "probability": 0.055717,
+        "fair_odds": 17.948,
+        "edge": null
+      },
+      {
+        "horse": "SOUTHERN SECRET",
+        "start": "1",
+        "probability": 0.055674,
+        "fair_odds": 17.962,
         "edge": null
       }
     ],
