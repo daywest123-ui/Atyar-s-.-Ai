@@ -170,7 +170,7 @@ def parse_ebayi_full(payload, d: date, track: str) -> list[dict]:
         trainer = str(pick_exact(obj, ["ANTRENOR", "ANTRENORADI", "TRAINER"]) or "").strip()
         weight = num(pick_exact(obj, ["KILO", "WEIGHT"]))
         hp = num(pick_exact(obj, ["HC", "HP", "HANDIKAPPUANI", "HANDIKAP"]))
-        agf = num(pick_exact(obj, ["AGF", "AGFORAN", "AGF_ORAN"]))
+        agf = num(pick_exact(obj, ["AGF", "AGF1", "AGF2", "AGFORAN", "AGF_ORAN"]))
         odds = num(pick_exact(obj, ["GNY", "GANYAN", "ODDS", "ORAN"]))
 
         key = (d.isoformat(), clean_key(track), race_no, clean_key(horse))
