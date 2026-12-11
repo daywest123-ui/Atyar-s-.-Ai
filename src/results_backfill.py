@@ -197,6 +197,24 @@ def parse_ebayi_full(payload, d: date, track: str) -> list[dict]:
     return out
 
 
+def sample_object_shapes(node, limit=5):
+    """Return shallow key samples for diagnosing upstream schema changes."""
+    found = []
+    def visit(value):
+        if len(found) >= limit:
+            return
+        if isinstance(value, dict):
+            if value:
+                found.append(sorted(str(k) for k in value.keys())[:40])
+            for child in value.values():
+                visit(child)
+        elif isinstance(value, list):
+            for child in value:
+                visit(child)
+    visit(node)
+    return found
+
+
 def fetch_ebayi_day(d: date) -> list[dict]:
     ds = d.strftime("%Y%m%d")
     session = requests.Session()
@@ -208,6 +226,7 @@ def fetch_ebayi_day(d: date) -> list[dict]:
     index = response.json()
 
     items = index.get("data", index) if isinstance(index, dict) else index
+    print(f"[backfill] e-Bayi index {d}: type={type(index).__name__} top_keys={sorted(index.keys())[:30] if isinstance(index, dict) else 'n/a'} items={len(items) if isinstance(items, list) else 'not-list'} shapes={sample_object_shapes(index)}")
     if not isinstance(items, list):
         raise RuntimeError(f"e-Bayi index beklenmeyen JSON tipi: {type(items).__name__}")
 
@@ -231,10 +250,13 @@ def fetch_ebayi_day(d: date) -> list[dict]:
                 timeout=(8, 25),
             )
             r.raise_for_status()
-            parsed = parse_ebayi_full(r.json(), d, name)
+            payload = r.json()
+            parsed = parse_ebayi_full(payload, d, name)
             rows.extend(parsed)
             if parsed:
                 print(f"[backfill] e-Bayi {d} {name}: {len(parsed)} rows")
+            else:
+                print(f"[backfill] e-Bayi schema mismatch {d} {name} key={key}: type={type(payload).__name__} top_keys={sorted(payload.keys())[:40] if isinstance(payload, dict) else 'n/a'} shapes={sample_object_shapes(payload)}")
         except Exception as exc:
             print(f"[backfill] e-Bayi {d} {name}: {exc}")
 
