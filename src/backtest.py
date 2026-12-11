@@ -212,6 +212,14 @@ def evaluate_lightgbm(rows, min_train_dates=12):
         return {"error": f"LightGBM/scikit-learn unavailable: {exc}"}
 
     df = pd.DataFrame(rows)
+    # CSV-derived optional features can become object dtype when numeric values
+    # are mixed with None/empty strings. Normalize every model feature explicitly;
+    # NaN is retained for missingness and imputed only at the model boundary.
+    for feature in FEATURES:
+        if feature not in df.columns:
+            df[feature] = float("nan")
+        df[feature] = pd.to_numeric(df[feature], errors="coerce").astype("float64")
+    df["finish_position"] = pd.to_numeric(df["finish_position"], errors="coerce")
     df["race_date"] = pd.to_datetime(df["race_date"], errors="coerce")
     df = df.dropna(subset=["race_date", "finish_position"]).copy()
     df["race_date_key"] = df["race_date"].dt.date
