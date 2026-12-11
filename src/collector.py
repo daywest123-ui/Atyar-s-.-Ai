@@ -395,6 +395,7 @@ def _parse_current_tjk_pdf_text(text: str, race_date: date, track: str) -> list[
         race_no = int(race_matches[-1].group(1)) if race_matches else 0
         distance_matches = list(re.finditer(r"(\d{3,4})\s*m\.", prefix, re.I))
         distance = int(distance_matches[-1].group(1)) if distance_matches else 0
+        weight = _number(match.group("weight")) or 0.0
 
         rows.append({
             "horse": horse,
@@ -409,7 +410,7 @@ def _parse_current_tjk_pdf_text(text: str, race_date: date, track: str) -> list[
             "owner": owner_part,
             "age": match.group("age").lower(),
             "form": form,
-            "weight": _number(match.group("weight")),
+            "weight": weight,
             "agf_score": 0.0,
             "recent_form": _form_score(form),
             "track_form": None,
