@@ -309,6 +309,8 @@ def evaluate_lightgbm(rows, min_train_dates=12):
             all_predictions.append({
                 "race_id": r["race_id"],
                 "race_date": str(target_date),
+                "track": r.get("track", ""),
+                "race_number": r.get("race_number", ""),
                 "horse": r["horse"],
                 "finish_position": int(r["finish_position"]),
                 "probability": float(r["probability"]),
@@ -341,6 +343,7 @@ def evaluate_lightgbm(rows, min_train_dates=12):
         "feature_importance_mean_gain": feature_importance,
         "oos_rows": len(all_predictions),
         "oos_dates": len({x["race_date"] for x in all_predictions}),
+        "predictions": all_predictions,
         "skipped_dates": skipped_dates,
         "note": "For each target date, training uses only earlier dates. The final learner is refit on all known pre-target races. Calibration is fitted on a trailing historical slice that also precedes the target date. Same-day history is excluded.",
     }
@@ -361,17 +364,25 @@ def evaluate():
     result["lightgbm_oos"] = lgbm
 
     if isinstance(lgbm, dict) and "metrics" in lgbm:
-        same_races = lgbm["metrics"]["races"]
+        # Compare both approaches on precisely the same out-of-sample race set.
+        oos_keys = {_race_key(row) for row in lgbm.get("predictions", [])}
+        same_rows = [row for row in rows if _race_key(row) in oos_keys]
+        same_heuristic_metrics, same_heuristic_calibration = evaluate_heuristic(same_rows)
+        result["heuristic_same_oos"] = {
+            "metrics": same_heuristic_metrics,
+            "calibration": same_heuristic_calibration,
+        }
         result["comparison"] = {
-            "heuristic_top1": heuristic_metrics["top1_hit_rate"],
+            "comparison_basis": "identical LightGBM out-of-sample races",
+            "heuristic_top1": same_heuristic_metrics["top1_hit_rate"],
             "lightgbm_top1": lgbm["metrics"]["top1_hit_rate"],
-            "heuristic_top3": heuristic_metrics["top3_coverage"],
+            "heuristic_top3": same_heuristic_metrics["top3_coverage"],
             "lightgbm_top3": lgbm["metrics"]["top3_coverage"],
-            "heuristic_brier": heuristic_metrics["brier_score"],
+            "heuristic_brier": same_heuristic_metrics["brier_score"],
             "lightgbm_brier": lgbm["metrics"]["brier_score"],
-            "heuristic_log_loss": heuristic_metrics["log_loss"],
+            "heuristic_log_loss": same_heuristic_metrics["log_loss"],
             "lightgbm_log_loss": lgbm["metrics"]["log_loss"],
-            "lightgbm_evaluated_races": same_races,
+            "evaluated_races": lgbm["metrics"]["races"],
         }
 
     result["method"] = "strict pre-date leakage-free historical backtest"
