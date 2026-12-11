@@ -72,7 +72,10 @@ def valid_result(r):
 
 def form_score(positions, step=15.0):
     vals = [max(0.0, 100.0 - (p - 1) * step) for p in positions[-8:] if p]
-    return sum(vals) / len(vals) if vals else 0.0
+    return sum(vals) / len(vals) if vals else None
+
+def maybe_round(value, digits=3):
+    return round(value, digits) if value is not None else None
 
 def rate(rows, predicate):
     vals = []
@@ -148,11 +151,11 @@ def build():
             "trainer": trainer,
             "weight": weight,
             "finish_position": int(float(r["finish_position"])),
-            "recent_form": round(form_score(prior_positions), 3),
-            "track_form": round(rate(prior, lambda x: x.get("track", "") == target_track), 3),
-            "distance_form": round(rate(prior, lambda x: abs(num(x.get("distance")) - target_distance) <= 200), 3),
-            "jockey_form": round(rate(prior, lambda x: x.get("jockey", "").strip() == jockey), 3),
-            "trainer_form": round(rate(prior, lambda x: x.get("trainer", "").strip() == trainer), 3),
+            "recent_form": maybe_round(form_score(prior_positions), 3),
+            "track_form": maybe_round(rate(prior, lambda x: x.get("track", "") == target_track), 3),
+            "distance_form": maybe_round(rate(prior, lambda x: abs(num(x.get("distance")) - target_distance) <= 200), 3),
+            "jockey_form": maybe_round(rate(prior, lambda x: x.get("jockey", "").strip() == jockey), 3),
+            "trainer_form": maybe_round(rate(prior, lambda x: x.get("trainer", "").strip() == trainer), 3),
             # Weight score is filled relative to the actual race field below.
             "weight_score": None,
             "agf_score": num(r.get("agf_score")) if str(r.get("agf_score") or "").strip() else None,
