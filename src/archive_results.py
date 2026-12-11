@@ -67,10 +67,19 @@ def _safe_model_probs(rows):
             by_name[key] = float(r.get("model_probability") or 0.0)
         return by_name
     except Exception:
-        scores = [performance([r]) for r in rows]
-        probs = _softmax(scores)
-        return {(str(r.get("race") or r.get("race_id") or ""), str(r.get("horse") or "")): p
-                for r, p in zip(rows, probs)}
+        # If enrichment is unavailable, fall back to a uniform distribution
+        # within each race. Never softmax missing historical scores across
+        # unrelated races or let a missing score crash the archive step.
+        grouped = {}
+        for r in rows:
+            race = str(r.get("race") or r.get("race_id") or "")
+            grouped.setdefault(race, []).append(r)
+        fallback = {}
+        for race, group in grouped.items():
+            probability = 1.0 / len(group) if group else 0.0
+            for r in group:
+                fallback[(race, str(r.get("horse") or ""))] = probability
+        return fallback
 
 def archive():
     source = DATA / "horses.json"
