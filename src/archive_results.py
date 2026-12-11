@@ -137,7 +137,7 @@ def archive():
                 if row["weight"] and row["weight"] > 0:
                     row["weight_score"] = round(max(0.0, min(100.0, 50.0 - (row["weight"] - mean_weight) * 8.0)), 3)
 
-    path = ARCHIVE / f"results_{date.today().isoformat()}"
+    path = ARCHIVE / f"results_{date.today().isoformat()}.json"
     path.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
 
     # Create a model-evaluable archive only when the historical prediction fields
