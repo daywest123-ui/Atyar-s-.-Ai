@@ -12,6 +12,7 @@ sys.path.insert(0, str(ROOT / "src"))
 
 import history
 from advanced_model import race_group_key
+from backtest import _calibration
 from results_backfill import parse_ebayi_full
 from sixli_optimizer import optimize
 
@@ -77,6 +78,19 @@ class DataIntegrityTests(unittest.TestCase):
         }
         rows = parse_ebayi_full(payload, date(2026, 12, 1), "Bursa")
         self.assertEqual(rows, [])
+
+    def test_calibration_bins_do_not_recount_low_probabilities_in_last_bin(self):
+        rows = [
+            {"race_id": "r1", "probability": 0.05, "finish_position": 1},
+            {"race_id": "r1", "probability": 0.15, "finish_position": 2},
+            {"race_id": "r1", "probability": 0.95, "finish_position": 3},
+        ]
+        buckets = _calibration(rows, bins=10)
+        counts = {item["bin"]: item["count"] for item in buckets}
+        self.assertEqual(counts["0.0-0.1"], 1)
+        self.assertEqual(counts["0.1-0.2"], 1)
+        self.assertEqual(counts["0.9-1.0"], 1)
+        self.assertEqual(sum(counts.values()), len(rows))
 
     def test_history_index_deduplicates_same_race_horse(self):
         content = (

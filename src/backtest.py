@@ -158,7 +158,7 @@ def _calibration(pred_rows, bins=10):
     for b in range(bins):
         lo = b / bins
         hi = (b + 1) / bins
-        bucket = [(p, y) for p, y in pairs if lo <= p < hi or (b == bins - 1 and p <= hi)]
+        bucket = [(p, y) for p, y in pairs if lo <= p < hi or (b == bins - 1 and lo <= p <= hi)]
         if not bucket:
             continue
         out.append({
