@@ -34,7 +34,7 @@ def performance(rows):
         p = pos(r.get("result"))
         if p is not None:
             vals.append(max(0.0, 100.0 - (p - 1) * 15.0))
-    return sum(vals) / len(vals) if vals else 50.0
+    return sum(vals) / len(vals) if vals else None
 
 def filtered(rows, predicate):
     selected = [r for r in rows if predicate(r)]
