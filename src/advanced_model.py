@@ -33,24 +33,27 @@ def baseline_score(row: dict, field: list[dict] | None = None) -> float:
     }
     available = []
     for k in ("recent_form", "track_form", "distance_form", "jockey_form", "trainer_form", "weight_score", "agf_score"):
+        raw = row.get(k)
+        if raw is None or raw == "":
+            continue
         v = _f(row, k)
+        if v <= 0:
+            continue
         if k in {"track_form", "distance_form", "jockey_form", "trainer_form"} and _f(row, "history_count") <= 0:
             continue
-        if k == "agf_score" and v <= 0:
-            continue
-        if k == "recent_form" and v <= 0:
-            continue
         available.append((k, v))
-    denom = sum(weights[k] for k, _ in available)
-    score = sum(weights[k] * v for k, v in available) / max(denom, 1e-9)
+
+    # HP is a field-relative signal only when supplied for this horse.
     hp = _f(row, "hp")
-    hps = [_f(r, "hp") for r in (field or []) if _f(r, "hp") > 0]
-    if hps and hp > 0:
+    hps = [_f(r, "hp") for r in (field or []) if r.get("hp") not in (None, "") and _f(r, "hp") > 0]
+    if hp > 0 and hps:
         lo, hi = min(hps), max(hps)
         hp_norm = 50.0 if hi <= lo else 100.0 * (hp - lo) / (hi - lo)
-    else:
-        hp_norm = 50.0
-    score = 0.85 * score + 0.15 * hp_norm
+        available.append(("hp", hp_norm))
+
+    denom = sum(weights[k] for k, _ in available)
+    # Neutral fallback is not counted as evidence.
+    score = sum(weights[k] * v for k, v in available) / denom if denom > 0 else 50.0
     # Hidden-value layer: reward independent external support while avoiding
     # the old failure mode of adding every longshot to the coupon.
     ext = max(-1.0, min(1.0, (_f(row, "external_tip_score") / 100.0)))
@@ -182,11 +185,13 @@ def enrich(rows: list[dict]) -> list[dict]:
             item["edge"] = round(p - (1.0 / odds), 6) if odds > 1 else None
             available = 0
             if _f(item, "recent_form") > 0: available += 1
-            if _f(item, "hp") > 0: available += 1
+            if item.get("hp") not in (None, "") and _f(item, "hp") > 0: available += 1
             if _f(item, "weight") > 0: available += 1
             if _f(item, "agf_score") > 0: available += 1
             if _f(item, "history_count") > 0: available += 3
-            item["data_quality"] = round(min(1.0, available / 7.0), 3)
+            for feature in ("track_form", "distance_form", "jockey_form", "trainer_form"):
+                if item.get(feature) not in (None, "") and _f(item, feature) > 0: available += 1
+            item["data_quality"] = round(min(1.0, available / 11.0), 3)
             hidden = (
                 0.35 * min(1.0, _f(item, "external_tip_count") / 3.0)
                 + 0.30 * max(0.0, min(1.0, _f(item, "source_consensus") / 100.0))

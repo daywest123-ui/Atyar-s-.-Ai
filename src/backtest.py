@@ -343,7 +343,12 @@ def evaluate():
         }
 
     result["method"] = "strict pre-date leakage-free historical backtest"
-    result["data_note"] = "historical_results.csv contains 2026-08-22 through 2026-09-20 Turkish race results. Same-day prior races are excluded because reliable intra-day ordering is not encoded in the training features."
+    dates = sorted({str(r.get("race_date", "")) for r in rows if r.get("race_date")})
+    date_span = f"{dates[0]} through {dates[-1]}" if dates else "no dated rows"
+    result["data_note"] = (
+        f"historical_results.csv contains Turkish race results dated {date_span}. "
+        "Same-day prior races are excluded because reliable intra-day ordering is not encoded in the training features."
+    )
     return result
 
 

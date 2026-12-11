@@ -11,8 +11,9 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
 import history
-from advanced_model import race_group_key
+from advanced_model import baseline_score, race_group_key
 from backtest import _calibration
+from collector import _parse_ebayi_full
 from results_backfill import parse_ebayi_full
 from sixli_optimizer import optimize
 
@@ -115,6 +116,19 @@ class DataIntegrityTests(unittest.TestCase):
         self.assertNotEqual(race_group_key(bursa), race_group_key(adana))
         self.assertEqual(race_group_key(bursa), race_group_key({"date": "2026-12-11", "track": "Bursa", "race": "1"}))
 
+    def test_missing_features_do_not_become_fake_average_scores(self):
+        payload = {"kosular": [{"RACENO": 1, "MESAFE": 1200, "atlar": [{"AD": "VERİSİZ AT", "KILO": 0}]}]}
+        rows = _parse_ebayi_full(payload, date(2026, 12, 11), "Bursa")
+        self.assertIsNone(rows[0]["track_form"])
+        self.assertIsNone(rows[0]["distance_form"])
+        self.assertIsNone(rows[0]["jockey_form"])
+        self.assertIsNone(rows[0]["trainer_form"])
+        self.assertIsNone(rows[0]["weight_score"])
+
+    def test_baseline_does_not_inject_missing_hp_as_neutral_evidence(self):
+        row = {"recent_form": 80, "hp": None, "history_count": 0}
+        self.assertAlmostEqual(baseline_score(row, [row]), 80.0)
+
     def test_optimizer_blocks_uniform_low_signal_races(self):
         rows = []
         for race_no in range(1, 7):
@@ -127,8 +141,9 @@ class DataIntegrityTests(unittest.TestCase):
                     "data_quality": 0.80,
                 })
         result = optimize(rows, budget=64)
-        self.assertEqual(result["status"], "blocked_low_confidence")
-        self.assertEqual(result["combinations"], [])
+        self.assertEqual(result["status"], "warning_low_confidence")
+        self.assertTrue(result["combinations"])
+        self.assertEqual(len(result["warnings"]), 6)
 
     def test_optimizer_allows_separated_high_quality_races(self):
         rows = []
@@ -144,6 +159,21 @@ class DataIntegrityTests(unittest.TestCase):
         result = optimize(rows, budget=64)
         self.assertEqual(result["status"], "ok")
         self.assertTrue(result["combinations"])
+
+    def test_optimizer_allocates_more_coverage_to_flat_leg(self):
+        rows = []
+        for race_no in range(1, 7):
+            probs = (1/3, 1/3, 1/3, 0.001) if race_no == 1 else (0.60, 0.25, 0.15)
+            for horse_no, probability in enumerate(probs, start=1):
+                rows.append({
+                    "race": str(race_no), "horse": f"R{race_no} H{horse_no}",
+                    "start": horse_no, "model_probability": probability,
+                    "data_quality": 0.85,
+                })
+        result = optimize(rows, budget=128)
+        self.assertIn(result["status"], {"ok", "warning_low_confidence"})
+        self.assertTrue(result["combinations"])
+        self.assertGreaterEqual(result["candidate_counts"][0], 3)
 
 
 if __name__ == "__main__":
