@@ -43,7 +43,10 @@ def filtered(rows, predicate):
         p = pos(r.get("result"))
         if p is not None:
             vals.append(max(0.0, 100.0 - (p - 1) * 18.0))
-    return sum(vals) / len(vals) if vals else 50.0
+    return sum(vals) / len(vals) if vals else None
+
+def maybe_round(value, digits=3):
+    return round(value, digits) if value is not None else None
 
 def _softmax(values, temperature=6.0):
     if not values:
@@ -90,7 +93,7 @@ def archive():
             if not race_date or finish is None or not name:
                 continue
 
-            key = (race_date, race_no, name)
+            key = (race_date, str(r.get("hippodrome_id") or ""), race_no, name)
             if key in seen:
                 continue
             seen.add(key)
@@ -110,20 +113,31 @@ def archive():
                 "jockey": str(r.get("jockey") or ""),
                 "trainer": str(r.get("trainer") or r.get("antrenor") or ""),
                 "weight": num(r.get("weight")) or 0.0,
-                "recent_form": round(performance(prior), 3),
-                "track_form": round(filtered(prior, lambda x: str(x.get("hippodrome_id") or "") == target_track), 3),
-                "distance_form": round(filtered(prior, lambda x: abs((num(x.get("distance")) or 0) - target_distance) <= 200), 3),
-                "jockey_form": round(filtered(prior, lambda x: str(x.get("jockey") or "") == str(r.get("jockey") or "")), 3),
-                "trainer_form": round(filtered(prior, lambda x: str(x.get("trainer") or x.get("antrenor") or "") == str(r.get("trainer") or r.get("antrenor") or "")), 3),
+                "recent_form": maybe_round(performance(prior), 3),
+                "track_form": maybe_round(filtered(prior, lambda x: str(x.get("hippodrome_id") or "") == target_track), 3),
+                "distance_form": maybe_round(filtered(prior, lambda x: abs((num(x.get("distance")) or 0) - target_distance) <= 200), 3),
+                "jockey_form": maybe_round(filtered(prior, lambda x: str(x.get("jockey") or "") == str(r.get("jockey") or "")), 3),
+                "trainer_form": maybe_round(filtered(prior, lambda x: str(x.get("trainer") or x.get("antrenor") or "") == str(r.get("trainer") or r.get("antrenor") or "")), 3),
                 "history_count": len(prior),
-                "hp": round(num(r.get("hp") or r.get("HP") or r.get("handikap")) or 0.0, 3),
-                "weight_score": round(max(0.0, min(100.0, 100.0 - abs((num(r.get("weight")) or 60.0) - 60.0) * 4)), 3),
-                "agf_score": round(num(r.get("AGF1") or r.get("agf")) or 0.0, 3),
+                "hp": maybe_round(num(r.get("hp") or r.get("HP") or r.get("handikap")), 3),
+                "weight_score": None,
+                "agf_score": maybe_round(num(r.get("AGF1") or r.get("agf")), 3),
                 "odds": num(r.get("odds")),
             }
             out.append(row)
 
-    path = ARCHIVE / f"results_{date.today().isoformat()}.json"
+    race_groups = {}
+    for row in out:
+        race_groups.setdefault((row["race_date"], row["track"], row["race_number"]), []).append(row)
+    for group in race_groups.values():
+        weights = [row["weight"] for row in group if row["weight"] and row["weight"] > 0]
+        if weights:
+            mean_weight = sum(weights) / len(weights)
+            for row in group:
+                if row["weight"] and row["weight"] > 0:
+                    row["weight_score"] = round(max(0.0, min(100.0, 50.0 - (row["weight"] - mean_weight) * 8.0)), 3)
+
+    path = ARCHIVE / f"results_{date.today().isoformat()}"
     path.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
 
     # Create a model-evaluable archive only when the historical prediction fields
