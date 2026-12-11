@@ -77,7 +77,7 @@
       "top1_hit_rate": 0.24472573839662448,
       "top3_coverage": 0.5527426160337553,
       "brier_score": 0.08941662412526735,
-      "log_loss": 0.3157076000576725
+      "log_loss": 0.31570760005767257
     },
     "calibration": [
       {
@@ -153,7 +153,7 @@
     "heuristic_brier": 0.09926661309227208,
     "lightgbm_brier": 0.08941662412526735,
     "heuristic_log_loss": 0.34441950947277555,
-    "lightgbm_log_loss": 0.3157076000576725,
+    "lightgbm_log_loss": 0.31570760005767257,
     "lightgbm_evaluated_races": 237
   },
   "method": "strict pre-date leakage-free historical backtest",
