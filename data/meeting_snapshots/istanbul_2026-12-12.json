@@ -1,0 +1,959 @@
+{
+  "meeting": "İstanbul Veliefendi",
+  "date": "2026-12-12",
+  "timezone": "Europe/Istanbul",
+  "status": "pre-race snapshot assembled from published program and third-party workout/rating page; not a live TJK feed",
+  "sources": [
+    {
+      "name": "TJK official race program",
+      "url": "https://medya-cdn.tjk.org/resmiprogram/2026/20261212-resmi-program-%C4%B0stanbul.pdf"
+    },
+    {
+      "name": "DereceRadar daily ratings and workouts",
+      "url": "https://dereceradar.com/g/2026-12-12"
+    },
+    {
+      "name": "Puanlı Bülten racecard",
+      "url": "https://puanlibulten.com/istanbul/12-aralik-2026"
+    }
+  ],
+  "field_notes": {
+    "V8": "Third-party composite ranking score; not a win probability.",
+    "DS": "Third-party auxiliary score; not a win probability.",
+    "PYS": "Third-party pace/position-related score as presented by source; do not treat as odds.",
+    "workout_GP": "Third-party workout score; not a standardized official TJK rating.",
+    "missing": "Missing values remain null; no synthetic zero values added."
+  },
+  "races": [
+    {
+      "race": 1,
+      "time": "17:15",
+      "distance_m": 1200,
+      "surface": "sentetik",
+      "type": "2 yaş İngiliz dişi Maiden",
+      "ranking": [
+        {
+          "no": 2,
+          "horse": "NORTH BRIDE",
+          "V8": 28.86,
+          "DS": 17.8,
+          "PYS": 9.991
+        },
+        {
+          "no": 5,
+          "horse": "DRAGON STRONG",
+          "V8": 15.45,
+          "DS": 8.7,
+          "PYS": 10.277
+        },
+        {
+          "no": 3,
+          "horse": "ADALINEBOWMAN",
+          "V8": 13.03,
+          "DS": 11.6,
+          "PYS": 5.152
+        },
+        {
+          "no": 8,
+          "horse": "GRAVITAS",
+          "V8": 11.14,
+          "DS": 10.8,
+          "PYS": 9.85
+        },
+        {
+          "no": 1,
+          "horse": "KIMDRAKA",
+          "V8": 8.2,
+          "DS": 9.8,
+          "PYS": 8.145
+        },
+        {
+          "no": 12,
+          "horse": "ZERYA",
+          "V8": 7.52,
+          "DS": 7.9,
+          "PYS": 10.011
+        },
+        {
+          "no": 6,
+          "horse": "ELYSIUM",
+          "V8": 5.12,
+          "DS": 6.3,
+          "PYS": 7.825
+        },
+        {
+          "no": 10,
+          "horse": "LADY OF HONOUR",
+          "V8": 3.72,
+          "DS": 5.7,
+          "PYS": 11.331
+        },
+        {
+          "no": 4,
+          "horse": "BAKÜLÜ BALASI",
+          "V8": 2.73,
+          "DS": 7.7,
+          "PYS": 9.412
+        },
+        {
+          "no": 7,
+          "horse": "FINAL LADY",
+          "V8": 1.71,
+          "DS": 6.7,
+          "PYS": 8.245
+        },
+        {
+          "no": 9,
+          "horse": "GUENNS MIRACLE",
+          "V8": 1.44,
+          "DS": 3.8,
+          "PYS": 9.76
+        },
+        {
+          "no": 11,
+          "horse": "NORTHERN LOVE",
+          "V8": 1.06,
+          "DS": 3.2,
+          "PYS": null
+        }
+      ],
+      "workouts": [
+        {
+          "no": 1,
+          "horse": "KIMDRAKA",
+          "date": "2026-12-10",
+          "track": "İstanbul sentetik",
+          "splits": "400m 22.2",
+          "GP": 98
+        },
+        {
+          "no": 1,
+          "horse": "KIMDRAKA",
+          "date": "2026-12-05",
+          "track": "İstanbul sentetik",
+          "splits": "400m 24.2 / 600m 48.2",
+          "GP": 96
+        },
+        {
+          "no": 10,
+          "horse": "LADY OF HONOUR",
+          "series": "83 → 99 → 72 → 87 → 90 → 66 → 96"
+        }
+      ]
+    },
+    {
+      "race": 2,
+      "time": "17:45",
+      "distance_m": 2100,
+      "surface": "sentetik",
+      "type": "4+ Arap kısrak H15",
+      "ranking": [
+        {
+          "no": 2,
+          "horse": "ZİNAMIN",
+          "V8": 25.7,
+          "DS": 16,
+          "PYS": 14.182
+        },
+        {
+          "no": 4,
+          "horse": "AÇAKIZ",
+          "V8": 19.92,
+          "DS": 19.8,
+          "PYS": 16.152
+        },
+        {
+          "no": 1,
+          "horse": "RAZKAN",
+          "V8": 19.03,
+          "DS": 11.4,
+          "PYS": 13.34
+        },
+        {
+          "no": 3,
+          "horse": "IĞDIR KIZI",
+          "V8": 12.51,
+          "DS": 14.1,
+          "PYS": 11.541
+        },
+        {
+          "no": 7,
+          "horse": "CÜDA",
+          "V8": 10.86,
+          "DS": 11,
+          "PYS": 11.452
+        },
+        {
+          "no": 5,
+          "horse": "PELİTSIRTI",
+          "V8": 5.13,
+          "DS": 8.1,
+          "PYS": 10.837
+        },
+        {
+          "no": 6,
+          "horse": "ALLER GÜLÜ",
+          "V8": 2.96,
+          "DS": 8.4,
+          "PYS": 11.253
+        },
+        {
+          "no": 9,
+          "horse": "GRİBULUT",
+          "V8": 2.54,
+          "DS": 7.1,
+          "PYS": null
+        },
+        {
+          "no": 8,
+          "horse": "GÖK MİLA",
+          "V8": 1.35,
+          "DS": 4,
+          "PYS": 11.242
+        }
+      ],
+      "workouts": [
+        {
+          "no": 4,
+          "horse": "AÇAKIZ",
+          "date": "2026-12-04",
+          "track": "Bursa kum",
+          "splits": "400m 27.3 / 600m 41.5",
+          "GP": 91
+        },
+        {
+          "no": 4,
+          "horse": "AÇAKIZ",
+          "date": "2026-11-19",
+          "track": "Bursa kum",
+          "splits": "400m 27.0 / 600m 40.4",
+          "GP": 98
+        },
+        {
+          "no": 3,
+          "horse": "IĞDIR KIZI",
+          "date": "2026-11-28",
+          "track": "İstanbul kum",
+          "splits": "400m 28.7 / 800m 71.5",
+          "GP": 62
+        }
+      ]
+    },
+    {
+      "race": 3,
+      "time": "18:30",
+      "distance_m": 1200,
+      "surface": "sentetik",
+      "type": "2 yaş İngiliz dişi Maiden",
+      "ranking": [
+        {
+          "no": 12,
+          "horse": "YONCAHAN",
+          "V8": 24.31,
+          "DS": 9.5,
+          "PYS": 8.564
+        },
+        {
+          "no": 9,
+          "horse": "SUNLIGHT POWER",
+          "V8": 19.7,
+          "DS": 13.7,
+          "PYS": 8.134
+        },
+        {
+          "no": 1,
+          "horse": "ELF STORM",
+          "V8": 19.49,
+          "DS": 13.2,
+          "PYS": 7.701
+        },
+        {
+          "no": 5,
+          "horse": "QUEEN ISLAND",
+          "V8": 15.17,
+          "DS": 11.4,
+          "PYS": 9.349
+        },
+        {
+          "no": 6,
+          "horse": "QUEEN KANIKEY",
+          "V8": 4.62,
+          "DS": 6.4,
+          "PYS": 9.051
+        },
+        {
+          "no": 8,
+          "horse": "SONHATIRA",
+          "V8": 3.11,
+          "DS": 4.4,
+          "PYS": 7.982
+        },
+        {
+          "no": 2,
+          "horse": "MI VOILA",
+          "V8": 3,
+          "DS": 5,
+          "PYS": 7.953
+        },
+        {
+          "no": 7,
+          "horse": "SHADOW STORM",
+          "V8": 2.78,
+          "DS": 7.9,
+          "PYS": 9.109
+        },
+        {
+          "no": 11,
+          "horse": "XLENCE",
+          "V8": 2.17,
+          "DS": 4.8,
+          "PYS": 8.743
+        },
+        {
+          "no": 4,
+          "horse": "OLUNIA",
+          "V8": 2.04,
+          "DS": 8.8,
+          "PYS": 8.09
+        },
+        {
+          "no": 10,
+          "horse": "TONCHI",
+          "V8": 1.87,
+          "DS": 8.4,
+          "PYS": 6.448
+        },
+        {
+          "no": 3,
+          "horse": "MILKYWAY",
+          "V8": 1.73,
+          "DS": 6.5,
+          "PYS": 8.874
+        }
+      ],
+      "workouts": [
+        {
+          "no": 5,
+          "horse": "QUEEN ISLAND",
+          "date": "2026-12-08",
+          "track": "İstanbul sentetik",
+          "splits": "400m 23.3 / 800m 61.5",
+          "GP": 92
+        },
+        {
+          "no": 5,
+          "horse": "QUEEN ISLAND",
+          "date": "2026-11-19",
+          "track": "İstanbul sentetik",
+          "splits": "400m 23.8 / 600m 35.5",
+          "GP": 97
+        },
+        {
+          "no": 7,
+          "horse": "SHADOW STORM",
+          "series": "98 → 57 → 92 → 97"
+        }
+      ]
+    },
+    {
+      "race": 4,
+      "time": "19:00",
+      "distance_m": 1500,
+      "surface": "sentetik",
+      "type": "4+ Arap Şartlı 5",
+      "ranking": [
+        {
+          "no": 7,
+          "horse": "SARAFİM",
+          "V8": 41.18,
+          "DS": 17.9,
+          "PYS": 10.988
+        },
+        {
+          "no": 4,
+          "horse": "ŞENALPTUĞ",
+          "V8": 25.9,
+          "DS": 13.5,
+          "PYS": 11.824
+        },
+        {
+          "no": 1,
+          "horse": "ŞIKTURBO",
+          "V8": 8.28,
+          "DS": 13.5,
+          "PYS": 8.379
+        },
+        {
+          "no": 9,
+          "horse": "TORHAN TAY",
+          "V8": 5.17,
+          "DS": 7.6,
+          "PYS": 10.813
+        },
+        {
+          "no": 5,
+          "horse": "KAYIPSIZ",
+          "V8": 4.97,
+          "DS": 8.4,
+          "PYS": 13.116
+        },
+        {
+          "no": 3,
+          "horse": "SANCAR",
+          "V8": 3.98,
+          "DS": 6.9,
+          "PYS": 8.379
+        },
+        {
+          "no": 2,
+          "horse": "ALATTİN",
+          "V8": 3.52,
+          "DS": 9.4,
+          "PYS": 13.387
+        },
+        {
+          "no": 6,
+          "horse": "ELLİYEDİ",
+          "V8": 3.44,
+          "DS": 8.8,
+          "PYS": null
+        },
+        {
+          "no": 10,
+          "horse": "TURNADAĞ",
+          "V8": 1.96,
+          "DS": 7.3,
+          "PYS": 11.749
+        },
+        {
+          "no": 8,
+          "horse": "ORMANCIBEY",
+          "V8": 1.6,
+          "DS": 6.7,
+          "PYS": 11.365
+        }
+      ],
+      "workouts": [
+        {
+          "no": 5,
+          "horse": "KAYIPSIZ",
+          "date": "2026-12-10",
+          "track": "İstanbul sentetik",
+          "splits": "400m 25.5",
+          "GP": 93
+        },
+        {
+          "no": 5,
+          "horse": "KAYIPSIZ",
+          "date": "2026-12-05",
+          "track": "İstanbul sentetik",
+          "splits": "400m 26.2 / 600m 53.2",
+          "GP": 95
+        },
+        {
+          "no": 10,
+          "horse": "TURNADAĞ",
+          "series": "65 → 71 → 86 → 93 → 85 → 64 → 95 → 94"
+        }
+      ]
+    },
+    {
+      "race": 5,
+      "time": "19:30",
+      "distance_m": 1200,
+      "surface": "sentetik",
+      "type": "2 yaş İngiliz dişi Maiden",
+      "ranking": [
+        {
+          "no": 6,
+          "horse": "IMAGINE OF YAZ",
+          "V8": 35.01,
+          "DS": 16.3,
+          "PYS": 7.979
+        },
+        {
+          "no": 4,
+          "horse": "CRAFTY WARRIOR",
+          "V8": 12.22,
+          "DS": 12.8,
+          "PYS": 8.632
+        },
+        {
+          "no": 2,
+          "horse": "BATTLE QUEEN",
+          "V8": 10.71,
+          "DS": 7.8,
+          "PYS": 8.797
+        },
+        {
+          "no": 5,
+          "horse": "EYLÜL IŞIĞI",
+          "V8": 9.02,
+          "DS": 9.2,
+          "PYS": 7.831
+        },
+        {
+          "no": 12,
+          "horse": "SUNDAY BREAKFAST",
+          "V8": 7.88,
+          "DS": 9.3,
+          "PYS": 8.536
+        },
+        {
+          "no": 11,
+          "horse": "SECRET TIME",
+          "V8": 6.91,
+          "DS": 8.1,
+          "PYS": 8.81
+        },
+        {
+          "no": 8,
+          "horse": "MISS MELİZ",
+          "V8": 6.09,
+          "DS": 8.1,
+          "PYS": 8.681
+        },
+        {
+          "no": 10,
+          "horse": "ROYAL SPLENDOR",
+          "V8": 5.74,
+          "DS": 5.7,
+          "PYS": 8.818
+        },
+        {
+          "no": 3,
+          "horse": "BRISE DOR",
+          "V8": 2.38,
+          "DS": 6.5,
+          "PYS": 8.772
+        },
+        {
+          "no": 1,
+          "horse": "ALDANA",
+          "V8": 1.76,
+          "DS": 5.4,
+          "PYS": 7.549
+        },
+        {
+          "no": 9,
+          "horse": "PERSEVERANT WINNER",
+          "V8": 1.18,
+          "DS": 5.7,
+          "PYS": 7.148
+        },
+        {
+          "no": 7,
+          "horse": "LAKEWOOD",
+          "V8": 1.1,
+          "DS": 5.2,
+          "PYS": 8.447
+        }
+      ],
+      "workouts": []
+    },
+    {
+      "race": 6,
+      "time": "20:00",
+      "distance_m": 1400,
+      "surface": "sentetik",
+      "type": "3+ İngiliz H17",
+      "ranking": [
+        {
+          "no": 4,
+          "horse": "LIVE YOUR FREEDOM",
+          "V8": 37.93,
+          "DS": 17,
+          "PYS": 13.915
+        },
+        {
+          "no": 8,
+          "horse": "PRENS LAUTARO",
+          "V8": 23.67,
+          "DS": 17,
+          "PYS": 14.144
+        },
+        {
+          "no": 3,
+          "horse": "BIG HONEY",
+          "V8": 9.7,
+          "DS": 15.5,
+          "PYS": 13.225
+        },
+        {
+          "no": 7,
+          "horse": "HOLA Y CHAO",
+          "V8": 8.64,
+          "DS": 10.1,
+          "PYS": 9.806
+        },
+        {
+          "no": 9,
+          "horse": "YARGIÇ",
+          "V8": 5.73,
+          "DS": 9.3,
+          "PYS": 11.543
+        },
+        {
+          "no": 6,
+          "horse": "BOAZ",
+          "V8": 5.56,
+          "DS": 8.7,
+          "PYS": 13.282
+        },
+        {
+          "no": 1,
+          "horse": "DARK MONEY",
+          "V8": 5.4,
+          "DS": 7.4,
+          "PYS": 11.63
+        },
+        {
+          "no": 5,
+          "horse": "STRAKHOV",
+          "V8": 1.95,
+          "DS": 8,
+          "PYS": 12.455
+        },
+        {
+          "no": 2,
+          "horse": "ALBAYRAK",
+          "V8": 1.43,
+          "DS": 6.9,
+          "PYS": null
+        }
+      ],
+      "workouts": [
+        {
+          "no": 7,
+          "horse": "HOLA Y CHAO",
+          "date": "2026-12-06",
+          "track": "Ankara kum",
+          "splits": "400m 24.6 / 600m 49.0",
+          "GP": 99
+        },
+        {
+          "no": 7,
+          "horse": "HOLA Y CHAO",
+          "date": "2026-11-29",
+          "track": "Ankara kum",
+          "splits": "400m 24.0 / 600m 48.2",
+          "GP": 100
+        },
+        {
+          "no": 3,
+          "horse": "BIG HONEY",
+          "date": "2026-12-10",
+          "track": "İzmir kum",
+          "splits": "400m 24.5 / 600m 37.0",
+          "GP": 91
+        },
+        {
+          "no": 3,
+          "horse": "BIG HONEY",
+          "date": "2026-12-04",
+          "track": "İzmir kum",
+          "splits": "400m 23.2 / 600m 35.7",
+          "GP": 99
+        },
+        {
+          "no": 5,
+          "horse": "STRAKHOV",
+          "date": "2026-12-10",
+          "track": "Bursa kum",
+          "splits": "400m 23.8 / 600m 49.5",
+          "GP": 94
+        }
+      ]
+    },
+    {
+      "race": 7,
+      "time": "20:30",
+      "distance_m": 1300,
+      "surface": "sentetik",
+      "type": "2 yaş İngiliz KV-9",
+      "ranking": [
+        {
+          "no": 1,
+          "horse": "BATURALP CAN",
+          "V8": 40.6,
+          "DS": 20.3,
+          "PYS": 15.769
+        },
+        {
+          "no": 6,
+          "horse": "ZOHAR",
+          "V8": 26.43,
+          "DS": 19.6,
+          "PYS": 18.046
+        },
+        {
+          "no": 2,
+          "horse": "HARUN REİS",
+          "V8": 20.76,
+          "DS": 11.7,
+          "PYS": 19.923
+        },
+        {
+          "no": 4,
+          "horse": "HAWK",
+          "V8": 4.19,
+          "DS": 19.7,
+          "PYS": 13.464
+        },
+        {
+          "no": 5,
+          "horse": "KARTAL",
+          "V8": 4.12,
+          "DS": 12,
+          "PYS": 19.212
+        },
+        {
+          "no": 3,
+          "horse": "HAVASUPAI",
+          "V8": 3.89,
+          "DS": 16.7,
+          "PYS": 13.585
+        }
+      ],
+      "workouts": [
+        {
+          "no": 4,
+          "horse": "HAWK",
+          "date": "2026-12-05",
+          "track": "Ankara kum",
+          "splits": "400m 24.8 / 600m 48.8",
+          "GP": 99
+        },
+        {
+          "no": 3,
+          "horse": "HAVASUPAI",
+          "date": "2026-12-05",
+          "track": "Ankara kum",
+          "splits": "400m 24.0 / 600m 49.3",
+          "GP": 98
+        }
+      ]
+    },
+    {
+      "race": 8,
+      "time": "21:00",
+      "distance_m": 1400,
+      "surface": "sentetik",
+      "type": "3+ İngiliz Şartlı 5",
+      "ranking": [
+        {
+          "no": 2,
+          "horse": "BULL MAN",
+          "V8": 25.96,
+          "DS": 11.6,
+          "PYS": 8.567
+        },
+        {
+          "no": 6,
+          "horse": "SONG RISING",
+          "V8": 24.59,
+          "DS": 14.4,
+          "PYS": 10.088
+        },
+        {
+          "no": 3,
+          "horse": "DIAMOND BROTHERS",
+          "V8": 11.41,
+          "DS": 8,
+          "PYS": 11.056
+        },
+        {
+          "no": 1,
+          "horse": "DRAGON HERO",
+          "V8": 11.03,
+          "DS": 15.2,
+          "PYS": 11.251
+        },
+        {
+          "no": 7,
+          "horse": "WINNER GETS IT ALL",
+          "V8": 7.58,
+          "DS": 8.3,
+          "PYS": 9.257
+        },
+        {
+          "no": 4,
+          "horse": "TURKISH PUNCH",
+          "V8": 7.15,
+          "DS": 10,
+          "PYS": 10.522
+        },
+        {
+          "no": 9,
+          "horse": "AIBHILIN AGAIN",
+          "V8": 5.9,
+          "DS": 9.4,
+          "PYS": 9.975
+        },
+        {
+          "no": 8,
+          "horse": "POLPOO",
+          "V8": 3.15,
+          "DS": 12.6,
+          "PYS": 9.315
+        },
+        {
+          "no": 10,
+          "horse": "MERAXES",
+          "V8": 2.33,
+          "DS": 4.2,
+          "PYS": 10.601
+        },
+        {
+          "no": 5,
+          "horse": "DESERT POINT",
+          "V8": 0.9,
+          "DS": 6.3,
+          "PYS": 9.368
+        }
+      ],
+      "workouts": [
+        {
+          "no": 4,
+          "horse": "TURKISH PUNCH",
+          "date": "2026-12-10",
+          "track": "İstanbul kum",
+          "splits": "400m 23.2 / 600m 35.8",
+          "GP": 96
+        },
+        {
+          "no": 4,
+          "horse": "TURKISH PUNCH",
+          "date": "2026-12-03",
+          "track": "İstanbul sentetik",
+          "splits": "400m 23.2",
+          "GP": 91
+        },
+        {
+          "no": 2,
+          "horse": "BULL MAN",
+          "series": "78 → 86 → 83 → 66 → 94 → 68 → 99"
+        }
+      ]
+    },
+    {
+      "race": 9,
+      "time": "21:30",
+      "distance_m": 1200,
+      "surface": "sentetik",
+      "type": "3 yaş Arap Şartlı 4",
+      "ranking": [
+        {
+          "no": 2,
+          "horse": "ÖZGÜR",
+          "V8": 35.17,
+          "DS": 9.5,
+          "PYS": 8.223
+        },
+        {
+          "no": 10,
+          "horse": "ÖZGÜN BAŞKAN",
+          "V8": 23.6,
+          "DS": 10.4,
+          "PYS": 10.688
+        },
+        {
+          "no": 3,
+          "horse": "ESDRAGON",
+          "V8": 12.73,
+          "DS": 11.6,
+          "PYS": 12.091
+        },
+        {
+          "no": 6,
+          "horse": "DAĞYIKAN",
+          "V8": 4.39,
+          "DS": 6.3,
+          "PYS": 6.886
+        },
+        {
+          "no": 5,
+          "horse": "AHSURBİKE",
+          "V8": 4.12,
+          "DS": 6.1,
+          "PYS": 9.441
+        },
+        {
+          "no": 1,
+          "horse": "HULUSİBEY",
+          "V8": 3.38,
+          "DS": 7,
+          "PYS": 11.175
+        },
+        {
+          "no": 4,
+          "horse": "ÇINARALTI KIZI",
+          "V8": 3.13,
+          "DS": 7.3,
+          "PYS": null
+        },
+        {
+          "no": 11,
+          "horse": "TİBET ASLANI",
+          "V8": 3.11,
+          "DS": 8.3,
+          "PYS": 9.794
+        },
+        {
+          "no": 12,
+          "horse": "TAŞKARA",
+          "V8": 3.03,
+          "DS": 8.9,
+          "PYS": 10.42
+        },
+        {
+          "no": 13,
+          "horse": "CİHAN KIZ",
+          "V8": 2.6,
+          "DS": 5.6,
+          "PYS": null
+        },
+        {
+          "no": 8,
+          "horse": "KARAT",
+          "V8": 2.15,
+          "DS": 6.9,
+          "PYS": 10.876
+        },
+        {
+          "no": 7,
+          "horse": "ERÇETİN",
+          "V8": 1.35,
+          "DS": 5.1,
+          "PYS": 10.406
+        },
+        {
+          "no": 9,
+          "horse": "LA MIRAGE",
+          "V8": 1.25,
+          "DS": 7,
+          "PYS": null
+        }
+      ],
+      "workouts": [
+        {
+          "no": 3,
+          "horse": "ESDRAGON",
+          "date": "2026-12-10",
+          "track": "Bursa kum",
+          "splits": "400m 26.3 / 600m 40.8",
+          "GP": 97
+        },
+        {
+          "no": 3,
+          "horse": "ESDRAGON",
+          "date": "2026-12-04",
+          "track": "Bursa kum",
+          "splits": "400m 27.3 / 600m 41.8",
+          "GP": 87
+        }
+      ]
+    }
+  ],
+  "warning": "This snapshot preserves third-party ratings and selected workout observations separately from the TJK raw racecard. It is not a calibrated probability model and must not be used as a guaranteed betting signal."
+}
