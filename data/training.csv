@@ -8,7 +8,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-08-22-Ankara 75. Yıl Hipodromu-1,2026-08-22,1,Ankara 75. Yıl Hipodromu,1400.0,ÖZBEK PRENSESİ,MEHMET NURİ SUNKAR,MEHMET DEMİROL,55.0,8,,,,,,52.0,0.0,0,33.0
 2026-08-22-Ankara 75. Yıl Hipodromu-1,2026-08-22,1,Ankara 75. Yıl Hipodromu,1400.0,ŞEHVER SULTAN,ERAY ÇİZİK,SERHAT POLAT,55.0,5,,,,,,52.0,0.0,0,43.0
 2026-08-22-Ankara 75. Yıl Hipodromu-2,2026-08-22,2,Ankara 75. Yıl Hipodromu,2100.0,ALAMETİ FARİKA,İSMAİL YILDIRIM,İSMAİL ÇEÇAN,59.5,6,,,,,,8.0,8.18,0,71.0
-2026-08-22-Ankara 75. Yıl Hipodromu-2,2026-08-22,2,Ankara 75. Yıl Hipodromu,2100.0,BARBOOM,ERAY ÇİZİK,İBRAHİM BEKİROĞULLARI,52.0,3,,,,,,68.0,19.56,0,50.0
+2026-08-22-2-Ankara 75. Yıl Hipodromu,2026-08-22,2,Ankara 75. Yıl Hipodromu,2100.0,BARBOOM,ERAY ÇİZİK,İBRAHİM BEKİROĞULLARI,52.0,3,,,,,,68.0,19.56,0,50.0
 2026-08-22-2-Ankara 75. Yıl Hipodromu,2026-08-22,2,Ankara 75. Yıl Hipodromu,2100.0,FEMALE WARRIOR,MERT ALİ SOLMAZ,VEDAT YILDIRIM,51.0,2,,,,,,76.0,14.37,0,44.0
 2026-08-22-Ankara 75. Yıl Hipodromu-2,2026-08-22,2,Ankara 75. Yıl Hipodromu,2100.0,HEARTS PATH,ENES ATLAMAZ,İSMET AKKILIÇ,57.0,5,,,,,,28.0,10.56,0,68.0
 2026-08-22-2-Ankara 75. Yıl Hipodromu,2026-08-22,2,Ankara 75. Yıl Hipodromu,2100.0,MY LADY BUG,VEDAT ABİŞ,VEDAT YILDIRIM,56.0,4,,,,,,36.0,20.04,0,60.0
@@ -274,7 +274,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-08-24-Elazığ Hipodromu-6,2026-08-24,6,Elazığ Hipodromu,2000.0,HİLVANLIOĞLU,İSA AKYAVUZ,ELİF AÇMAZ,60.0,3,,,,,,38.667,16.99,0,91.0
 2026-08-24-Elazığ Hipodromu-6,2026-08-24,6,Elazığ Hipodromu,2000.0,KARA KORSAN,AZİZ AKDEMİR,ERCAN ALTIN,56.0,2,,,,,,70.667,3.51,0,74.0
 2026-08-24-Elazığ Hipodromu-6,2026-08-24,6,Elazığ Hipodromu,2000.0,KRALCEVHERİ,İSA KATAR,HAKAN ATAKAYA,60.0,8,,,,,,38.667,7.55,0,87.0
-2026-08-24-Elazığ Hipodromu-6,2026-08-24,6,Elazığ Hipodromu,2000.0,MEYMENE,NECMİ ALTIN,ERCAN ALTIN,58.0,5,,,,,,54.667,20.6,0,66.0
+2026-08-24-6-Elazığ Hipodromu,2026-08-24,6,Elazığ Hipodromu,2000.0,MEYMENE,NECMİ ALTIN,ERCAN ALTIN,58.0,5,,,,,,54.667,20.6,0,66.0
 2026-08-24-Elazığ Hipodromu-6,2026-08-24,6,Elazığ Hipodromu,2000.0,OĞLUMBENİM,SAMİ KAPLAN,ZEKERİYA AKDEMİR,58.0,7,,,,,,54.667,1.57,0,76.0
 2026-08-24-Elazığ Hipodromu-6,2026-08-24,6,Elazığ Hipodromu,2000.0,SAVT,YUNUS ÇELİKBAŞ,ARİF IŞIK,55.5,11,,,,,,74.667,3.53,0,68.0
 2026-08-24-6-Elazığ Hipodromu,2026-08-24,6,Elazığ Hipodromu,2000.0,SEHHAR,REMZİ DOĞAN,MEHMET ALTIN,62.0,4,,,,,,22.667,7.86,0,85.0
@@ -327,7 +327,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-08-25-Ankara 75. Yıl Hipodromu-3,2026-08-25,3,Ankara 75. Yıl Hipodromu,1400.0,EL RATON,ERAY ÇİZİK,MÜSLÜM DOLAK,57.0,5,,,,,,37.2,11.44,0,51.0
 2026-08-25-Ankara 75. Yıl Hipodromu-3,2026-08-25,3,Ankara 75. Yıl Hipodromu,1400.0,EN PASSANT,AYHAN KURŞUN,İBRAHİM BEKİROĞULLARI,57.0,1,,,,,,37.2,20.64,0,47.0
 2026-08-25-Ankara 75. Yıl Hipodromu-3,2026-08-25,3,Ankara 75. Yıl Hipodromu,1400.0,EQUAL GOLD,MEHMET SALİH ÇELİK,YAŞAR DEMİR,53.0,2,,,,,,69.2,16.99,0,46.0
-2026-08-25-Ankara 75. Yıl Hipodromu-3,2026-08-25,3,Ankara 75. Yıl Hipodromu,1400.0,ROYAL DYNASTY,VEDAT ABİŞ,OZAN BULUT,55.0,3,,,,,,53.2,48.63,0,50.0
+2026-08-25-3-Ankara 75. Yıl Hipodromu,2026-08-25,3,Ankara 75. Yıl Hipodromu,1400.0,ROYAL DYNASTY,VEDAT ABİŞ,OZAN BULUT,55.0,3,,,,,,53.2,48.63,0,50.0
 2026-08-25-Ankara 75. Yıl Hipodromu-3,2026-08-25,3,Ankara 75. Yıl Hipodromu,1400.0,SHALLOW,FESİH ÇETİNBAŞ,MÜSLÜM DOLAK,55.0,4,,,,,,53.2,2.31,0,47.0
 2026-08-25-Ankara 75. Yıl Hipodromu-4,2026-08-25,4,Ankara 75. Yıl Hipodromu,1400.0,DEJAME,MEHMET SALİH ÇELİK,MÜSLÜM DOLAK,58.5,10,,,,,,17.0,12.0,0,73.0
 2026-08-25-Ankara 75. Yıl Hipodromu-4,2026-08-25,4,Ankara 75. Yıl Hipodromu,1400.0,HIZKESEN,MERT UYAR,ERGÜN ÇETİNKURT,50.0,7,,,,,,85.0,5.63,0,53.0
@@ -691,7 +691,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-08-27-5-Kocaeli Kartepe Hipodromu,2026-08-27,5,Kocaeli Kartepe Hipodromu,1200.0,KAYALARIN ASLANI,GÖRKEM ÖZÇELİK,BETÜL YILDIRIM,57.0,4,,,,,,34.0,3.46,0,12.0
 2026-08-27-5-Kocaeli Kartepe Hipodromu,2026-08-27,5,Kocaeli Kartepe Hipodromu,1200.0,KOLAYSA YAKALA,OKAN GÖKÇE,KAZIM ŞENGEL,57.0,11,,,,,,34.0,0.62,0,0.0
 2026-08-27-Kocaeli Kartepe Hipodromu-5,2026-08-27,5,Kocaeli Kartepe Hipodromu,1200.0,LEYLİM ÇELİK,AHMET EFEKAN ELMAS,ALİ ÇİZİK,53.0,8,,,,,,66.0,0.31,0,0.0
-2026-08-27-Kocaeli Kartepe Hipodromu-5,2026-08-27,5,Kocaeli Kartepe Hipodromu,1200.0,ONCANONBEŞ,CEM ALTUN,KIVANÇ KINAY,57.0,10,,,,,,34.0,1.72,0,0.0
+2026-08-27-5-Kocaeli Kartepe Hipodromu,2026-08-27,5,Kocaeli Kartepe Hipodromu,1200.0,ONCANONBEŞ,CEM ALTUN,KIVANÇ KINAY,57.0,10,,,,,,34.0,1.72,0,
 2026-08-27-Kocaeli Kartepe Hipodromu-5,2026-08-27,5,Kocaeli Kartepe Hipodromu,1200.0,SELÇUKZADE,MUSTAFA TEKPETEK,BARIŞ ÇAPKIN,53.0,2,,,,,,66.0,10.12,0,29.0
 2026-08-27-5-Kocaeli Kartepe Hipodromu,2026-08-27,5,Kocaeli Kartepe Hipodromu,1200.0,SERT KOŞU,BEKİR MERT MIRIK,NİHAT KAYA,57.0,9,,,,,,34.0,12.09,0,23.0
 2026-08-27-5-Kocaeli Kartepe Hipodromu,2026-08-27,5,Kocaeli Kartepe Hipodromu,1200.0,TEKNİKTAKTİK,EREN KADİRLER,KAZIM ŞENGEL,54.0,1,,,,,,58.0,3.34,0,23.0
@@ -720,7 +720,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-08-27-8-Kocaeli Kartepe Hipodromu,2026-08-27,8,Kocaeli Kartepe Hipodromu,1500.0,ÇİLLİ CAFER,ÖZCAN YILDIRIM,MEHMET ESMER,57.0,3,,,,,,30.0,0.0,0,45.0
 2026-08-27-Kocaeli Kartepe Hipodromu-9,2026-08-27,9,Kocaeli Kartepe Hipodromu,1200.0,ALMİNA,MAHMUT TURAN,SENİHA ŞEN,55.0,5,,,,,,46.571,0.0,0,0.0
 2026-08-27-Kocaeli Kartepe Hipodromu-9,2026-08-27,9,Kocaeli Kartepe Hipodromu,1200.0,ALPARSLANIN TAYI,MUHAMMED MİR BİLGİN,GÜLŞAH TAŞDELEN,57.0,4,,,,,,30.571,0.0,0,0.0
-2026-08-27-Kocaeli Kartepe Hipodromu-9,2026-08-27,9,Kocaeli Kartepe Hipodromu,1200.0,ALTIN MÜHÜR,İSMAİL KATI,HÜSEYİN KARABULUT,57.0,9,,,,,,30.571,0.0,0,0.0
+2026-08-27-9-Kocaeli Kartepe Hipodromu,2026-08-27,9,Kocaeli Kartepe Hipodromu,1200.0,ALTIN MÜHÜR,İSMAİL KATI,HÜSEYİN KARABULUT,57.0,9,,,,,,30.571,,0,
 2026-08-27-Kocaeli Kartepe Hipodromu-9,2026-08-27,9,Kocaeli Kartepe Hipodromu,1200.0,ALTIN NOKTA,NİZAMETTİN DEMİR,FIRAT GARZAN,57.0,11,,,,,,30.571,0.0,0,28.0
 2026-08-27-9-Kocaeli Kartepe Hipodromu,2026-08-27,9,Kocaeli Kartepe Hipodromu,1200.0,DERİN DERYA,MUSTAFA ÇİÇEK,MEHMET FATİH ATCI,55.0,13,,,,,,46.571,0.0,0,0.0
 2026-08-27-9-Kocaeli Kartepe Hipodromu,2026-08-27,9,Kocaeli Kartepe Hipodromu,1200.0,DİSU BEY,EREN KADİRLER,SERHAT ÖNDER,54.0,3,,,,,,54.571,0.0,0,0.0
@@ -798,7 +798,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-08-28-Bursa Osmangazi Hipodromu-7,2026-08-28,7,Bursa Osmangazi Hipodromu,2000.0,ZİNAMIN,EREN KADİRLER,KAZIM ŞENGEL,54.0,5,,,,,,60.667,0.0,0,55.0
 2026-08-28-8-Bursa Osmangazi Hipodromu,2026-08-28,8,Bursa Osmangazi Hipodromu,1200.0,BALABAN SÜMBÜLÜ,RECEP KETME,MELEK ÖZGÜL,53.0,6,,,,,,68.286,0.0,0,37.0
 2026-08-28-Bursa Osmangazi Hipodromu-8,2026-08-28,8,Bursa Osmangazi Hipodromu,1200.0,DRAGON HERO,MUSTAFA ÇİÇEK,AHMET MANTAŞ,54.0,2,,,,,,60.286,0.0,0,71.0
-2026-08-28-8-Bursa Osmangazi Hipodromu,2026-08-28,8,Bursa Osmangazi Hipodromu,1200.0,HAS SERÇE,MUHAMMED MİR BİLGİN,HALİL ERSİN UYSAL,54.0,3,,,,,,60.286,0.0,0,79.0
+2026-08-28-8-Bursa Osmangazi Hipodromu,2026-08-28,8,Bursa Osmangazi Hipodromu,1200.0,HAS SERÇE,MUHAMMED MİR BİLGİN,HALİL ERSİN UYSAL,54.0,3,,,,,,60.286,,0,79.0
 2026-08-28-8-Bursa Osmangazi Hipodromu,2026-08-28,8,Bursa Osmangazi Hipodromu,1200.0,KING FERİT,TOLGA YILDIZ,SERHAT YARDIMCI,60.0,7,,,,,,12.286,0.0,0,75.0
 2026-08-28-Bursa Osmangazi Hipodromu-8,2026-08-28,8,Bursa Osmangazi Hipodromu,1200.0,RAYMOND BABBITT,NEVZAT AVCİ,SERDAR SEREN GÖRGÜ,54.0,1,,,,,,60.286,0.0,0,46.0
 2026-08-28-Bursa Osmangazi Hipodromu-8,2026-08-28,8,Bursa Osmangazi Hipodromu,1200.0,RED SMOKE,ALİ MEHDİ ALTIN,HASAN DOLMAZ,56.0,4,,,,,,44.286,0.0,0,59.0
@@ -1005,7 +1005,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-08-30-Adana Yeşiloba Hipodromu-4,2026-08-30,4,Adana Yeşiloba Hipodromu,1200.0,MY ROSS,ERCAN ÇANKAYA,MÜSLÜM YARDIMCI,55.0,7,,,,,,57.273,15.41,0,0.0
 2026-08-30-Adana Yeşiloba Hipodromu-4,2026-08-30,4,Adana Yeşiloba Hipodromu,1200.0,MYONEDAY,MEHMET AKYAVUZ,MUHAMMED AKYAVUZ,57.0,1,,,,,,41.273,34.18,0,0.0
 2026-08-30-Adana Yeşiloba Hipodromu-4,2026-08-30,4,Adana Yeşiloba Hipodromu,1200.0,REAL GENERAL,VELAT DEMİR,OSMAN DEMİR,57.0,8,,,,,,41.273,5.16,0,0.0
-2026-08-30-4-Adana Yeşiloba Hipodromu,2026-08-30,4,Adana Yeşiloba Hipodromu,1200.0,SAND PIPER,AHMET HASAN BAYAR,YUNUS TUNCAY,57.0,2,,,,,,41.273,4.69,0,0.0
+2026-08-30-4-Adana Yeşiloba Hipodromu,2026-08-30,4,Adana Yeşiloba Hipodromu,1200.0,SAND PIPER,AHMET HASAN BAYAR,YUNUS TUNCAY,57.0,2,,,,,,41.273,4.69,0,
 2026-08-30-Adana Yeşiloba Hipodromu-4,2026-08-30,4,Adana Yeşiloba Hipodromu,1200.0,SORKAN ASLANI,NİZAMETTİN DEMİR,ALİ GÜLLÜ,57.0,6,,,,,,41.273,8.42,0,0.0
 2026-08-30-Adana Yeşiloba Hipodromu-4,2026-08-30,4,Adana Yeşiloba Hipodromu,1200.0,STREAM KAYRA,MEHMET SALİH ÇELİK,ŞAHİN İPEK,55.0,3,,,,,,57.273,13.92,0,0.0
 2026-08-30-Adana Yeşiloba Hipodromu-4,2026-08-30,4,Adana Yeşiloba Hipodromu,1200.0,VOOSEBHA,FATİH RÜSTEM BEBEK,TAMER OĞUZHAN KARA,55.0,9,,,,,,57.273,6.29,0,0.0
@@ -1146,7 +1146,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-08-31-6-Bursa Osmangazi Hipodromu,2026-08-31,6,Bursa Osmangazi Hipodromu,1400.0,SOSAN,YİĞİTCAN GÖKÇE,İZZET TURAN,59.0,3,,,,,,35.143,16.98,0,33.0
 2026-08-31-Bursa Osmangazi Hipodromu-6,2026-08-31,6,Bursa Osmangazi Hipodromu,1400.0,SPECIAL STAR,OKAN GÖKÇE,DAVUT AKBULUT,56.0,8,,,,,,59.143,1.67,0,20.0
 2026-08-31-Bursa Osmangazi Hipodromu-6,2026-08-31,6,Bursa Osmangazi Hipodromu,1400.0,THREE LETTER,ÖMER FARUK ÖZEN,SEZGİN CAN GÖZÜNGÜ,55.0,11,,,,,,67.143,1.96,0,17.0
-2026-08-31-6-Bursa Osmangazi Hipodromu,2026-08-31,6,Bursa Osmangazi Hipodromu,1400.0,TOP POWER,CEM ALTUN,AHMET MANTAŞ,58.0,13,,,,,,43.143,5.18,0,0.0
+2026-08-31-6-Bursa Osmangazi Hipodromu,2026-08-31,6,Bursa Osmangazi Hipodromu,1400.0,TOP POWER,CEM ALTUN,AHMET MANTAŞ,58.0,13,,,,,,43.143,5.18,0,
 2026-08-31-Bursa Osmangazi Hipodromu-7,2026-08-31,7,Bursa Osmangazi Hipodromu,1200.0,ANGEL ON THE RIGHT,ÖMER FARUK ÖZEN,SEMİ YUDUM,57.0,4,,,,,,33.556,0.0,0,73.0
 2026-08-31-Bursa Osmangazi Hipodromu-7,2026-08-31,7,Bursa Osmangazi Hipodromu,1200.0,ESİN GÜZELİ,RÜZGAR YILDIZ,TUNCAY ATEŞ,50.0,3,,,,,,89.556,0.0,0,52.0
 2026-08-31-Bursa Osmangazi Hipodromu-7,2026-08-31,7,Bursa Osmangazi Hipodromu,1200.0,FEARLESS DRAGON,NEVZAT AVCİ,AHMET MANTAŞ,53.5,1,,,,,,61.556,0.0,0,71.0
@@ -1492,7 +1492,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-09-02-Elazığ Hipodromu-7,2026-09-02,7,Elazığ Hipodromu,1200.0,SEYRAN ABLA,MEHMET ALİ AKTÜRK,MEHMET ALİ SUBAY,57.0,10,,,,,,46.0,0.0,0,11.0
 2026-09-02-Elazığ Hipodromu-7,2026-09-02,7,Elazığ Hipodromu,1200.0,TAÇSIZKIZ,ABDULLAH ÇANKAYA,EYYÜP YARDIMCI,57.0,12,,,,,,46.0,0.0,0,18.0
 2026-09-02-Elazığ Hipodromu-7,2026-09-02,7,Elazığ Hipodromu,1200.0,YAZ MELTEMİ,FERİT YARDIMCI,EYYÜP YARDIMCI,57.0,2,70.0,64.0,64.0,,64.0,46.0,0.0,1,21.0
-2026-09-02-7-Elazığ Hipodromu,2026-09-02,7,Elazığ Hipodromu,1200.0,YAĞMUR ECE,YUSUF CENGİZ,FİGEN BAKIR,57.0,9,,,,,,46.0,0.0,0,19.0
+2026-09-02-7-Elazığ Hipodromu,2026-09-02,7,Elazığ Hipodromu,1200.0,YAĞMUR ECE,YUSUF CENGİZ,FİGEN BAKIR,57.0,9,,,,,,46.0,,0,19.0
 2026-09-02-Elazığ Hipodromu-7,2026-09-02,7,Elazığ Hipodromu,1200.0,ZÜLBİYE KIZ,İSA AKYAVUZ,SALİH BECENE,57.0,14,,,,,,46.0,0.0,0,0.0
 2026-09-02-Elazığ Hipodromu-7,2026-09-02,7,Elazığ Hipodromu,1200.0,ÜÇKONAKLI,İSA KATAR,HAKAN ATAKAYA,57.0,6,,,,,,46.0,0.0,0,25.0
 2026-09-02-Elazığ Hipodromu-8,2026-09-02,8,Elazığ Hipodromu,1800.0,BEZANTAY,MUHAMMED BARAN ÇAKMAK,ELİF AÇMAZ,58.0,16,0.0,0.0,,,0.0,57.5,0.0,1,57.0
@@ -1533,7 +1533,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-09-03-Ankara 75. Yıl Hipodromu-3,2026-09-03,3,Ankara 75. Yıl Hipodromu,1200.0,SEYRAN HANIM,MEHMET SALİH ÇELİK,CASIM KATI,55.0,2,,,,,,61.2,21.01,0,0.0
 2026-09-03-Ankara 75. Yıl Hipodromu-3,2026-09-03,3,Ankara 75. Yıl Hipodromu,1200.0,VENEDİKZADE,MEHMET AKYAVUZ,MEHMET DEMİROL,57.0,3,,,,,,45.2,15.58,0,0.0
 2026-09-03-Ankara 75. Yıl Hipodromu-3,2026-09-03,3,Ankara 75. Yıl Hipodromu,1200.0,YAVUZALİ,HIŞMAN ÇİZİK,SERHAT POLAT,57.0,7,,,,,,45.2,9.62,0,0.0
-2026-09-03-Ankara 75. Yıl Hipodromu-4,2026-09-03,4,Ankara 75. Yıl Hipodromu,1400.0,ATEŞİM,ERCAN ÇANKAYA,AYHAN POLAT,56.5,5,,,,,,59.667,8.83,0,86.0
+2026-09-03-4-Ankara 75. Yıl Hipodromu,2026-09-03,4,Ankara 75. Yıl Hipodromu,1400.0,ATEŞİM,ERCAN ÇANKAYA,AYHAN POLAT,56.5,5,,,,,,59.667,8.83,0,86.0
 2026-09-03-Ankara 75. Yıl Hipodromu-4,2026-09-03,4,Ankara 75. Yıl Hipodromu,1400.0,AYAZ DEFNE,GÖKHAN KOCAKAYA,MEHMET ARICI,56.0,9,,,,,,63.667,12.33,0,78.0
 2026-09-03-Ankara 75. Yıl Hipodromu-4,2026-09-03,4,Ankara 75. Yıl Hipodromu,1400.0,BELKIS ANA,HIŞMAN ÇİZİK,YASİN TAŞKIN,59.5,8,,,,,,35.667,8.07,0,89.0
 2026-09-03-Ankara 75. Yıl Hipodromu-4,2026-09-03,4,Ankara 75. Yıl Hipodromu,1400.0,BOLKADER,MEHMET ALİ AKGÖBEK,FERDİ KIRAN,60.0,4,,,,,,31.667,7.15,0,84.0
@@ -1743,7 +1743,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-09-06-Adana Yeşiloba Hipodromu-3,2026-09-06,3,Adana Yeşiloba Hipodromu,1400.0,DISASTER GIRL,NİZAMETTİN DEMİR,MEHMET DAŞ,57.0,2,25.0,10.0,10.0,,10.0,47.091,8.09,1,0.0
 2026-09-06-Adana Yeşiloba Hipodromu-3,2026-09-06,3,Adana Yeşiloba Hipodromu,1400.0,DURABLE COLT,ERKAN TUNÇ,HASAN TEKİNALP,57.0,9,0.0,,0.0,,,47.091,1.45,1,7.0
 2026-09-06-Adana Yeşiloba Hipodromu-3,2026-09-06,3,Adana Yeşiloba Hipodromu,1400.0,HELL ANGEL,İSA KATAR,YAKUP ÇAĞLAR,57.0,6,,,,,,47.091,4.93,0,0.0
-2026-09-06-3-Adana Yeşiloba Hipodromu,2026-09-06,3,Adana Yeşiloba Hipodromu,1400.0,MONIQUE,MEHMET AKYAVUZ,YUNUS TUNCAY,57.0,5,,,,,,47.091,19.79,0,0.0
+2026-09-06-3-Adana Yeşiloba Hipodromu,2026-09-06,3,Adana Yeşiloba Hipodromu,1400.0,MONIQUE,MEHMET AKYAVUZ,YUNUS TUNCAY,57.0,5,,,,,,47.091,19.79,0,
 2026-09-06-Adana Yeşiloba Hipodromu-3,2026-09-06,3,Adana Yeşiloba Hipodromu,1400.0,OTTO MOYE,MERT ALİ SOLMAZ,HASAN TEKİNALP,57.0,7,10.0,,0.0,,,47.091,1.69,1,7.0
 2026-09-06-3-Adana Yeşiloba Hipodromu,2026-09-06,3,Adana Yeşiloba Hipodromu,1400.0,SYDNEY WIZARD,FESİH ÇETİNBAŞ,YUNUS TUNCAY,57.0,4,70.0,64.0,64.0,64.0,,47.091,20.56,1,0.0
 2026-09-06-3-Adana Yeşiloba Hipodromu,2026-09-06,3,Adana Yeşiloba Hipodromu,1400.0,İPTİSAM,MEHMET TAHA COŞKUN,YUNUS TUNCAY,53.0,10,25.0,10.0,10.0,,10.0,79.091,3.31,1,0.0
@@ -2079,7 +2079,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-09-08-Ankara 75. Yıl Hipodromu-6,2026-09-08,6,Ankara 75. Yıl Hipodromu,1400.0,SEMENDHAN,HIŞMAN ÇİZİK,ALİ ÇİZİK,58.0,6,,,,,,54.0,3.14,0,85.0
 2026-09-08-Ankara 75. Yıl Hipodromu-7,2026-09-08,7,Ankara 75. Yıl Hipodromu,1600.0,HEGEMONYA,GÖKHAN KOCAKAYA,CANER AKGÜL,57.0,4,100.0,100.0,100.0,100.0,100.0,50.0,0.0,1,46.0
 2026-09-08-7-Ankara 75. Yıl Hipodromu,2026-09-08,7,Ankara 75. Yıl Hipodromu,1600.0,MY LITTLE BOY,HIŞMAN ÇİZİK,HÜSEYİN SUNKAR,57.0,5,,,,,,50.0,0.0,0,55.0
-2026-09-08-Ankara 75. Yıl Hipodromu-7,2026-09-08,7,Ankara 75. Yıl Hipodromu,1600.0,ROYAL DYNASTY,ÖZCAN YILDIRIM,OZAN BULUT,57.0,6,70.0,64.0,64.0,,64.0,50.0,0.0,1,50.0
+2026-09-08-7-Ankara 75. Yıl Hipodromu,2026-09-08,7,Ankara 75. Yıl Hipodromu,1600.0,ROYAL DYNASTY,ÖZCAN YILDIRIM,OZAN BULUT,57.0,6,70.0,64.0,64.0,,64.0,50.0,,1,50.0
 2026-09-08-Ankara 75. Yıl Hipodromu-7,2026-09-08,7,Ankara 75. Yıl Hipodromu,1600.0,SON OF DRAGON,AYHAN KURŞUN,İBRAHİM BEKİROĞULLARI,57.0,2,,,,,,50.0,0.0,0,42.0
 2026-09-08-Ankara 75. Yıl Hipodromu-7,2026-09-08,7,Ankara 75. Yıl Hipodromu,1600.0,VOOBAHR,ERCAN ÇANKAYA,HÜSEYİN TEKİNALP,57.0,1,,,,,,50.0,0.0,0,46.0
 2026-09-08-7-Ankara 75. Yıl Hipodromu,2026-09-08,7,Ankara 75. Yıl Hipodromu,1600.0,YURIBOYKA,HALİS KARATAŞ,ERTAN ACER,57.0,3,70.0,64.0,,,64.0,50.0,0.0,1,57.0
@@ -2093,7 +2093,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-09-08-9-Ankara 75. Yıl Hipodromu,2026-09-08,9,Ankara 75. Yıl Hipodromu,1400.0,AKÇALIKIZ,MERT ALİ SOLMAZ,AYKUT ECEVİT BAŞ,55.0,12,,,,,,60.462,0.0,0,26.0
 2026-09-08-9-Ankara 75. Yıl Hipodromu,2026-09-08,9,Ankara 75. Yıl Hipodromu,1400.0,ARKANBERK,MÜSLÜM ÇELİK,SERHAT POLAT,59.0,2,,,,,,28.462,,0,35.0
 2026-09-08-Ankara 75. Yıl Hipodromu-9,2026-09-08,9,Ankara 75. Yıl Hipodromu,1400.0,ARKAZGÜLÜ,ROJHAT KURT,RAMAZAN KAYA,51.0,7,0.0,0.0,0.0,0.0,0.0,92.462,0.0,1,23.0
-2026-09-08-9-Ankara 75. Yıl Hipodromu,2026-09-08,9,Ankara 75. Yıl Hipodromu,1400.0,ATAERİ,MEHMET ALİ AKGÖBEK,CASIM KATI,57.0,6,85.0,82.0,82.0,,82.0,44.462,0.0,1,29.0
+2026-09-08-9-Ankara 75. Yıl Hipodromu,2026-09-08,9,Ankara 75. Yıl Hipodromu,1400.0,ATAERİ,MEHMET ALİ AKGÖBEK,CASIM KATI,57.0,6,85.0,82.0,82.0,,82.0,44.462,,1,29.0
 2026-09-08-Ankara 75. Yıl Hipodromu-9,2026-09-08,9,Ankara 75. Yıl Hipodromu,1400.0,ATEŞİZİ,ERCAN ÇANKAYA,HÜSEYİN SUNKAR,57.0,5,70.0,64.0,64.0,64.0,,44.462,0.0,1,26.0
 2026-09-08-Ankara 75. Yıl Hipodromu-9,2026-09-08,9,Ankara 75. Yıl Hipodromu,1400.0,BAHAR ATEŞİ,NİZAMETTİN DEMİR,ERGÜN ÇETİNKURT,55.0,8,10.0,0.0,0.0,,0.0,60.462,0.0,1,0.0
 2026-09-08-Ankara 75. Yıl Hipodromu-9,2026-09-08,9,Ankara 75. Yıl Hipodromu,1400.0,BÜYÜK PEHLİVAN,ÖZCAN YILDIRIM,MUSTAFA ÖZYİĞİT,57.0,11,70.0,64.0,64.0,,,44.462,0.0,1,31.0
@@ -2135,7 +2135,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-09-08-4-Kocaeli Kartepe Hipodromu,2026-09-08,4,Kocaeli Kartepe Hipodromu,1400.0,STEEL HUNTER,BEKİR MERT MIRIK,ÖMER FARUK TAŞDELEN,57.0,7,0.0,0.0,0.0,,0.0,46.444,2.61,1,0.0
 2026-09-08-Kocaeli Kartepe Hipodromu-4,2026-09-08,4,Kocaeli Kartepe Hipodromu,1400.0,TERRAFERMA,BURAK AKÇAY,ABDULLAH AVCI,57.0,5,,,,,,46.444,4.04,0,0.0
 2026-09-08-4-Kocaeli Kartepe Hipodromu,2026-09-08,4,Kocaeli Kartepe Hipodromu,1400.0,ÇİKOK POWER,RÜZGAR YILDIZ,TUNCAY ATEŞ,53.0,9,,,,,,78.444,2.5,0,
-2026-09-08-Kocaeli Kartepe Hipodromu-5,2026-09-08,5,Kocaeli Kartepe Hipodromu,1400.0,BARBOOM,AKIN SÖZEN,İHSAN AKMEŞE,56.0,3,70.0,,,,,56.769,34.83,1,50.0
+2026-09-08-5-Kocaeli Kartepe Hipodromu,2026-09-08,5,Kocaeli Kartepe Hipodromu,1400.0,BARBOOM,AKIN SÖZEN,İHSAN AKMEŞE,56.0,3,70.0,,,,,56.769,34.83,1,50.0
 2026-09-08-Kocaeli Kartepe Hipodromu-5,2026-09-08,5,Kocaeli Kartepe Hipodromu,1400.0,EMERY,NEVZAT AVCİ,DERYA ERGİN,55.0,11,0.0,,0.0,,,64.769,2.94,1,29.0
 2026-09-08-5-Kocaeli Kartepe Hipodromu,2026-09-08,5,Kocaeli Kartepe Hipodromu,1400.0,ERULİNA,KADİR TOKAÇOĞLU,MAHMUT BAYKARA,58.0,7,,,,,,40.769,10.62,0,50.0
 2026-09-08-Kocaeli Kartepe Hipodromu-5,2026-09-08,5,Kocaeli Kartepe Hipodromu,1400.0,KAYLA MARLA,GÖRKEM ÖZÇELİK,ATA ÖZKAN,60.0,6,0.0,0.0,0.0,,0.0,24.769,5.06,1,38.0
@@ -2176,7 +2176,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-09-08-8-Kocaeli Kartepe Hipodromu,2026-09-08,8,Kocaeli Kartepe Hipodromu,1400.0,TODAY IS A GIFT,EFE AKPINAR,AHMET MANTAŞ,57.0,1,70.0,64.0,64.0,,64.0,49.111,0.0,1,31.0
 2026-09-08-9-Kocaeli Kartepe Hipodromu,2026-09-08,9,Kocaeli Kartepe Hipodromu,2000.0,AFŞARBEY,UĞUR LEVENT,NİHAT YILDIRIM,52.0,8,,,,,,73.429,0.0,0,34.0
 2026-09-08-9-Kocaeli Kartepe Hipodromu,2026-09-08,9,Kocaeli Kartepe Hipodromu,2000.0,BUDABEŞTE GÜLÜ,RECEP KETME,YUSUF ÇANKAYA,52.0,13,,,,,,73.429,0.0,0,47.0
-2026-09-08-9-Kocaeli Kartepe Hipodromu,2026-09-08,9,Kocaeli Kartepe Hipodromu,2000.0,Bİ ANKA,ADEM ASLAN,TURGAY ÇEKİCİ,52.5,1,100.0,100.0,100.0,100.0,100.0,69.429,0.0,1,44.0
+2026-09-08-9-Kocaeli Kartepe Hipodromu,2026-09-08,9,Kocaeli Kartepe Hipodromu,2000.0,Bİ ANKA,ADEM ASLAN,TURGAY ÇEKİCİ,52.5,1,100.0,100.0,100.0,100.0,100.0,69.429,,1,44.0
 2026-09-08-9-Kocaeli Kartepe Hipodromu,2026-09-08,9,Kocaeli Kartepe Hipodromu,2000.0,CAYMAZBEY,DENİZ BUDAK,TURGAY ÇEKİCİ,51.0,11,,,,,,81.429,0.0,0,16.0
 2026-09-08-9-Kocaeli Kartepe Hipodromu,2026-09-08,9,Kocaeli Kartepe Hipodromu,2000.0,ERSELEFE,YİĞİTCAN GÖKÇE,NİHAT KAYA,54.0,7,40.0,,,28.0,,57.429,0.0,1,51.0
 2026-09-08-Kocaeli Kartepe Hipodromu-9,2026-09-08,9,Kocaeli Kartepe Hipodromu,2000.0,GÜMBÜR ŞAH,ONUR YILDIZ,MİKAİL ALTIN,56.5,9,70.0,,,,,37.429,0.0,1,52.0
@@ -2270,7 +2270,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-09-09-Elazığ Hipodromu-8,2026-09-09,8,Elazığ Hipodromu,1900.0,TALENTED HERO,MUHAMMED BARAN ÇAKMAK,RAMAZAN BARMAN,53.0,10,0.0,0.0,0.0,,0.0,84.909,0.0,1,44.0
 2026-09-09-Elazığ Hipodromu-8,2026-09-09,8,Elazığ Hipodromu,1900.0,UNCHARTERED,SAMİ KAPLAN,ZEKERİYA AKDEMİR,52.5,4,,,,,,88.909,0.0,0,50.0
 2026-09-09-Elazığ Hipodromu-8,2026-09-09,8,Elazığ Hipodromu,1900.0,VERMİTHRAX,İSA KATAR,ERCAN ALTIN,62.0,7,10.0,0.0,0.0,,0.0,12.909,0.0,1,62.0
-2026-09-10-Ankara 75. Yıl Hipodromu-1,2026-09-10,1,Ankara 75. Yıl Hipodromu,1000.0,ASPENDİP,SALİH ÇELİK,SAVAŞ GÜRKAN,55.5,1,,,,,,35.333,52.54,0,60.0
+2026-09-10-1-Ankara 75. Yıl Hipodromu,2026-09-10,1,Ankara 75. Yıl Hipodromu,1000.0,ASPENDİP,SALİH ÇELİK,SAVAŞ GÜRKAN,55.5,1,,,,,,35.333,52.54,0,60.0
 2026-09-10-Ankara 75. Yıl Hipodromu-1,2026-09-10,1,Ankara 75. Yıl Hipodromu,1000.0,BABY GASSAL,SAMETCAN YAZICIOĞLU,AYKUT ECEVİT BAŞ,52.0,9,,,,,,63.333,0.62,0,37.0
 2026-09-10-1-Ankara 75. Yıl Hipodromu,2026-09-10,1,Ankara 75. Yıl Hipodromu,1000.0,BALABAN SÜMBÜLÜ,ROJHAT KURT,MELEK ÖZGÜL,52.0,5,12.5,,5.0,,5.0,63.333,1.71,2,37.0
 2026-09-10-Ankara 75. Yıl Hipodromu-1,2026-09-10,1,Ankara 75. Yıl Hipodromu,1000.0,DEJAME,ERTUĞRUL CANKILIÇ,HÜSEYİN SUNKAR,60.0,6,20.0,14.0,,,,0.0,12.49,2,73.0
@@ -2650,7 +2650,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-09-13-6-Adana Yeşiloba Hipodromu,2026-09-13,6,Adana Yeşiloba Hipodromu,1500.0,TUNÇDAĞ,ERCAN ÇANKAYA,OSMAN DEMİR,59.5,12,85.0,,82.0,,,40.333,13.42,1,98.0
 2026-09-13-7-Adana Yeşiloba Hipodromu,2026-09-13,7,Adana Yeşiloba Hipodromu,1200.0,DOĞANTÜRKBEYİ,MEHMET TAHA COŞKUN,ELİF AÇMAZ,59.0,8,85.0,,,,82.0,29.2,0.0,2,89.0
 2026-09-13-7-Adana Yeşiloba Hipodromu,2026-09-13,7,Adana Yeşiloba Hipodromu,1200.0,GARDAŞOV,NİZAMETTİN DEMİR,YUNUS TUNCAY,56.0,2,70.0,64.0,,64.0,,53.2,0.0,1,74.0
-2026-09-13-7-Adana Yeşiloba Hipodromu,2026-09-13,7,Adana Yeşiloba Hipodromu,1200.0,GOLDEN RACER,ENES ATLAMAZ,İSMET AKKILIÇ,56.0,5,100.0,100.0,,100.0,100.0,53.2,0.0,1,78.0
+2026-09-13-7-Adana Yeşiloba Hipodromu,2026-09-13,7,Adana Yeşiloba Hipodromu,1200.0,GOLDEN RACER,ENES ATLAMAZ,İSMET AKKILIÇ,56.0,5,100.0,100.0,,100.0,100.0,53.2,,1,78.0
 2026-09-13-7-Adana Yeşiloba Hipodromu,2026-09-13,7,Adana Yeşiloba Hipodromu,1200.0,HALLAND,ERAY ÇİZİK,ARZU KILIÇ,57.0,7,,,,,,45.2,0.0,0,84.0
 2026-09-13-7-Adana Yeşiloba Hipodromu,2026-09-13,7,Adana Yeşiloba Hipodromu,1200.0,HEARTED,ERCAN ÇANKAYA,HÜSEYİN TEKİNALP,57.0,11,55.0,,46.0,46.0,46.0,45.2,0.0,1,90.0
 2026-09-13-Adana Yeşiloba Hipodromu-7,2026-09-13,7,Adana Yeşiloba Hipodromu,1200.0,LATİF AĞA,MEHMET ALİ AKGÖBEK,RESUL KAYA,56.0,13,0.0,0.0,0.0,0.0,0.0,53.2,0.0,2,38.0
@@ -2659,7 +2659,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-09-13-7-Adana Yeşiloba Hipodromu,2026-09-13,7,Adana Yeşiloba Hipodromu,1200.0,REFLECTED GLORY,MEHMET SALİH ÇELİK,RAMAZAN TAŞDELEN,60.0,1,,,,,,21.2,0.0,0,76.0
 2026-09-13-7-Adana Yeşiloba Hipodromu,2026-09-13,7,Adana Yeşiloba Hipodromu,1200.0,SARI MAMBA,MEHMET AKYAVUZ,MEHRİBAN ÇİÇEK,57.0,3,40.0,28.0,,,,45.2,0.0,1,75.0
 2026-09-13-7-Adana Yeşiloba Hipodromu,2026-09-13,7,Adana Yeşiloba Hipodromu,1200.0,SIRIUS BLACK,VELAT DEMİR,ABDULLAH KIZILYAMAÇ,56.0,12,5.0,0.0,0.0,,,53.2,0.0,2,73.0
-2026-09-13-7-Adana Yeşiloba Hipodromu,2026-09-13,7,Adana Yeşiloba Hipodromu,1200.0,SMART CHILDREN,HIŞMAN ÇİZİK,ARZU KILIÇ,58.0,4,,,,,,37.2,0.0,0,87.0
+2026-09-13-7-Adana Yeşiloba Hipodromu,2026-09-13,7,Adana Yeşiloba Hipodromu,1200.0,SMART CHILDREN,HIŞMAN ÇİZİK,ARZU KILIÇ,58.0,4,,,,,,37.2,,0,87.0
 2026-09-13-7-Adana Yeşiloba Hipodromu,2026-09-13,7,Adana Yeşiloba Hipodromu,1200.0,TEK NERGİZ,TAMER BALİ,YUNUS TUNCAY,54.0,6,25.0,10.0,10.0,10.0,10.0,69.2,0.0,1,51.0
 2026-09-13-Adana Yeşiloba Hipodromu-7,2026-09-13,7,Adana Yeşiloba Hipodromu,1200.0,TOMANBAY,İLHAMİ GÖÇER,YAKUP MİSDİK,55.5,15,,,,,,57.2,0.0,0,0.0
 2026-09-13-Adana Yeşiloba Hipodromu-7,2026-09-13,7,Adana Yeşiloba Hipodromu,1200.0,WAR VOEL,SALİH ÇELİK,MUSTAFA ÖZYİĞİT,56.0,10,,,,,,53.2,0.0,0,72.0
@@ -2682,7 +2682,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-09-13-Adana Yeşiloba Hipodromu-9,2026-09-13,9,Adana Yeşiloba Hipodromu,2100.0,CANDIA,ROJHAT KURT,YELİZ BAYSAL,53.0,8,,,,,,70.444,0.0,0,15.0
 2026-09-13-Adana Yeşiloba Hipodromu-9,2026-09-13,9,Adana Yeşiloba Hipodromu,2100.0,DREAM OF THE STAR,FATİH SULTAN MEHMET SANSAR,RAMAZAN TAŞDELEN,55.0,18,,,,,,54.444,0.0,0,0.0
 2026-09-13-Adana Yeşiloba Hipodromu-9,2026-09-13,9,Adana Yeşiloba Hipodromu,2100.0,GREAT ANGEL,MURAT AKDAĞ,SUAT ALTUNBAŞ,51.0,17,,,,,,86.444,0.0,0,25.0
-2026-09-13-9-Adana Yeşiloba Hipodromu,2026-09-13,9,Adana Yeşiloba Hipodromu,2100.0,KOKO LOKO,MÜSLÜM ÇELİK,SUAT ALTUNBAŞ,55.0,1,,,,,,54.444,0.0,0,45.0
+2026-09-13-9-Adana Yeşiloba Hipodromu,2026-09-13,9,Adana Yeşiloba Hipodromu,2100.0,KOKO LOKO,MÜSLÜM ÇELİK,SUAT ALTUNBAŞ,55.0,1,,,,,,54.444,,0,45.0
 2026-09-13-9-Adana Yeşiloba Hipodromu,2026-09-13,9,Adana Yeşiloba Hipodromu,2100.0,LADY ATAŞ,MÜCAHİT BAYIR,MUSTAFA ÖZYİĞİT,58.0,16,0.0,0.0,0.0,0.0,,30.444,0.0,1,32.0
 2026-09-13-9-Adana Yeşiloba Hipodromu,2026-09-13,9,Adana Yeşiloba Hipodromu,2100.0,O PAPATYA,MEHMET TAHA COŞKUN,YUNUS TUNCAY,54.0,10,40.0,,,,28.0,62.444,,1,32.0
 2026-09-13-Adana Yeşiloba Hipodromu-9,2026-09-13,9,Adana Yeşiloba Hipodromu,2100.0,PRENSES MAVİŞ,SALİH ÇELİK,TAMER OĞUZHAN KARA,58.0,15,,,,,,30.444,0.0,0,36.0
@@ -2699,7 +2699,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-09-14-Bursa Osmangazi Hipodromu-1,2026-09-14,1,Bursa Osmangazi Hipodromu,2000.0,ALYCONE,CEM ALTUN,İZZET TURAN,57.0,4,55.0,46.0,46.0,,,40.545,12.1,1,93.0
 2026-09-14-Bursa Osmangazi Hipodromu-1,2026-09-14,1,Bursa Osmangazi Hipodromu,2000.0,ARCHONEI,MUHAMMED MİR BİLGİN,MÜLAYİM ANAT,56.0,3,,,,,,48.545,7.89,0,51.0
 2026-09-14-1-Bursa Osmangazi Hipodromu,2026-09-14,1,Bursa Osmangazi Hipodromu,2000.0,BRUSK SHOT,NEVZAT AVCİ,YUSUF AKBULUT,58.0,2,100.0,100.0,100.0,100.0,100.0,32.545,4.93,1,71.0
-2026-09-14-Bursa Osmangazi Hipodromu-1,2026-09-14,1,Bursa Osmangazi Hipodromu,2000.0,CANTALOUPE,KADİR TOKAÇOĞLU,CUMA YILDIRIM,56.0,5,,,,,,48.545,12.73,0,95.0
+2026-09-14-1-Bursa Osmangazi Hipodromu,2026-09-14,1,Bursa Osmangazi Hipodromu,2000.0,CANTALOUPE,KADİR TOKAÇOĞLU,CUMA YILDIRIM,56.0,5,,,,,,48.545,12.73,0,95.0
 2026-09-14-Bursa Osmangazi Hipodromu-1,2026-09-14,1,Bursa Osmangazi Hipodromu,2000.0,CRAZY TİZ,RECEP KETME,NİYAZİ ŞİMŞEK,52.0,7,,,,,,80.545,1.38,0,74.0
 2026-09-14-Bursa Osmangazi Hipodromu-1,2026-09-14,1,Bursa Osmangazi Hipodromu,2000.0,DİDİ LAZİ,HALİS KARATAŞ,HÜSEYİN KARABULUT,60.0,11,100.0,100.0,100.0,,100.0,16.545,11.25,1,72.0
 2026-09-14-Bursa Osmangazi Hipodromu-1,2026-09-14,1,Bursa Osmangazi Hipodromu,2000.0,KING BORA,MUSTAFA ÇİÇEK,FERDİ KIRAN,56.0,8,10.0,0.0,0.0,0.0,,48.545,2.96,1,86.0
@@ -3052,11 +3052,11 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-09-15-Kocaeli Kartepe Hipodromu-6,2026-09-15,6,Kocaeli Kartepe Hipodromu,1500.0,RED VICTORY,TOLGA YILDIZ,ABDULLAH AVCI,57.0,4,100.0,100.0,100.0,,100.0,49.0,8.52,1,40.0
 2026-09-15-Kocaeli Kartepe Hipodromu-6,2026-09-15,6,Kocaeli Kartepe Hipodromu,1500.0,SNOWDRIFT,ADEM ASLAN,TURGAY ÇEKİCİ,53.0,7,25.0,10.0,,,10.0,81.0,0.52,1,11.0
 2026-09-15-6-Kocaeli Kartepe Hipodromu,2026-09-15,6,Kocaeli Kartepe Hipodromu,1500.0,STEEL WINGS,ALİ YILDIZ,ÖMER FARUK TAŞDELEN,54.0,3,85.0,82.0,82.0,,82.0,73.0,6.4,1,35.0
-2026-09-15-Kocaeli Kartepe Hipodromu-7,2026-09-15,7,Kocaeli Kartepe Hipodromu,1500.0,ATEŞİM,ONUR ATMACA,AYHAN POLAT,59.5,7,40.0,,28.0,,28.0,35.091,0.0,1,86.0
+2026-09-15-7-Kocaeli Kartepe Hipodromu,2026-09-15,7,Kocaeli Kartepe Hipodromu,1500.0,ATEŞİM,ONUR ATMACA,AYHAN POLAT,59.5,7,40.0,,28.0,,28.0,35.091,,1,86.0
 2026-09-15-Kocaeli Kartepe Hipodromu-7,2026-09-15,7,Kocaeli Kartepe Hipodromu,1500.0,AYAZ DEFNE,ONUR YILDIZ,MEHMET ARICI,58.0,3,0.0,,0.0,,0.0,47.091,0.0,1,78.0
-2026-09-15-7-Kocaeli Kartepe Hipodromu,2026-09-15,7,Kocaeli Kartepe Hipodromu,1500.0,Bİ ANKA,ADEM ASLAN,TURGAY ÇEKİCİ,58.0,10,100.0,100.0,,100.0,100.0,47.091,0.0,2,58.0
+2026-09-15-7-Kocaeli Kartepe Hipodromu,2026-09-15,7,Kocaeli Kartepe Hipodromu,1500.0,Bİ ANKA,ADEM ASLAN,TURGAY ÇEKİCİ,58.0,10,100.0,100.0,,100.0,100.0,47.091,,2,58.0
 2026-09-15-Kocaeli Kartepe Hipodromu-7,2026-09-15,7,Kocaeli Kartepe Hipodromu,1500.0,FISTIK ÇAMI,NEVZAT AVCİ,YILMAZ ÖZTAŞ,58.0,2,,,,,,47.091,0.0,0,75.0
-2026-09-15-7-Kocaeli Kartepe Hipodromu,2026-09-15,7,Kocaeli Kartepe Hipodromu,1500.0,GÜNÇE KIZ,MEHMET TAHA COŞKUN,YUSUF KAYA,58.5,5,10.0,,0.0,,,43.091,0.0,1,85.0
+2026-09-15-7-Kocaeli Kartepe Hipodromu,2026-09-15,7,Kocaeli Kartepe Hipodromu,1500.0,GÜNÇE KIZ,MEHMET TAHA COŞKUN,YUSUF KAYA,58.5,5,10.0,,0.0,,,43.091,,1,85.0
 2026-09-15-7-Kocaeli Kartepe Hipodromu,2026-09-15,7,Kocaeli Kartepe Hipodromu,1500.0,KAYIP İNCİ,MEHMET ALİ AKGÖBEK,ŞEREF OLĞAÇ,61.5,9,55.0,,,,,19.091,0.0,1,88.0
 2026-09-15-7-Kocaeli Kartepe Hipodromu,2026-09-15,7,Kocaeli Kartepe Hipodromu,1500.0,PAKELİF,ERTUĞRUL CANKILIÇ,RESUL KONUK,56.5,1,,,,,,59.091,0.0,0,74.0
 2026-09-15-Kocaeli Kartepe Hipodromu-7,2026-09-15,7,Kocaeli Kartepe Hipodromu,1500.0,SUBİKE,UĞUR LEVENT,SEDAT ÇİFTÇİ,55.5,8,,,,,,67.091,0.0,0,76.0
@@ -3066,7 +3066,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-09-15-Kocaeli Kartepe Hipodromu-8,2026-09-15,8,Kocaeli Kartepe Hipodromu,1400.0,ALPARSLANIN TAYI,NEVZAT AVCİ,GÜLŞAH TAŞDELEN,55.0,1,55.0,46.0,46.0,,46.0,60.857,0.0,1,20.0
 2026-09-15-Kocaeli Kartepe Hipodromu-8,2026-09-15,8,Kocaeli Kartepe Hipodromu,1400.0,ALTIN NOKTA,ONUR ATMACA,FIRAT GARZAN,57.0,14,0.0,0.0,0.0,,0.0,44.857,0.0,1,28.0
 2026-09-15-Kocaeli Kartepe Hipodromu-8,2026-09-15,8,Kocaeli Kartepe Hipodromu,1400.0,ASRAL,İSMAİL KATI,HÜSEYİN KARABULUT,57.0,8,0.0,0.0,0.0,,0.0,44.857,0.0,1,28.0
-2026-09-15-8-Kocaeli Kartepe Hipodromu,2026-09-15,8,Kocaeli Kartepe Hipodromu,1400.0,BEKATA,ADEM ASLAN,HÜSEYİN KARABULUT,60.0,5,85.0,82.0,82.0,82.0,82.0,20.857,0.0,1,31.0
+2026-09-15-8-Kocaeli Kartepe Hipodromu,2026-09-15,8,Kocaeli Kartepe Hipodromu,1400.0,BEKATA,ADEM ASLAN,HÜSEYİN KARABULUT,60.0,5,85.0,82.0,82.0,82.0,82.0,20.857,,1,31.0
 2026-09-15-8-Kocaeli Kartepe Hipodromu,2026-09-15,8,Kocaeli Kartepe Hipodromu,1400.0,CİHANDERE,MEHMET ALİ AKGÖBEK,ŞEVVAL ŞİMAL DEMİR,55.0,10,0.0,,0.0,,0.0,60.857,0.0,1,26.0
 2026-09-15-8-Kocaeli Kartepe Hipodromu,2026-09-15,8,Kocaeli Kartepe Hipodromu,1400.0,DELİNİN GÜCÜ,GÖRKEM ÖZÇELİK,GÜLTEKİN SUBAŞI,57.0,6,,,,,,44.857,,0,31.0
 2026-09-15-8-Kocaeli Kartepe Hipodromu,2026-09-15,8,Kocaeli Kartepe Hipodromu,1400.0,KAYALARIN ASLANI,ALİ YILDIZ,BETÜL YILDIRIM,55.0,4,55.0,46.0,46.0,,46.0,60.857,0.0,1,18.0
@@ -3201,7 +3201,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-09-17-5-Ankara 75. Yıl Hipodromu,2026-09-17,5,Ankara 75. Yıl Hipodromu,1200.0,WELL SUPPORTED,GÖKHAN KOCAKAYA,ARZU KILIÇ,55.0,2,,,,,,55.333,9.71,0,
 2026-09-17-Ankara 75. Yıl Hipodromu-6,2026-09-17,6,Ankara 75. Yıl Hipodromu,1400.0,BERAY SULTAN,MÜSLÜM ÇELİK,MEHMET DEMİROL,53.0,5,55.0,46.0,46.0,64.0,46.0,75.0,4.01,2,80.0
 2026-09-17-Ankara 75. Yıl Hipodromu-6,2026-09-17,6,Ankara 75. Yıl Hipodromu,1400.0,DELİ UMUT,VEDAT ABİŞ,CASIM KATI,60.0,1,70.0,64.0,,,64.0,19.0,26.3,1,89.0
-2026-09-17-Ankara 75. Yıl Hipodromu-6,2026-09-17,6,Ankara 75. Yıl Hipodromu,1400.0,DENİZ KESTANESİ,GÖKHAN KOCAKAYA,YUSUF UÇAR,53.0,2,,,,,,75.0,44.67,0,89.0
+2026-09-17-6-Ankara 75. Yıl Hipodromu,2026-09-17,6,Ankara 75. Yıl Hipodromu,1400.0,DENİZ KESTANESİ,GÖKHAN KOCAKAYA,YUSUF UÇAR,53.0,2,,,,,,75.0,44.67,0,89.0
 2026-09-17-Ankara 75. Yıl Hipodromu-6,2026-09-17,6,Ankara 75. Yıl Hipodromu,1400.0,GÜZELCE HİSAR,MEHMET ALİ AKGÖBEK,HÜSEYİN SUNKAR,58.0,7,,,,,,35.0,3.33,0,74.0
 2026-09-17-Ankara 75. Yıl Hipodromu-6,2026-09-17,6,Ankara 75. Yıl Hipodromu,1400.0,KEŞHANLI,SERHAT ÇELİK,HASAN YILDIRIM,58.0,3,70.0,64.0,64.0,64.0,64.0,35.0,7.47,1,77.0
 2026-09-17-Ankara 75. Yıl Hipodromu-6,2026-09-17,6,Ankara 75. Yıl Hipodromu,1400.0,MART FIRTINASI,ENES ATLAMAZ,İLKER KÖROĞLU,52.0,8,,,,,,83.0,0.42,0,0.0
@@ -3232,7 +3232,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-09-18-Bursa Osmangazi Hipodromu-1,2026-09-18,1,Bursa Osmangazi Hipodromu,1200.0,OĞLUM DORA,TUGAY ALICI,MEHMET ÖCAL,57.0,5,,,,,,43.0,0.0,0,0.0
 2026-09-18-Bursa Osmangazi Hipodromu-1,2026-09-18,1,Bursa Osmangazi Hipodromu,1200.0,SABIRLI TINAS,ALİCAN İNCİ,YILMAZ GÜNDOĞDİ,55.0,8,0.0,0.0,0.0,,0.0,59.0,0.0,2,11.0
 2026-09-18-1-Bursa Osmangazi Hipodromu,2026-09-18,1,Bursa Osmangazi Hipodromu,1200.0,TATLI AKYÜZ,NURETTİN ŞEN,TUNCAY ATEŞ,57.0,3,40.0,28.0,28.0,28.0,28.0,43.0,,2,32.0
-2026-09-18-1-Bursa Osmangazi Hipodromu,2026-09-18,1,Bursa Osmangazi Hipodromu,1200.0,YONAGUNI,AKIN SÖZEN,MÜSLÜM DOLAK,61.0,1,85.0,,82.0,,,11.0,0.0,1,37.0
+2026-09-18-1-Bursa Osmangazi Hipodromu,2026-09-18,1,Bursa Osmangazi Hipodromu,1200.0,YONAGUNI,AKIN SÖZEN,MÜSLÜM DOLAK,61.0,1,85.0,,82.0,,,11.0,,1,37.0
 2026-09-18-Bursa Osmangazi Hipodromu-2,2026-09-18,2,Bursa Osmangazi Hipodromu,1300.0,BİLGE HATUN,ALİCAN İNCİ,ŞEVVAL ŞİMAL DEMİR,55.0,6,40.0,64.0,32.0,,32.0,45.556,4.29,2,40.0
 2026-09-18-2-Bursa Osmangazi Hipodromu,2026-09-18,2,Bursa Osmangazi Hipodromu,1300.0,DİNAMİKO,ROJHAT KURT,EKREM TURAN,52.0,3,,,,,,69.556,10.11,0,45.0
 2026-09-18-Bursa Osmangazi Hipodromu-2,2026-09-18,2,Bursa Osmangazi Hipodromu,1300.0,FELHAN GÜLÜ,BEKİR MERT MIRIK,ALİ CAN ATAR,57.0,5,55.0,46.0,46.0,46.0,46.0,29.556,7.18,1,38.0
@@ -3275,7 +3275,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-09-18-Bursa Osmangazi Hipodromu-6,2026-09-18,6,Bursa Osmangazi Hipodromu,1200.0,KÖSTENCELİ BEY,KADİR TOKAÇOĞLU,İBRAHİM KIZILDAĞ,60.0,3,62.5,55.0,55.0,,55.0,20.667,26.46,2,37.0
 2026-09-18-6-Bursa Osmangazi Hipodromu,2026-09-18,6,Bursa Osmangazi Hipodromu,1200.0,MUSHU,İSMAİL DİNAR,MELEK ÖZGÜL,55.0,7,8.333,3.333,3.333,0.0,3.333,60.667,0.71,3,9.0
 2026-09-18-6-Bursa Osmangazi Hipodromu,2026-09-18,6,Bursa Osmangazi Hipodromu,1200.0,OLD GUARD,MUHAMMED MİR BİLGİN,AHMET MANTAŞ,57.0,1,55.0,46.0,46.0,,46.0,44.667,17.92,1,0.0
-2026-09-18-Bursa Osmangazi Hipodromu-6,2026-09-18,6,Bursa Osmangazi Hipodromu,1200.0,SON CESİ,MEHMET AKYAVUZ,RANA SUNA,59.0,4,,,,,,28.667,16.55,0,33.0
+2026-09-18-6-Bursa Osmangazi Hipodromu,2026-09-18,6,Bursa Osmangazi Hipodromu,1200.0,SON CESİ,MEHMET AKYAVUZ,RANA SUNA,59.0,4,,,,,,28.667,16.55,0,33.0
 2026-09-18-6-Bursa Osmangazi Hipodromu,2026-09-18,6,Bursa Osmangazi Hipodromu,1200.0,ÇİKOK POWER,RÜZGAR YILDIZ,TUNCAY ATEŞ,51.0,8,0.0,,0.0,0.0,0.0,92.667,0.84,1,
 2026-09-18-7-Bursa Osmangazi Hipodromu,2026-09-18,7,Bursa Osmangazi Hipodromu,1200.0,AL SEHER,İZETTİN GÜREKE,EKREM ÇİLEK,55.5,15,,,,,,48.737,1.31,0,45.0
 2026-09-18-7-Bursa Osmangazi Hipodromu,2026-09-18,7,Bursa Osmangazi Hipodromu,1200.0,AYCASA,ALİCAN İNCİ,AHMET MANTAŞ,60.0,12,50.0,50.0,50.0,100.0,50.0,12.737,9.68,2,48.0
@@ -3320,9 +3320,9 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-09-19-2-Ankara 75. Yıl Hipodromu,2026-09-19,2,Ankara 75. Yıl Hipodromu,2000.0,ÖZGÜNVERA,MÜSLÜM ÇELİK,HÜSEYİN ATAŞ,52.0,6,70.0,64.0,,,64.0,93.2,18.6,1,52.0
 2026-09-19-Ankara 75. Yıl Hipodromu-3,2026-09-19,3,Ankara 75. Yıl Hipodromu,1300.0,CAPRENO,FATİH SULTAN MEHMET SANSAR,YASİN POLAT,57.0,2,40.0,28.0,28.0,28.0,28.0,38.571,7.53,1,27.0
 2026-09-19-3-Ankara 75. Yıl Hipodromu,2026-09-19,3,Ankara 75. Yıl Hipodromu,1300.0,LADY SOVEREIGN,MEHMET ALİ AKGÖBEK,İBRAHİM BEKİROĞULLARI,55.0,3,47.5,37.0,37.0,,37.0,54.571,3.01,2,23.0
-2026-09-19-3-Ankara 75. Yıl Hipodromu,2026-09-19,3,Ankara 75. Yıl Hipodromu,1300.0,MONIQUE,MÜSLÜM ÇELİK,RANA SUNA,55.0,4,40.0,,28.0,,,54.571,2.07,1,0.0
+2026-09-19-3-Ankara 75. Yıl Hipodromu,2026-09-19,3,Ankara 75. Yıl Hipodromu,1300.0,MONIQUE,MÜSLÜM ÇELİK,RANA SUNA,55.0,4,40.0,,28.0,,,54.571,2.07,1,
 2026-09-19-Ankara 75. Yıl Hipodromu-3,2026-09-19,3,Ankara 75. Yıl Hipodromu,1300.0,RADAGIA,VEDAT ABİŞ,CASIM KATI,57.0,1,70.0,64.0,64.0,,64.0,38.571,61.12,1,46.0
-2026-09-19-3-Ankara 75. Yıl Hipodromu,2026-09-19,3,Ankara 75. Yıl Hipodromu,1300.0,SAND PIPER,MEHMET SALİH ÇELİK,RANA SUNA,57.0,5,85.0,,82.0,,,38.571,14.85,1,0.0
+2026-09-19-3-Ankara 75. Yıl Hipodromu,2026-09-19,3,Ankara 75. Yıl Hipodromu,1300.0,SAND PIPER,MEHMET SALİH ÇELİK,RANA SUNA,57.0,5,85.0,,82.0,,,38.571,14.85,1,
 2026-09-19-Ankara 75. Yıl Hipodromu-3,2026-09-19,3,Ankara 75. Yıl Hipodromu,1300.0,SHALLOW,ERHAN AKTUĞ,HÜSEYİN SUNKAR,55.0,6,55.0,46.0,46.0,,,54.571,10.75,1,47.0
 2026-09-19-Ankara 75. Yıl Hipodromu-3,2026-09-19,3,Ankara 75. Yıl Hipodromu,1300.0,VELOS THALOR,MEHMET TAHA COŞKUN,ÖMER FARUK ERTUĞRUL,53.0,7,,,,,,70.571,0.66,0,13.0
 2026-09-19-Ankara 75. Yıl Hipodromu-4,2026-09-19,4,Ankara 75. Yıl Hipodromu,1500.0,BAHAMA MAMA,ÖZCAN YILDIRIM,GÜNGÖR SÜTCÜ,57.0,2,,,,,,45.429,37.93,0,82.0
@@ -3332,7 +3332,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-09-19-4-Ankara 75. Yıl Hipodromu,2026-09-19,4,Ankara 75. Yıl Hipodromu,1500.0,NORTHERN NURDETTA,VEDAT ABİŞ,VEDAT YILDIRIM,58.0,1,25.0,10.0,10.0,,,37.429,29.92,1,87.0
 2026-09-19-4-Ankara 75. Yıl Hipodromu,2026-09-19,4,Ankara 75. Yıl Hipodromu,1500.0,ONE PAGE,MEHMET TAHA COŞKUN,ERGÜN ÇETİNKURT,56.0,6,55.0,46.0,46.0,28.0,46.0,53.429,2.49,2,66.0
 2026-09-19-4-Ankara 75. Yıl Hipodromu,2026-09-19,4,Ankara 75. Yıl Hipodromu,1500.0,ROSAS DEL ROSEDAL,MEHMET ALİ AKGÖBEK,HÜSEYİN SUNKAR,56.5,7,25.0,12.667,19.0,5.0,5.0,49.429,4.63,3,63.0
-2026-09-19-Ankara 75. Yıl Hipodromu-5,2026-09-19,5,Ankara 75. Yıl Hipodromu,1400.0,AFRİKA SULTANI,VEDAT ABİŞ,KADİR TEKİNALP,57.0,9,,,,,,42.889,16.87,0,20.0
+2026-09-19-5-Ankara 75. Yıl Hipodromu,2026-09-19,5,Ankara 75. Yıl Hipodromu,1400.0,AFRİKA SULTANI,VEDAT ABİŞ,KADİR TEKİNALP,57.0,9,,,,,,42.889,16.87,0,20.0
 2026-09-19-Ankara 75. Yıl Hipodromu-5,2026-09-19,5,Ankara 75. Yıl Hipodromu,1400.0,ALGHABRA,NİZAMETTİN DEMİR,TAŞKIN AVCI,57.0,7,10.0,,0.0,,,42.889,3.25,2,14.0
 2026-09-19-Ankara 75. Yıl Hipodromu-5,2026-09-19,5,Ankara 75. Yıl Hipodromu,1400.0,BERAYZADE,ENES ATLAMAZ,MEHMET DEMİROL,53.0,3,40.0,28.0,28.0,28.0,28.0,74.889,7.66,1,13.0
 2026-09-19-5-Ankara 75. Yıl Hipodromu,2026-09-19,5,Ankara 75. Yıl Hipodromu,1400.0,BİLGÜ,MEHMET KESKİN,CASIM KATI,57.0,8,10.0,0.0,0.0,,0.0,42.889,6.29,1,20.0
@@ -3433,7 +3433,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-09-19-4-Diyarbakır Hipodromu,2026-09-19,4,Diyarbakır Hipodromu,1200.0,ZOR AĞA,SAMİ KAPLAN,MEHMET KAYA,55.0,8,,,,,,61.2,5.73,0,13.0
 2026-09-19-Diyarbakır Hipodromu-4,2026-09-19,4,Diyarbakır Hipodromu,1200.0,ÖZGÜRAK,MEHMET DOĞAN,İBRAHİM ATMACA,59.0,4,62.5,,82.0,82.0,55.0,29.2,17.49,2,26.0
 2026-09-19-Diyarbakır Hipodromu-4,2026-09-19,4,Diyarbakır Hipodromu,1200.0,ŞAH TUNALI,İSA KATAR,HAKAN ATAKAYA,55.0,2,11.667,,0.0,,5.0,61.2,3.16,3,21.0
-2026-09-19-Diyarbakır Hipodromu-5,2026-09-19,5,Diyarbakır Hipodromu,1200.0,ANGEL OF DONYA,MUSTAFA IŞIK,ELİF AÇMAZ,58.0,3,,,,,,31.714,32.54,0,41.0
+2026-09-19-5-Diyarbakır Hipodromu,2026-09-19,5,Diyarbakır Hipodromu,1200.0,ANGEL OF DONYA,MUSTAFA IŞIK,ELİF AÇMAZ,58.0,3,,,,,,31.714,32.54,0,41.0
 2026-09-19-Diyarbakır Hipodromu-5,2026-09-19,5,Diyarbakır Hipodromu,1200.0,BY SİNANLI,HAKİM YÖNDEN,MUHAMMED BULUÇ,54.0,6,25.0,28.0,14.0,,14.0,63.714,2.66,2,12.0
 2026-09-19-5-Diyarbakır Hipodromu,2026-09-19,5,Diyarbakır Hipodromu,1200.0,DAUGHTER OF VICTOR,YUNUS ÇELİKBAŞ,ZEKERİYA AKDEMİR,55.0,4,70.0,,64.0,64.0,,55.714,4.56,2,33.0
 2026-09-19-Diyarbakır Hipodromu-5,2026-09-19,5,Diyarbakır Hipodromu,1200.0,EWER OF SWEET,İSA AKYAVUZ,ERCAN ALTIN,55.0,7,,,,,,55.714,38.99,0,41.0
@@ -3528,7 +3528,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-09-20-Adana Yeşiloba Hipodromu-7,2026-09-20,7,Adana Yeşiloba Hipodromu,1300.0,NORTH COMMAND,HIŞMAN ÇİZİK,MUSTAFA ÖZYİĞİT,57.0,2,,,,,,39.818,0.0,0,0.0
 2026-09-20-Adana Yeşiloba Hipodromu-7,2026-09-20,7,Adana Yeşiloba Hipodromu,1300.0,SHOT HILL,MEHMET KIYAK,VEYSEL TEKİN,53.0,7,0.0,0.0,0.0,,0.0,71.818,0.0,1,0.0
 2026-09-20-Adana Yeşiloba Hipodromu-7,2026-09-20,7,Adana Yeşiloba Hipodromu,1300.0,SING SCAT,SALİH ÇELİK,YAKUP MİSDİK,57.0,3,,,,,,39.818,0.0,0,0.0
-2026-09-20-7-Adana Yeşiloba Hipodromu,2026-09-20,7,Adana Yeşiloba Hipodromu,1300.0,ÇİMEN BERA,MEHMET AKYAVUZ,TAMER OĞUZHAN KARA,57.0,11,,,,,,39.818,0.0,0,0.0
+2026-09-20-7-Adana Yeşiloba Hipodromu,2026-09-20,7,Adana Yeşiloba Hipodromu,1300.0,ÇİMEN BERA,MEHMET AKYAVUZ,TAMER OĞUZHAN KARA,57.0,11,,,,,,39.818,,0,
 2026-09-20-Adana Yeşiloba Hipodromu-8,2026-09-20,8,Adana Yeşiloba Hipodromu,1900.0,ASLAN HATİP,HIŞMAN ÇİZİK,ELİF AÇMAZ,61.0,1,70.0,,,,,38.0,0.0,1,97.0
 2026-09-20-Adana Yeşiloba Hipodromu-8,2026-09-20,8,Adana Yeşiloba Hipodromu,1900.0,BİNBİR FATİH,MÜSLÜM ÇELİK,ÇETİN ARSLAN,58.0,5,62.5,100.0,55.0,,55.0,62.0,0.0,2,86.0
 2026-09-20-8-Adana Yeşiloba Hipodromu,2026-09-20,8,Adana Yeşiloba Hipodromu,1900.0,CEVAHİRKAN,FESİH ÇETİNBAŞ,HÜSEYİN SUNKAR,58.0,2,47.5,,46.0,46.0,,62.0,0.0,2,94.0
@@ -3565,7 +3565,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-12-04-Antalya Hipodromu-1,2026-12-04,1,Antalya Hipodromu,2000.0,AFŞARBEY,HAKAN YILDIZ,SEVGİ BEKTAŞ,52.0,2,0.0,,0.0,,,61.5,0.0,1,45.0
 2026-12-04-Antalya Hipodromu-1,2026-12-04,1,Antalya Hipodromu,2000.0,ASIM EFE,ATAKAN VURAL,FEHMİ DİZDAROĞLU,50.0,7,,,,,,77.5,0.0,0,30.0
 2026-12-04-Antalya Hipodromu-1,2026-12-04,1,Antalya Hipodromu,2000.0,ATEŞ REİSİ,ENES ATLAMAZ,MEHMET ALİ CANPOLATLI,59.5,5,,,,,,1.5,0.0,0,74.0
-2026-12-04-Antalya Hipodromu-1,2026-12-04,1,Antalya Hipodromu,2000.0,Bİ ANKA,RÜZGAR YILDIZ,SERVET CEYLAN,52.0,4,66.667,,100.0,,,61.5,0.0,3,57.0
+2026-12-04-1-Antalya Hipodromu,2026-12-04,1,Antalya Hipodromu,2000.0,Bİ ANKA,RÜZGAR YILDIZ,SERVET CEYLAN,52.0,4,66.667,,100.0,,,61.5,,3,57.0
 2026-12-04-Antalya Hipodromu-1,2026-12-04,1,Antalya Hipodromu,2000.0,FAHRUNİSA,HALİL YOLAÇICI,ÖMER FARUK ÇEVİK,52.0,8,40.0,,28.0,,,61.5,0.0,1,29.0
 2026-12-04-Antalya Hipodromu-1,2026-12-04,1,Antalya Hipodromu,2000.0,KEMİK KAPTAN,FATİH SULTAN MEHMET SANSAR,CENGİZ AYDOĞAN,52.0,3,,,,,,61.5,0.0,0,43.0
 2026-12-04-Antalya Hipodromu-1,2026-12-04,1,Antalya Hipodromu,2000.0,KOCAMUTLU,MÜSLÜM ÇELİK,ENGİN ALTIN,53.0,6,,,,,,53.5,0.0,0,55.0
@@ -3576,7 +3576,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-12-04-Antalya Hipodromu-2,2026-12-04,2,Antalya Hipodromu,1300.0,FERATUN,ENES ATLAMAZ,MEHMET ALİ CANPOLATLI,53.0,5,47.5,,37.0,,37.0,74.8,12.26,2,22.0
 2026-12-04-Antalya Hipodromu-2,2026-12-04,2,Antalya Hipodromu,1300.0,GÜZEL BANU,DENİZ YILDIZ,AYKUT ECEVİT BAŞ,57.0,7,,,,,,42.8,5.34,0,0.0
 2026-12-04-Antalya Hipodromu-2,2026-12-04,2,Antalya Hipodromu,1300.0,HÜMANIN GÜLÜ,HALİL YOLAÇICI,ESER YILDIRIM,54.0,9,,,,,,66.8,3.52,0,0.0
-2026-12-04-Antalya Hipodromu-2,2026-12-04,2,Antalya Hipodromu,1300.0,MOSKOVALI TANYA,MEHMET SALİH ÇELİK,İSMAİL ÇEÇAN,57.0,2,70.0,,64.0,,,42.8,36.13,1,27.0
+2026-12-04-2-Antalya Hipodromu,2026-12-04,2,Antalya Hipodromu,1300.0,MOSKOVALI TANYA,MEHMET SALİH ÇELİK,İSMAİL ÇEÇAN,57.0,2,70.0,,64.0,,,42.8,36.13,1,27.0
 2026-12-04-Antalya Hipodromu-2,2026-12-04,2,Antalya Hipodromu,1300.0,VİÇE HANIM,RECEP KETME,ORHAN BOZYEL,54.0,1,25.0,,10.0,,,66.8,13.29,1,16.0
 2026-12-04-Antalya Hipodromu-2,2026-12-04,2,Antalya Hipodromu,1300.0,ÇİLDUTAY,RÜZGAR YILDIZ,RAMAZAN KAYA,62.0,4,70.0,,64.0,,,2.8,13.38,1,33.0
 2026-12-04-Antalya Hipodromu-2,2026-12-04,2,Antalya Hipodromu,1300.0,ÜZMEZ,TOLGA YILDIZ,KENAN KORKMAZ,57.0,6,,,,,,42.8,5.47,0,0.0
@@ -3592,7 +3592,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-12-04-Antalya Hipodromu-3,2026-12-04,3,Antalya Hipodromu,1600.0,MİSS KÜBRA,MÜSLÜM ÇELİK,AYDIN DEMİRKIRAN,56.0,6,,,,,,44.769,14.51,0,68.0
 2026-12-04-Antalya Hipodromu-3,2026-12-04,3,Antalya Hipodromu,1600.0,SUFLE,MEHMET KAYA,MEHMET KANAT,55.5,1,0.0,,,,,48.769,13.73,1,62.0
 2026-12-04-Antalya Hipodromu-3,2026-12-04,3,Antalya Hipodromu,1600.0,ZAMAN HARİKA,MEHMET SALİH ÇELİK,VEYSEL AKBAŞ,54.0,9,,,,,,60.769,12.12,0,43.0
-2026-12-04-Antalya Hipodromu-3,2026-12-04,3,Antalya Hipodromu,1600.0,ŞİRİNMİŞİRİN,SERKAN YILDIZ,ALİ KARATOPRAK,56.5,8,0.0,,0.0,,,40.769,2.73,1,77.0
+2026-12-04-3-Antalya Hipodromu,2026-12-04,3,Antalya Hipodromu,1600.0,ŞİRİNMİŞİRİN,SERKAN YILDIZ,ALİ KARATOPRAK,56.5,8,0.0,,0.0,,,40.769,2.73,1,77.0
 2026-12-04-Antalya Hipodromu-4,2026-12-04,4,Antalya Hipodromu,2100.0,ATOMİC FORCE,MÜSLÜM ÇELİK,KENAN KORKMAZ,59.5,1,,,,,,34.0,20.85,0,59.0
 2026-12-04-4-Antalya Hipodromu,2026-12-04,4,Antalya Hipodromu,2100.0,BLACK RUBY,HAKAN YILDIZ,VEYSEL AKBAŞ,54.0,8,,,,,,78.0,4.93,0,48.0
 2026-12-04-4-Antalya Hipodromu,2026-12-04,4,Antalya Hipodromu,2100.0,KING MAHİR,ÇAĞLAR TAŞCI,MAHMUT DOĞAN,58.0,5,70.0,,64.0,,,46.0,30.02,1,66.0
@@ -3601,7 +3601,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-12-04-Antalya Hipodromu-4,2026-12-04,4,Antalya Hipodromu,2100.0,SALONIKATOR,SERHAT ÇELİK,MUHAMMED ALİ TURAN,59.5,6,,,,,,34.0,18.45,0,69.0
 2026-12-04-4-Antalya Hipodromu,2026-12-04,4,Antalya Hipodromu,2100.0,SİHİRLİ JOVANKA,RECEP KETME,ORHAN BOZYEL,59.0,2,,,,,,38.0,14.02,0,66.0
 2026-12-04-4-Antalya Hipodromu,2026-12-04,4,Antalya Hipodromu,2100.0,VAN KALESİ,TOLGA YILDIZ,İZZET TURAN,58.0,4,,,,,,46.0,1.5,0,60.0
-2026-12-04-Antalya Hipodromu-5,2026-12-04,5,Antalya Hipodromu,1400.0,KING YILDIRIM,MÜSLÜM ÇELİK,RAMAZAN BARMAN,55.0,2,,,,,,54.8,37.75,0,43.0
+2026-12-04-5-Antalya Hipodromu,2026-12-04,5,Antalya Hipodromu,1400.0,KING YILDIRIM,MÜSLÜM ÇELİK,RAMAZAN BARMAN,55.0,2,,,,,,54.8,37.75,0,43.0
 2026-12-04-Antalya Hipodromu-5,2026-12-04,5,Antalya Hipodromu,1400.0,LA PERLE RARE,SERHAT ÇELİK,MÜSLÜM DOLAK,53.0,4,40.0,,28.0,,28.0,70.8,3.04,1,38.0
 2026-12-04-Antalya Hipodromu-5,2026-12-04,5,Antalya Hipodromu,1400.0,MR ÇINAR,MEHMET KAYA,MEHMET TEKİNALP,57.0,3,,,,,,38.8,22.39,0,46.0
 2026-12-04-Antalya Hipodromu-5,2026-12-04,5,Antalya Hipodromu,1400.0,RAZENOID,MEHMET SALİH ÇELİK,TUNCAY TURAN,60.0,5,70.0,,64.0,,,14.8,31.26,1,44.0
@@ -3616,7 +3616,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-12-04-Antalya Hipodromu-6,2026-12-04,6,Antalya Hipodromu,1300.0,NİLPERİ,RÜZGAR YILDIZ,RAMAZAN KAYA,53.0,6,,,,,,72.0,1.43,0,27.0
 2026-12-04-Antalya Hipodromu-6,2026-12-04,6,Antalya Hipodromu,1300.0,SİNDELHÖYÜK,İSMAİL DİNAR,ESER YILDIRIM,57.0,11,,,,,,40.0,0.52,0,0.0
 2026-12-04-Antalya Hipodromu-6,2026-12-04,6,Antalya Hipodromu,1300.0,VENÜS YILDIZI,ATAKAN VURAL,ENGİN ALTIN,53.0,4,0.0,,0.0,,,72.0,0.19,1,8.0
-2026-12-04-Antalya Hipodromu-6,2026-12-04,6,Antalya Hipodromu,1300.0,YAĞMUR ECE,FERHAT YÜCEL,KENAN KORKMAZ,53.0,5,0.0,,0.0,,,72.0,0.26,2,17.0
+2026-12-04-6-Antalya Hipodromu,2026-12-04,6,Antalya Hipodromu,1300.0,YAĞMUR ECE,FERHAT YÜCEL,KENAN KORKMAZ,53.0,5,0.0,,0.0,,,72.0,0.26,2,17.0
 2026-12-04-Antalya Hipodromu-6,2026-12-04,6,Antalya Hipodromu,1300.0,İNEGÖL,MAHMUT TURAN,ESER YILDIRIM,57.0,12,,,,,,40.0,6.19,0,0.0
 2026-12-04-Antalya Hipodromu-7,2026-12-04,7,Antalya Hipodromu,1400.0,ADANALI DEMİR,UĞUR TEMUR,İZZET TURAN,52.5,16,35.0,,22.0,,,63.111,1.19,3,36.0
 2026-12-04-Antalya Hipodromu-7,2026-12-04,7,Antalya Hipodromu,1400.0,AL ZEYNO,ENES ATLAMAZ,SEVGİ BEKTAŞ,54.0,4,31.667,,24.667,24.667,,51.111,6.39,3,45.0
@@ -3674,7 +3674,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-12-04-İzmir Şirinyer Hipodromu-4,2026-12-04,4,İzmir Şirinyer Hipodromu,1400.0,TURBO KING,YİĞİTCAN GÖKÇE,ALİ AYDOĞAN,56.0,8,,,,,,73.2,2.14,0,76.0
 2026-12-04-İzmir Şirinyer Hipodromu-4,2026-12-04,4,İzmir Şirinyer Hipodromu,1400.0,ŞAH DRAGON,ALAATTİN KÜRÜNDÜK,MELEK ÖZGÜL,59.0,10,,,,,,49.2,1.74,0,85.0
 2026-12-04-İzmir Şirinyer Hipodromu-5,2026-12-04,5,İzmir Şirinyer Hipodromu,1400.0,APOLLO MAXIMUS,NEVZAT AVCİ,İBRAHİM HALİL BAYDAN,55.5,1,,,,,,44.0,40.47,0,57.0
-2026-12-04-İzmir Şirinyer Hipodromu-5,2026-12-04,5,İzmir Şirinyer Hipodromu,1400.0,ASPENDİP,YİĞİTCAN GÖKÇE,YÜKSEL TALUK,60.5,8,100.0,,,,,4.0,2.58,1,71.0
+2026-12-04-5-İzmir Şirinyer Hipodromu,2026-12-04,5,İzmir Şirinyer Hipodromu,1400.0,ASPENDİP,YİĞİTCAN GÖKÇE,YÜKSEL TALUK,60.5,8,100.0,,,,,4.0,2.58,1,71.0
 2026-12-04-İzmir Şirinyer Hipodromu-5,2026-12-04,5,İzmir Şirinyer Hipodromu,1400.0,CALL ME FREE,MUSTAFA ÇİÇEK,SATILMIŞ GÖKDEMİR,52.5,7,85.0,,82.0,,82.0,68.0,15.0,2,51.0
 2026-12-04-İzmir Şirinyer Hipodromu-5,2026-12-04,5,İzmir Şirinyer Hipodromu,1400.0,COME AND SEE,ONUR ATMACA,KAZIM ŞENGEL,54.0,3,5.0,,0.0,,0.0,56.0,6.97,2,54.0
 2026-12-04-İzmir Şirinyer Hipodromu-5,2026-12-04,5,İzmir Şirinyer Hipodromu,1400.0,MORIARTY,ALİCAN İNCİ,HIDIR DURMUŞ,55.0,6,,,,,,48.0,2.66,0,56.0
@@ -3732,7 +3732,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-12-05-3-Adana Yeşiloba Hipodromu,2026-12-05,3,Adana Yeşiloba Hipodromu,1300.0,KING SERGEN,SALİH ÇELİK,ABDULLAH ÇİFTÇİ,57.0,3,25.0,10.0,10.0,10.0,,36.667,5.11,1,26.0
 2026-12-05-3-Adana Yeşiloba Hipodromu,2026-12-05,3,Adana Yeşiloba Hipodromu,1300.0,LO SIENTO BB,MEHMET ALİ AKGÖBEK,HÜSEYİN SUNKAR,55.0,2,,,,,,52.667,3.38,0,33.0
 2026-12-05-Adana Yeşiloba Hipodromu-3,2026-12-05,3,Adana Yeşiloba Hipodromu,1300.0,QUEEN LARA,MURAT AKDAĞ,YUNUS TUNCAY,51.0,8,,,,,,84.667,1.49,0,16.0
-2026-12-05-Adana Yeşiloba Hipodromu-3,2026-12-05,3,Adana Yeşiloba Hipodromu,1300.0,SAND PIPER,MEHMET AKYAVUZ,YUNUS TUNCAY,57.0,1,62.5,82.0,55.0,,82.0,36.667,54.04,2,34.0
+2026-12-05-3-Adana Yeşiloba Hipodromu,2026-12-05,3,Adana Yeşiloba Hipodromu,1300.0,SAND PIPER,MEHMET AKYAVUZ,YUNUS TUNCAY,57.0,1,62.5,82.0,55.0,,82.0,36.667,54.04,2,34.0
 2026-12-05-Adana Yeşiloba Hipodromu-3,2026-12-05,3,Adana Yeşiloba Hipodromu,1300.0,SAVCI BEY,MÜSLÜM ÇELİK,ADNAN POLAT,57.0,9,40.0,,28.0,,28.0,36.667,17.13,1,30.0
 2026-12-05-3-Adana Yeşiloba Hipodromu,2026-12-05,3,Adana Yeşiloba Hipodromu,1300.0,SON OF SPARTACUS,FATİH SULTAN MEHMET SANSAR,ZÜLKÜF YILMAZ,57.0,4,5.0,,0.0,,0.0,36.667,1.05,2,8.0
 2026-12-05-Adana Yeşiloba Hipodromu-3,2026-12-05,3,Adana Yeşiloba Hipodromu,1300.0,SOWER,İSA AKYAVUZ,SEİT KAN,57.0,5,55.0,,46.0,,,36.667,9.37,1,23.0
@@ -3766,10 +3766,10 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-12-05-Adana Yeşiloba Hipodromu-7,2026-12-05,7,Adana Yeşiloba Hipodromu,2100.0,DERBEDER ALİ,YUSUF CENGİZ,İBRAHİM ATMACA,60.0,8,27.5,,46.0,,23.0,26.533,5.1,2,81.0
 2026-12-05-Adana Yeşiloba Hipodromu-7,2026-12-05,7,Adana Yeşiloba Hipodromu,2100.0,FENNAN,MEHMET AKYAVUZ,CASIM KATI,60.5,2,10.0,0.0,0.0,,,22.533,6.47,1,82.0
 2026-12-05-7-Adana Yeşiloba Hipodromu,2026-12-05,7,Adana Yeşiloba Hipodromu,2100.0,GAZNELİ,MÜCAHİT BAYIR,MEHMET ARSLAN,52.0,13,62.5,,100.0,,,90.533,3.7,2,65.0
-2026-12-05-Adana Yeşiloba Hipodromu-7,2026-12-05,7,Adana Yeşiloba Hipodromu,2100.0,IRMAK SU,KEREM CAN ABİŞ,SAVAŞ DEMİR,59.0,12,32.5,28.0,,,19.0,34.533,3.9,2,85.0
+2026-12-05-7-Adana Yeşiloba Hipodromu,2026-12-05,7,Adana Yeşiloba Hipodromu,2100.0,IRMAK SU,KEREM CAN ABİŞ,SAVAŞ DEMİR,59.0,12,32.5,28.0,,,19.0,34.533,3.9,2,85.0
 2026-12-05-7-Adana Yeşiloba Hipodromu,2026-12-05,7,Adana Yeşiloba Hipodromu,2100.0,ODABAŞI,MÜSLÜM ÇELİK,ADNAN POLAT,52.0,6,41.667,,23.0,,23.0,90.533,9.6,3,61.0
 2026-12-05-Adana Yeşiloba Hipodromu-7,2026-12-05,7,Adana Yeşiloba Hipodromu,2100.0,PAKELİF,ENES ATLAMAZ,RESUL KONUK,55.0,14,100.0,,,,100.0,66.533,2.38,1,77.0
-2026-12-05-Adana Yeşiloba Hipodromu-7,2026-12-05,7,Adana Yeşiloba Hipodromu,2100.0,SABIR ÇİÇEĞİ,SERHAT ÇELİK,İBRAHİM ATMACA,60.0,4,55.0,,,,,26.533,6.67,1,87.0
+2026-12-05-7-Adana Yeşiloba Hipodromu,2026-12-05,7,Adana Yeşiloba Hipodromu,2100.0,SABIR ÇİÇEĞİ,SERHAT ÇELİK,İBRAHİM ATMACA,60.0,4,55.0,,,,,26.533,6.67,1,87.0
 2026-12-05-Adana Yeşiloba Hipodromu-7,2026-12-05,7,Adana Yeşiloba Hipodromu,2100.0,SAPANCA AĞASI,MEHMET SALİH ÇELİK,MEHMET DAŞ,54.5,1,42.5,,82.0,,,70.533,15.16,2,74.0
 2026-12-05-Adana Yeşiloba Hipodromu-7,2026-12-05,7,Adana Yeşiloba Hipodromu,2100.0,SER DAĞYUDAN,FATİH RÜSTEM BEBEK,MEHMET KORKMAZ,55.5,9,0.0,,,,0.0,62.533,2.83,1,76.0
 2026-12-05-Adana Yeşiloba Hipodromu-7,2026-12-05,7,Adana Yeşiloba Hipodromu,2100.0,SONYEL,SALİH ÇELİK,SAVAŞ DEMİR,57.5,10,,,,,,46.533,3.47,0,80.0
@@ -3904,7 +3904,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-12-06-Adana Yeşiloba Hipodromu-5,2026-12-06,5,Adana Yeşiloba Hipodromu,1400.0,AZER IN MY HEART,AHMET ÇELİK,SAVAŞ GÜRKAN,61.0,3,70.0,,64.0,,64.0,45.636,6.53,1,89.0
 2026-12-06-Adana Yeşiloba Hipodromu-5,2026-12-06,5,Adana Yeşiloba Hipodromu,1400.0,BAY TOSUNOĞLU,HIŞMAN ÇİZİK,CUMALİ KARATAŞ,61.0,4,0.0,,0.0,,0.0,45.636,12.73,1,98.0
 2026-12-06-Adana Yeşiloba Hipodromu-5,2026-12-06,5,Adana Yeşiloba Hipodromu,1400.0,ERKURT,ERCAN ÇANKAYA,ADNAN POLAT,61.0,2,0.0,,0.0,,0.0,45.636,2.74,2,76.0
-2026-12-06-Adana Yeşiloba Hipodromu-5,2026-12-06,5,Adana Yeşiloba Hipodromu,1400.0,GÜNÇE KIZ,SALİH ÇELİK,AYHAN DİNÇ,60.0,6,25.0,,14.0,0.0,,53.636,1.05,2,86.0
+2026-12-06-5-Adana Yeşiloba Hipodromu,2026-12-06,5,Adana Yeşiloba Hipodromu,1400.0,GÜNÇE KIZ,SALİH ÇELİK,AYHAN DİNÇ,60.0,6,25.0,,14.0,0.0,,53.636,1.05,2,86.0
 2026-12-06-Adana Yeşiloba Hipodromu-5,2026-12-06,5,Adana Yeşiloba Hipodromu,1400.0,KAANHAKAN,İSA AKYAVUZ,KADİR TAŞDEMİR,62.0,7,70.0,64.0,64.0,,,37.636,2.43,1,89.0
 2026-12-06-Adana Yeşiloba Hipodromu-5,2026-12-06,5,Adana Yeşiloba Hipodromu,1400.0,KAŞEMUM KARA,ERAY ÇİZİK,YUNUS TUNCAY,59.0,11,40.0,,,,,61.636,3.04,1,96.0
 2026-12-06-Adana Yeşiloba Hipodromu-5,2026-12-06,5,Adana Yeşiloba Hipodromu,1400.0,KOCAEFE,ÖZCAN YILDIRIM,SEİT KAN,62.0,1,12.5,,5.0,,5.0,37.636,49.11,2,95.0
@@ -4303,7 +4303,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-12-08-Antalya Hipodromu-1,2026-12-08,1,Antalya Hipodromu,1400.0,FULLSET,ADEM CEYLAN,FEHMİ DİZDAROĞLU,55.0,9,25.0,,10.0,,,50.667,0.28,1,10.0
 2026-12-08-Antalya Hipodromu-1,2026-12-08,1,Antalya Hipodromu,1400.0,IMMORTAL LOVE,ÖZCAN YILDIRIM,NİHAT DÜNDAR,55.0,11,,,,,,50.667,6.83,0,28.0
 2026-12-08-Antalya Hipodromu-1,2026-12-08,1,Antalya Hipodromu,1400.0,KADİRİNOĞLU,FERHAT YÜCEL,KENAN KORKMAZ,53.0,10,,,,,,66.667,0.31,0,7.0
-2026-12-08-Antalya Hipodromu-1,2026-12-08,1,Antalya Hipodromu,1400.0,LION MAN,RECEP KETME,FERDİ KIRAN,54.0,1,,,,,,58.667,8.83,0,28.0
+2026-12-08-1-Antalya Hipodromu,2026-12-08,1,Antalya Hipodromu,1400.0,LION MAN,RECEP KETME,FERDİ KIRAN,54.0,1,,,,,,58.667,8.83,0,28.0
 2026-12-08-Antalya Hipodromu-1,2026-12-08,1,Antalya Hipodromu,1400.0,MADAME ADA,BERKAY BÜLBÜL,KENAN KORKMAZ,51.0,7,20.0,,14.0,,,82.667,1.93,2,25.0
 2026-12-08-Antalya Hipodromu-1,2026-12-08,1,Antalya Hipodromu,1400.0,PAŞAHAN,TOLGA YILDIZ,MEHMET TEKİNALP,57.0,8,,,,,,34.667,2.75,0,0.0
 2026-12-08-Antalya Hipodromu-1,2026-12-08,1,Antalya Hipodromu,1400.0,PETIT PRINCE,ADEM ASLAN,AHMET SEYFİ,59.0,5,,,,,,18.667,14.71,0,0.0
@@ -4311,7 +4311,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-12-08-Antalya Hipodromu-2,2026-12-08,2,Antalya Hipodromu,2000.0,BAHRİYELİ ÇİKOK,TOLGA YILDIZ,TUNCAY ATEŞ,61.0,2,47.5,,82.0,41.0,41.0,10.0,29.91,2,53.0
 2026-12-08-2-Antalya Hipodromu,2026-12-08,2,Antalya Hipodromu,2000.0,CENTURIES VICTORY,RECEP KETME,ENGİN ALTIN,53.0,5,70.0,,,,,74.0,1.84,1,33.0
 2026-12-08-Antalya Hipodromu-2,2026-12-08,2,Antalya Hipodromu,2000.0,ILGAZ WIND,ERHAN AKTUĞ,MAHMUT DOĞAN,56.0,3,,,,,,50.0,17.34,0,37.0
-2026-12-08-Antalya Hipodromu-2,2026-12-08,2,Antalya Hipodromu,2000.0,KAFKAS CEYLANI,MEHMET NURİ SUNKAR,NİHAT DÜNDAR,58.0,1,0.0,,,,,34.0,0.99,1,32.0
+2026-12-08-2-Antalya Hipodromu,2026-12-08,2,Antalya Hipodromu,2000.0,KAFKAS CEYLANI,MEHMET NURİ SUNKAR,NİHAT DÜNDAR,58.0,1,0.0,,,,,34.0,0.99,1,32.0
 2026-12-08-Antalya Hipodromu-2,2026-12-08,2,Antalya Hipodromu,2000.0,LAGRIMAS DEL SOL,SAMETCAN YAZICIOĞLU,ALİ KARATOPRAK,52.0,7,,,,,,82.0,0.69,0,37.0
 2026-12-08-Antalya Hipodromu-2,2026-12-08,2,Antalya Hipodromu,2000.0,QUEEN PARLA,CANER YILDIRIM,MAHMUT DOĞAN,54.0,6,,,,,,66.0,0.39,0,7.0
 2026-12-08-Antalya Hipodromu-2,2026-12-08,2,Antalya Hipodromu,2000.0,SÜPER ELOŞ,VEDAT ABİŞ,HÜSEYİN ATAŞ,58.0,4,36.667,,10.0,,,34.0,48.26,3,55.0
@@ -4352,11 +4352,11 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-12-08-Antalya Hipodromu-5,2026-12-08,5,Antalya Hipodromu,1400.0,MISS VIRGINIA,TOLGA YILDIZ,FEHMİ DİZDAROĞLU,55.0,2,,,,,,58.0,16.31,0,32.0
 2026-12-08-5-Antalya Hipodromu,2026-12-08,5,Antalya Hipodromu,1400.0,SILENT ALLIANCE,ADEM ASLAN,AHMET SEYFİ,55.0,5,,,,,,58.0,1.76,0,
 2026-12-08-Antalya Hipodromu-5,2026-12-08,5,Antalya Hipodromu,1400.0,SON OF ŞÜKRAN,UĞUR TEMUR,AYDIN DEMİRKIRAN,57.0,3,,,,,,42.0,3.26,0,24.0
-2026-12-08-Antalya Hipodromu-5,2026-12-08,5,Antalya Hipodromu,1400.0,ÇİMEN BERA,MURAT KEÇECİ,TAMER OĞUZHAN KARA,57.0,1,0.0,,0.0,,0.0,42.0,3.39,1,26.0
+2026-12-08-5-Antalya Hipodromu,2026-12-08,5,Antalya Hipodromu,1400.0,ÇİMEN BERA,MURAT KEÇECİ,TAMER OĞUZHAN KARA,57.0,1,0.0,,0.0,,0.0,42.0,3.39,1,26.0
 2026-12-08-Antalya Hipodromu-6,2026-12-08,6,Antalya Hipodromu,1500.0,BALDWIN,ERTUĞRUL CANKILIÇ,OSMAN ALTUNTAŞ,60.0,8,,,,,,47.0,4.18,0,91.0
 2026-12-08-Antalya Hipodromu-6,2026-12-08,6,Antalya Hipodromu,1500.0,DRAGON BLUE,AKIN SÖZEN,KAAN TURAN YURDABAK,60.0,3,,,,,,47.0,3.4,0,92.0
 2026-12-08-Antalya Hipodromu-6,2026-12-08,6,Antalya Hipodromu,1500.0,INEVITABLE,ERHAN AKTUĞ,DURAN TEKELİ,60.0,5,,,,,,47.0,1.24,0,98.0
-2026-12-08-Antalya Hipodromu-6,2026-12-08,6,Antalya Hipodromu,1500.0,KİKİ FERRO,MEHMET NURİ SUNKAR,MEHMET KANAT,60.0,6,0.0,,,,,47.0,0.42,2,61.0
+2026-12-08-6-Antalya Hipodromu,2026-12-08,6,Antalya Hipodromu,1500.0,KİKİ FERRO,MEHMET NURİ SUNKAR,MEHMET KANAT,60.0,6,0.0,,,,,47.0,0.42,2,61.0
 2026-12-08-Antalya Hipodromu-6,2026-12-08,6,Antalya Hipodromu,1500.0,LAVENDER,HALİS KARATAŞ,CENGİZ AYDOĞAN,58.0,4,,,,,,63.0,27.85,0,106.0
 2026-12-08-Antalya Hipodromu-6,2026-12-08,6,Antalya Hipodromu,1500.0,REFLECTED GLORY,VEDAT ABİŞ,RAMAZAN TAŞDELEN,60.0,2,100.0,,,,100.0,47.0,30.74,1,99.0
 2026-12-08-Antalya Hipodromu-6,2026-12-08,6,Antalya Hipodromu,1500.0,SPECIAL MAN,ÖZCAN YILDIRIM,CENGİZ AYDOĞAN,60.0,1,,,,,,47.0,15.02,0,105.0
@@ -4364,8 +4364,8 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-12-08-Antalya Hipodromu-7,2026-12-08,7,Antalya Hipodromu,2200.0,BOUCHERON,ÖZCAN YILDIRIM,ERTAN ACER,60.0,1,25.0,,10.0,,10.0,30.0,19.55,2,85.0
 2026-12-08-Antalya Hipodromu-7,2026-12-08,7,Antalya Hipodromu,2200.0,CAN SADİ,BERKAY BÜLBÜL,CUMA YILDIRIM,53.0,2,,,,,,86.0,9.03,0,71.0
 2026-12-08-Antalya Hipodromu-7,2026-12-08,7,Antalya Hipodromu,2200.0,KATARSİS,AYHAN KURŞUN,ALİ RIZA YILDIZ,62.0,6,,,,,,14.0,52.81,0,89.0
-2026-12-08-Antalya Hipodromu-7,2026-12-08,7,Antalya Hipodromu,2200.0,SERREŞ,MEHMET NURİ SUNKAR,HÜSEYİN ATAŞ,58.0,4,0.0,,0.0,,,46.0,2.21,1,40.0
-2026-12-08-Antalya Hipodromu-7,2026-12-08,7,Antalya Hipodromu,2200.0,SMART CHILDREN,RÜZGAR YILDIZ,İZZET TURAN,57.0,3,55.0,,,,,54.0,6.0,2,87.0
+2026-12-08-7-Antalya Hipodromu,2026-12-08,7,Antalya Hipodromu,2200.0,SERREŞ,MEHMET NURİ SUNKAR,HÜSEYİN ATAŞ,58.0,4,0.0,,0.0,,,46.0,2.21,1,40.0
+2026-12-08-7-Antalya Hipodromu,2026-12-08,7,Antalya Hipodromu,2200.0,SMART CHILDREN,RÜZGAR YILDIZ,İZZET TURAN,57.0,3,55.0,,,,,54.0,6.0,2,87.0
 2026-12-08-Antalya Hipodromu-7,2026-12-08,7,Antalya Hipodromu,2200.0,VEN CONMİGO,ADEM CEYLAN,KENAN KORKMAZ,55.0,5,,,,,,70.0,0.63,0,33.0
 2026-12-08-8-Antalya Hipodromu,2026-12-08,8,Antalya Hipodromu,1700.0,AĞA HALİL,RECEP KETME,TOLGA SÜSLÜ,57.0,9,47.5,,10.0,,,34.889,25.5,2,47.0
 2026-12-08-Antalya Hipodromu-8,2026-12-08,8,Antalya Hipodromu,1700.0,BIÇKIDERELİ EGE,ADEM CEYLAN,TUNCAY ATEŞ,61.0,17,,,,,,2.889,1.16,0,55.0
@@ -4374,14 +4374,14 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-12-08-Antalya Hipodromu-8,2026-12-08,8,Antalya Hipodromu,1700.0,EL ALACRAN,AYHAN KURŞUN,NİHAT DÜNDAR,57.5,13,47.5,,0.0,,41.0,30.889,13.66,2,47.0
 2026-12-08-Antalya Hipodromu-8,2026-12-08,8,Antalya Hipodromu,1700.0,ENTITY,HALİL YOLAÇICI,CEM CİHAT ÇETİN,52.0,18,,,,,,74.889,0.7,0,31.0
 2026-12-08-Antalya Hipodromu-8,2026-12-08,8,Antalya Hipodromu,1700.0,FILIUS VENTUS,AKIN SÖZEN,ORHAN BOZYEL,57.5,7,70.0,,,,,30.889,5.83,1,44.0
-2026-12-08-Antalya Hipodromu-8,2026-12-08,8,Antalya Hipodromu,1700.0,JOYOUS GIRL,RÜZGAR YILDIZ,İSMAİL ÇEÇAN,51.0,1,27.5,,,,0.0,82.889,9.97,2,34.0
+2026-12-08-8-Antalya Hipodromu,2026-12-08,8,Antalya Hipodromu,1700.0,JOYOUS GIRL,RÜZGAR YILDIZ,İSMAİL ÇEÇAN,51.0,1,27.5,,,,0.0,82.889,9.97,2,34.0
 2026-12-08-8-Antalya Hipodromu,2026-12-08,8,Antalya Hipodromu,1700.0,LORD SENTINEL,NURETTİN ŞEN,RAMAZAN KAYA,56.0,3,,,,,,42.889,0.82,0,44.0
 2026-12-08-Antalya Hipodromu-8,2026-12-08,8,Antalya Hipodromu,1700.0,MURATIN KIZI,BERKAY BÜLBÜL,ORHAN BOZYEL,56.0,4,,,,,,42.889,2.51,0,47.0
 2026-12-08-Antalya Hipodromu-8,2026-12-08,8,Antalya Hipodromu,1700.0,MY FOUNTAIN,MEHMET TİBET MURTOĞLU,RAMAZAN KAYA,50.0,15,,,,,,90.889,0.36,0,25.0
 2026-12-08-Antalya Hipodromu-8,2026-12-08,8,Antalya Hipodromu,1700.0,MİSAKA,SERKAN YILDIZ,ORHAN BOZYEL,57.0,5,5.0,,0.0,,,34.889,2.44,2,47.0
 2026-12-08-Antalya Hipodromu-8,2026-12-08,8,Antalya Hipodromu,1700.0,PATRONA HOLİ,ATAKAN VURAL,AHMET SEYFİ,57.0,14,,,,,,34.889,7.26,0,52.0
-2026-12-08-Antalya Hipodromu-8,2026-12-08,8,Antalya Hipodromu,1700.0,RHYTHMOFTHESTARS,ADEM ASLAN,AHMET SEYFİ,53.0,11,,,,,,66.889,6.82,0,38.0
-2026-12-08-Antalya Hipodromu-8,2026-12-08,8,Antalya Hipodromu,1700.0,SHADOW MASTER,İZETTİN GÜREKE,ENGİN ALTIN,52.0,12,,,,,,74.889,1.09,0,30.0
+2026-12-08-8-Antalya Hipodromu,2026-12-08,8,Antalya Hipodromu,1700.0,RHYTHMOFTHESTARS,ADEM ASLAN,AHMET SEYFİ,53.0,11,,,,,,66.889,6.82,0,38.0
+2026-12-08-8-Antalya Hipodromu,2026-12-08,8,Antalya Hipodromu,1700.0,SHADOW MASTER,İZETTİN GÜREKE,ENGİN ALTIN,52.0,12,,,,,,74.889,1.09,0,30.0
 2026-12-08-8-Antalya Hipodromu,2026-12-08,8,Antalya Hipodromu,1700.0,SHAERA,MURAT KEÇECİ,KENAN KORKMAZ,55.5,16,100.0,,,,,46.889,3.63,1,43.0
 2026-12-08-8-Antalya Hipodromu,2026-12-08,8,Antalya Hipodromu,1700.0,SILVEN,UĞUR TEMUR,İSMAİL ÇEÇAN,56.5,2,56.667,,82.0,,,38.889,11.84,3,45.0
 2026-12-08-8-Antalya Hipodromu,2026-12-08,8,Antalya Hipodromu,1700.0,SOSAN,SAMETCAN YAZICIOĞLU,İZZET TURAN,52.0,6,35.0,,,,64.0,74.889,1.03,2,31.0
@@ -4553,20 +4553,20 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-12-09-Şanlıurfa Hipodromu-8,2026-12-09,8,Şanlıurfa Hipodromu,1900.0,UNSEEN POWER,NECMİ ALTIN,YELİZ BAYSAL,61.5,4,0.0,,,,,18.8,11.3,1,53.0
 2026-12-09-Şanlıurfa Hipodromu-8,2026-12-09,8,Şanlıurfa Hipodromu,1900.0,VAELLA,MUSTAFA IŞIK,HASAN TEKİNALP,59.0,14,70.0,,,,,38.8,1.64,1,48.0
 2026-12-10-Antalya Hipodromu-1,2026-12-10,1,Antalya Hipodromu,1700.0,ASUMAN ABLA,MURAT KEÇECİ,İZZET TURAN,55.0,8,,,,,,58.0,1.28,0,8.0
-2026-12-10-Antalya Hipodromu-1,2026-12-10,1,Antalya Hipodromu,1700.0,ATAERİ,HIŞMAN ÇİZİK,MÜSLÜM DOLAK,62.0,6,65.0,,82.0,,,2.0,21.88,3,36.0
+2026-12-10-1-Antalya Hipodromu,2026-12-10,1,Antalya Hipodromu,1700.0,ATAERİ,HIŞMAN ÇİZİK,MÜSLÜM DOLAK,62.0,6,65.0,,82.0,,,2.0,21.88,3,36.0
 2026-12-10-Antalya Hipodromu-1,2026-12-10,1,Antalya Hipodromu,1700.0,AĞIR ŞEKİL,MEHMET SALİH ÇELİK,AYDIN DEMİRKIRAN,57.0,1,,,,,,42.0,17.43,0,14.0
-2026-12-10-Antalya Hipodromu-1,2026-12-10,1,Antalya Hipodromu,1700.0,KANDIRALI,SAMETCAN YAZICIOĞLU,AHMET SEYFİ,53.0,7,,,,,,74.0,8.61,0,25.0
+2026-12-10-1-Antalya Hipodromu,2026-12-10,1,Antalya Hipodromu,1700.0,KANDIRALI,SAMETCAN YAZICIOĞLU,AHMET SEYFİ,53.0,7,,,,,,74.0,8.61,0,25.0
 2026-12-10-Antalya Hipodromu-1,2026-12-10,1,Antalya Hipodromu,1700.0,LADY HELLA,ATAKAN VURAL,FEHMİ DİZDAROĞLU,51.0,9,,,,,,90.0,0.47,0,0.0
 2026-12-10-Antalya Hipodromu-1,2026-12-10,1,Antalya Hipodromu,1700.0,SERSİ,MEHMET NURİ SUNKAR,MAHMUT DOĞAN,57.0,2,,,,,,42.0,22.08,0,30.0
 2026-12-10-Antalya Hipodromu-1,2026-12-10,1,Antalya Hipodromu,1700.0,SİYAH SANCAK,ÖZCAN YILDIRIM,TOLGA TEMİZER,59.0,3,,,,,,26.0,24.99,0,34.0
-2026-12-10-Antalya Hipodromu-1,2026-12-10,1,Antalya Hipodromu,1700.0,TUGUNTAY,RÜZGAR YILDIZ,ALİ KARATOPRAK,53.0,4,,,,,,74.0,0.65,0,11.0
-2026-12-10-Antalya Hipodromu-1,2026-12-10,1,Antalya Hipodromu,1700.0,ÇAKIR AĞAM,UĞUR TEMUR,MEHMET TEKİNALP,57.0,5,,,,,,42.0,2.59,0,0.0
-2026-12-10-Antalya Hipodromu-2,2026-12-10,2,Antalya Hipodromu,1700.0,ALTIN MÜHÜR,CANER YILDIRIM,TUNCAY TURAN,54.0,8,0.0,,,,,57.111,0.6,1,9.0
-2026-12-10-Antalya Hipodromu-2,2026-12-10,2,Antalya Hipodromu,1700.0,HARPUTŞAHİNİ,MEHMET AKYAVUZ,HÜSEYİN ATAŞ,57.0,4,,,,,,33.111,17.4,0,24.0
+2026-12-10-1-Antalya Hipodromu,2026-12-10,1,Antalya Hipodromu,1700.0,TUGUNTAY,RÜZGAR YILDIZ,ALİ KARATOPRAK,53.0,4,,,,,,74.0,0.65,0,11.0
+2026-12-10-1-Antalya Hipodromu,2026-12-10,1,Antalya Hipodromu,1700.0,ÇAKIR AĞAM,UĞUR TEMUR,MEHMET TEKİNALP,57.0,5,,,,,,42.0,2.59,0,
+2026-12-10-2-Antalya Hipodromu,2026-12-10,2,Antalya Hipodromu,1700.0,ALTIN MÜHÜR,CANER YILDIRIM,TUNCAY TURAN,54.0,8,0.0,,,,,57.111,0.6,1,9.0
+2026-12-10-2-Antalya Hipodromu,2026-12-10,2,Antalya Hipodromu,1700.0,HARPUTŞAHİNİ,MEHMET AKYAVUZ,HÜSEYİN ATAŞ,57.0,4,,,,,,33.111,17.4,0,24.0
 2026-12-10-Antalya Hipodromu-2,2026-12-10,2,Antalya Hipodromu,1700.0,KIR PENÇE,İZETTİN GÜREKE,MAHMUT DOĞAN,53.0,9,0.0,,,,,65.111,0.68,2,10.0
-2026-12-10-Antalya Hipodromu-2,2026-12-10,2,Antalya Hipodromu,1700.0,KÜÇÜK ŞOVALYE,MEHMET NURİ SUNKAR,İSMAİL ÇEÇAN,57.0,6,,,,,,33.111,20.53,0,28.0
-2026-12-10-Antalya Hipodromu-2,2026-12-10,2,Antalya Hipodromu,1700.0,MERDÜMGİRİZ,MURAT KEÇECİ,FEHMİ DİZDAROĞLU,57.0,5,0.0,,0.0,,,33.111,12.18,1,26.0
-2026-12-10-Antalya Hipodromu-2,2026-12-10,2,Antalya Hipodromu,1700.0,ROYAL EŞLİ,SERHAT ÇELİK,ARZU KILIÇ,53.0,7,,,,,,65.111,3.07,0,14.0
+2026-12-10-2-Antalya Hipodromu,2026-12-10,2,Antalya Hipodromu,1700.0,KÜÇÜK ŞOVALYE,MEHMET NURİ SUNKAR,İSMAİL ÇEÇAN,57.0,6,,,,,,33.111,20.53,0,28.0
+2026-12-10-2-Antalya Hipodromu,2026-12-10,2,Antalya Hipodromu,1700.0,MERDÜMGİRİZ,MURAT KEÇECİ,FEHMİ DİZDAROĞLU,57.0,5,0.0,,0.0,,,33.111,12.18,1,26.0
+2026-12-10-2-Antalya Hipodromu,2026-12-10,2,Antalya Hipodromu,1700.0,ROYAL EŞLİ,SERHAT ÇELİK,ARZU KILIÇ,53.0,7,,,,,,65.111,3.07,0,14.0
 2026-12-10-Antalya Hipodromu-2,2026-12-10,2,Antalya Hipodromu,1700.0,SENAN,RÜZGAR YILDIZ,SERVET CEYLAN,53.0,1,,,,,,65.111,28.17,0,30.0
 2026-12-10-Antalya Hipodromu-2,2026-12-10,2,Antalya Hipodromu,1700.0,ZOR AĞA,FERHAT YÜCEL,HÜSEYİN ATAŞ,53.0,2,0.0,,,,,65.111,9.11,1,21.0
 2026-12-10-Antalya Hipodromu-2,2026-12-10,2,Antalya Hipodromu,1700.0,ZİHNİ,UĞUR TEMUR,MEHMET AKKUŞ,57.0,3,,,,,,33.111,7.47,0,23.0
@@ -4589,7 +4589,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-12-10-Antalya Hipodromu-4,2026-12-10,4,Antalya Hipodromu,1300.0,LADY ŞAMPİRA,AYHAN KURŞUN,MUSTAFA ÖZYİĞİT,58.0,4,70.0,,64.0,,64.0,28.667,3.64,2,40.0
 2026-12-10-Antalya Hipodromu-4,2026-12-10,4,Antalya Hipodromu,1300.0,MAYBE FOR US,TOLGA YILDIZ,İZZET TURAN,55.0,11,47.5,,41.0,,,52.667,0.82,2,35.0
 2026-12-10-Antalya Hipodromu-4,2026-12-10,4,Antalya Hipodromu,1300.0,MI GULIETTA,MEHMET AKYAVUZ,TOLGA SÜSLÜ,55.0,3,,,,,,52.667,6.57,0,34.0
-2026-12-10-Antalya Hipodromu-4,2026-12-10,4,Antalya Hipodromu,1300.0,MONIQUE,MEHMET SALİH ÇELİK,RANA SUNA,55.0,1,47.5,,37.0,,46.0,52.667,5.02,2,37.0
+2026-12-10-4-Antalya Hipodromu,2026-12-10,4,Antalya Hipodromu,1300.0,MONIQUE,MEHMET SALİH ÇELİK,RANA SUNA,55.0,1,47.5,,37.0,,46.0,52.667,5.02,2,37.0
 2026-12-10-Antalya Hipodromu-4,2026-12-10,4,Antalya Hipodromu,1300.0,SON OF FIRE,AKIN SÖZEN,YAŞAR ARSLANCA,57.0,2,,,,,,36.667,68.19,0,41.0
 2026-12-10-Antalya Hipodromu-4,2026-12-10,4,Antalya Hipodromu,1300.0,USLU TAY,ERAY ÇİZİK,İZZET TURAN,58.0,8,62.5,,55.0,,,28.667,2.04,2,35.0
 2026-12-10-Antalya Hipodromu-4,2026-12-10,4,Antalya Hipodromu,1300.0,VİLDANIM,ALİCAN İNCİ,HALİL ERSİN UYSAL,54.0,12,,,,,,60.667,0.25,0,7.0
@@ -4614,7 +4614,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-12-10-Antalya Hipodromu-7,2026-12-10,7,Antalya Hipodromu,1400.0,BOSTON LIGHT,HIŞMAN ÇİZİK,YILMAZ ARİ,60.0,2,25.0,,10.0,10.0,10.0,49.0,12.04,1,90.0
 2026-12-10-Antalya Hipodromu-7,2026-12-10,7,Antalya Hipodromu,1400.0,FIRE OF TYGAR,ÖZCAN YILDIRIM,ERTAN ACER,60.0,7,,,,,,49.0,17.44,0,96.0
 2026-12-10-Antalya Hipodromu-7,2026-12-10,7,Antalya Hipodromu,1400.0,HARDOX,MEHMET AKYAVUZ,NİHAT DÜNDAR,62.0,3,,,,,,33.0,18.23,0,90.0
-2026-12-10-Antalya Hipodromu-7,2026-12-10,7,Antalya Hipodromu,1400.0,KEÇİKHAN,ERAY ÇİZİK,MUHAMMET YILDIRIM,60.0,5,100.0,,100.0,,,49.0,3.06,1,84.0
+2026-12-10-7-Antalya Hipodromu,2026-12-10,7,Antalya Hipodromu,1400.0,KEÇİKHAN,ERAY ÇİZİK,MUHAMMET YILDIRIM,60.0,5,100.0,,100.0,,,49.0,3.06,1,84.0
 2026-12-10-Antalya Hipodromu-7,2026-12-10,7,Antalya Hipodromu,1400.0,MAXIMUS MAN,MÜSLÜM ÇELİK,MEHMET AKKUŞ,59.0,6,31.667,,32.0,10.0,,57.0,7.99,3,79.0
 2026-12-10-Antalya Hipodromu-7,2026-12-10,7,Antalya Hipodromu,1400.0,NINE TREES,MEHMET SALİH ÇELİK,TAMER OĞUZHAN KARA,60.0,4,32.5,,23.0,,,49.0,14.63,2,89.0
 2026-12-10-Antalya Hipodromu-7,2026-12-10,7,Antalya Hipodromu,1400.0,TEJON MELERO,AKIN SÖZEN,MÜSLÜM DOLAK,60.0,8,,,,,,49.0,3.38,0,79.0
@@ -4623,7 +4623,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-12-10-Antalya Hipodromu-8,2026-12-10,8,Antalya Hipodromu,2200.0,BABA TUNA,MÜSLÜM ÇELİK,MEHMET TEKİNALP,52.0,1,,,,,,71.846,21.31,0,46.0
 2026-12-10-Antalya Hipodromu-8,2026-12-10,8,Antalya Hipodromu,2200.0,DAĞ YONCASI,SERCAN TIRPAN,TUNCAY ATEŞ,52.0,3,70.0,82.0,73.0,,64.0,71.846,7.85,5,49.0
 2026-12-10-Antalya Hipodromu-8,2026-12-10,8,Antalya Hipodromu,2200.0,JET ÇELİK,ADEM ASLAN,AYDIN DEMİRKIRAN,52.0,4,,,,,,71.846,6.04,0,38.0
-2026-12-10-Antalya Hipodromu-8,2026-12-10,8,Antalya Hipodromu,2200.0,MEYMENE,UĞUR TEMUR,RAMAZAN BARMAN,61.0,9,40.0,,28.0,,,0.0,1.69,1,66.0
+2026-12-10-8-Antalya Hipodromu,2026-12-10,8,Antalya Hipodromu,2200.0,MEYMENE,UĞUR TEMUR,RAMAZAN BARMAN,61.0,9,40.0,,28.0,,,0.0,1.69,1,66.0
 2026-12-10-8-Antalya Hipodromu,2026-12-10,8,Antalya Hipodromu,2200.0,NALDÖKEN AĞASI,ERAY ÇİZİK,TOLGA SÜSLÜ,52.0,12,0.0,,,,,71.846,14.14,1,39.0
 2026-12-10-8-Antalya Hipodromu,2026-12-10,8,Antalya Hipodromu,2200.0,OLGUN VEDAT,RÜZGAR YILDIZ,MEHMET AKKUŞ,60.0,7,,,,,,7.846,12.48,0,74.0
 2026-12-10-Antalya Hipodromu-8,2026-12-10,8,Antalya Hipodromu,2200.0,RÜZGAR DELEN,İZETTİN GÜREKE,İZZET TURAN,53.0,6,0.0,,,,,63.846,1.37,2,50.0
@@ -4829,7 +4829,7 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-12-11-İzmir Şirinyer Hipodromu-5,2026-12-11,5,İzmir Şirinyer Hipodromu,2000.0,EDİZBARIŞ,YASİN ŞEREF GÜMÜŞ,MEHMET GÜDÜCÜ,61.5,1,0.0,0.0,,,0.0,19.143,8.72,1,89.0
 2026-12-11-İzmir Şirinyer Hipodromu-5,2026-12-11,5,İzmir Şirinyer Hipodromu,2000.0,KAZANCI,BARAN ÇETİN,OKAN TAŞDEMİR,60.5,4,,,,,,27.143,6.77,0,63.0
 2026-12-11-İzmir Şirinyer Hipodromu-5,2026-12-11,5,İzmir Şirinyer Hipodromu,2000.0,PRENSES DI,BERKAY BÜLBÜL,YUSUF AKBULUT,52.5,7,11.667,,5.0,,,91.143,9.55,3,70.0
-2026-12-11-İzmir Şirinyer Hipodromu-5,2026-12-11,5,İzmir Şirinyer Hipodromu,2000.0,SİNOPLU MERVE,ERHAN AKKAYA,HAKAN ASLAN,53.5,3,,,,,,83.143,20.03,0,90.0
+2026-12-11-5-İzmir Şirinyer Hipodromu,2026-12-11,5,İzmir Şirinyer Hipodromu,2000.0,SİNOPLU MERVE,ERHAN AKKAYA,HAKAN ASLAN,53.5,3,,,,,,83.143,20.03,0,90.0
 2026-12-11-İzmir Şirinyer Hipodromu-5,2026-12-11,5,İzmir Şirinyer Hipodromu,2000.0,TILISIM,METE GÖL,CENGİZ TEKİN KÖSE,61.5,2,70.0,64.0,,,64.0,19.143,16.25,1,78.0
 2026-12-11-İzmir Şirinyer Hipodromu-5,2026-12-11,5,İzmir Şirinyer Hipodromu,2000.0,ÇAĞDAŞ ALAÇAT,YİĞİTCAN GÖKÇE,ORHAN AKTAŞ,59.5,6,,,,,,35.143,26.26,0,89.0
 2026-12-11-İzmir Şirinyer Hipodromu-6,2026-12-11,6,İzmir Şirinyer Hipodromu,1400.0,BEAUTY ALYA,ERHAN AKTUĞ,BURHAN AKTAŞ,58.0,3,,,,,,27.6,11.17,0,53.0
@@ -5384,3 +5384,350 @@ race_id,race_date,race_number,track,distance,horse,jockey,trainer,weight,finish_
 2026-12-14-Şanlıurfa Hipodromu-8,2026-12-14,8,Şanlıurfa Hipodromu,1300.0,WE ARE THE BEST,YUNUS ÇELİKBAŞ,MEHMET DEMİROL,62.0,14,0.0,,,,,32.286,1.76,2,64.0
 2026-12-14-Şanlıurfa Hipodromu-8,2026-12-14,8,Şanlıurfa Hipodromu,1300.0,ÜNLÜ AĞAM,İSA AKYAVUZ,BEKİR ÜNLÜ,60.0,5,,,,,,48.286,13.1,0,59.0
 2026-12-14-Şanlıurfa Hipodromu-8,2026-12-14,8,Şanlıurfa Hipodromu,1300.0,İSMETİM,AHMET HASAN BAYAR,SÜLEYMAN KARAKEÇİLİ,63.0,9,42.5,,41.0,,41.0,24.286,2.33,2,62.0
+2026-12-15-Adana Yeşiloba Hipodromu-1,2026-12-15,1,Adana Yeşiloba Hipodromu,2100.0,EL REY ESCORPİON,MEHMET AKYAVUZ,HÜSEYİN SUNKAR,58.0,8,26.667,28.0,,,28.0,36.667,12.1,3,49.0
+2026-12-15-Adana Yeşiloba Hipodromu-1,2026-12-15,1,Adana Yeşiloba Hipodromu,2100.0,GOLDEN CAS,SALİH ÇELİK,YUNUS TUNCAY,58.0,7,,,,,,36.667,5.54,0,71.0
+2026-12-15-Adana Yeşiloba Hipodromu-1,2026-12-15,1,Adana Yeşiloba Hipodromu,2100.0,INFORMACTION,SERHAT ÇELİK,ZEKERİYA AKDEMİR,56.0,6,77.5,,73.0,,73.0,52.667,13.25,2,77.0
+2026-12-15-Adana Yeşiloba Hipodromu-1,2026-12-15,1,Adana Yeşiloba Hipodromu,2100.0,LAST SYMPHONY,MEHMET ALİ AKGÖBEK,BAHATTİN DEMİRKAPU,58.0,5,0.0,0.0,,,,36.667,4.08,1,76.0
+2026-12-15-Adana Yeşiloba Hipodromu-1,2026-12-15,1,Adana Yeşiloba Hipodromu,2100.0,MY INVENTION,VEDAT ABİŞ,ZEKERİYA AKDEMİR,54.0,1,32.5,23.0,46.0,,46.0,68.667,31.54,2,60.0
+2026-12-15-Adana Yeşiloba Hipodromu-1,2026-12-15,1,Adana Yeşiloba Hipodromu,2100.0,SIR AT,MÜSLÜM ÇELİK,KEMAL SAVAŞ MUCUR,60.0,4,55.0,46.0,46.0,,46.0,20.667,15.02,2,54.0
+2026-12-15-Adana Yeşiloba Hipodromu-1,2026-12-15,1,Adana Yeşiloba Hipodromu,2100.0,TIME CHANGER,MÜCAHİT BAYIR,SAVAŞ GÜRKAN,54.0,3,55.0,,,,46.0,68.667,8.71,1,38.0
+2026-12-15-Adana Yeşiloba Hipodromu-1,2026-12-15,1,Adana Yeşiloba Hipodromu,2100.0,WALK WITH STARS,KEREM CAN ABİŞ,SERHAT ALTUNDAĞ,54.0,9,5.0,,0.0,,,68.667,2.13,2,48.0
+2026-12-15-Adana Yeşiloba Hipodromu-1,2026-12-15,1,Adana Yeşiloba Hipodromu,2100.0,ÇEVİK VAKTİ,MEHMET KESKİN,BAHATTİN DEMİRKAPU,55.0,2,0.0,,0.0,,,60.667,7.64,2,56.0
+2026-12-15-Adana Yeşiloba Hipodromu-2,2026-12-15,2,Adana Yeşiloba Hipodromu,1200.0,BORSACI BABA,VEDAT ABİŞ,AHMET İPEK,57.0,7,,,,,,49.0,19.08,0,0.0
+2026-12-15-Adana Yeşiloba Hipodromu-2,2026-12-15,2,Adana Yeşiloba Hipodromu,1200.0,DOĞANZADE,MÜSLÜM ÇELİK,MUSTAFA ÖZYİĞİT,57.0,4,,,,,,49.0,8.54,0,0.0
+2026-12-15-Adana Yeşiloba Hipodromu-2,2026-12-15,2,Adana Yeşiloba Hipodromu,1200.0,KING SERGEN,AHMET ÇELİK,ABDULLAH ÇİFTÇİ,60.0,6,47.5,37.0,37.0,,64.0,25.0,15.23,2,26.0
+2026-12-15-Adana Yeşiloba Hipodromu-2,2026-12-15,2,Adana Yeşiloba Hipodromu,1200.0,LION STROM,MERT ALİ SOLMAZ,SERHAT ALTUNDAĞ,57.0,5,,,,,,49.0,5.41,0,0.0
+2026-12-15-Adana Yeşiloba Hipodromu-2,2026-12-15,2,Adana Yeşiloba Hipodromu,1200.0,PIER QUEEN,BURHAN KILINÇ,UMUT ÇİÇEK,55.0,3,,,,,,65.0,30.01,0,0.0
+2026-12-15-Adana Yeşiloba Hipodromu-2,2026-12-15,2,Adana Yeşiloba Hipodromu,1200.0,SILENT DEEP,SALİH ÇELİK,KAMİL ARDA,55.0,1,,,,,,65.0,6.75,0,0.0
+2026-12-15-Adana Yeşiloba Hipodromu-2,2026-12-15,2,Adana Yeşiloba Hipodromu,1200.0,SON OF SPARTACUS,MERT GÖKALP ARSLAN,ZÜLKÜF YILMAZ,57.0,8,21.667,46.0,15.333,,15.333,49.0,2.17,3,16.0
+2026-12-15-Adana Yeşiloba Hipodromu-2,2026-12-15,2,Adana Yeşiloba Hipodromu,1200.0,VEGVİSİR,MEHMET AKYAVUZ,VEYSEL TEKİN,57.0,2,20.0,14.0,14.0,,14.0,49.0,12.37,2,30.0
+2026-12-15-Adana Yeşiloba Hipodromu-3,2026-12-15,3,Adana Yeşiloba Hipodromu,1300.0,AKBAŞLI,TAMER BALİ,AVNİ KARAKUŞ,54.0,10,,,,,,61.333,1.12,0,0.0
+2026-12-15-Adana Yeşiloba Hipodromu-3,2026-12-15,3,Adana Yeşiloba Hipodromu,1300.0,BEŞPINAR,MEHMET AKYAVUZ,CASIM KATI,60.0,9,,,,,,13.333,13.61,0,36.0
+2026-12-15-Adana Yeşiloba Hipodromu-3,2026-12-15,3,Adana Yeşiloba Hipodromu,1300.0,BİLGÜ,ROJHAT KURT,CASIM KATI,55.0,11,5.0,,0.0,,0.0,53.333,2.95,2,38.0
+2026-12-15-Adana Yeşiloba Hipodromu-3,2026-12-15,3,Adana Yeşiloba Hipodromu,1300.0,HÜKÜMDAR ATLI,MEHMET TAHA COŞKUN,MEHMET ARSLAN,53.0,7,,,,,,69.333,46.43,0,41.0
+2026-12-15-Adana Yeşiloba Hipodromu-3,2026-12-15,3,Adana Yeşiloba Hipodromu,1300.0,KARA ALEV,SERHAT ÇELİK,RAMAZAN KAYA,55.0,8,62.5,46.0,55.0,,64.0,53.333,4.51,2,37.0
+2026-12-15-Adana Yeşiloba Hipodromu-3,2026-12-15,3,Adana Yeşiloba Hipodromu,1300.0,MAHPAREM,MURAT AKDAĞ,MEHMET ÇELİK,52.0,4,25.0,28.0,14.0,,14.0,77.333,1.55,2,24.0
+2026-12-15-Adana Yeşiloba Hipodromu-3,2026-12-15,3,Adana Yeşiloba Hipodromu,1300.0,MAKBUŞ,MÜSLÜM ÇELİK,SEİT KAN,59.0,5,5.0,,0.0,,0.0,21.333,8.78,2,37.0
+2026-12-15-Adana Yeşiloba Hipodromu-3,2026-12-15,3,Adana Yeşiloba Hipodromu,1300.0,TALİHLİ KIZ,MERT UYAR,RAMAZAN TAŞDELEN,53.0,2,60.0,,52.0,,,69.333,1.57,3,37.0
+2026-12-15-Adana Yeşiloba Hipodromu-3,2026-12-15,3,Adana Yeşiloba Hipodromu,1300.0,VARTUHİM,MEHMET ALİ AKGÖBEK,SÜLEYMAN KARAKEÇİLİ,57.0,6,,,,,,37.333,3.64,0,30.0
+2026-12-15-Adana Yeşiloba Hipodromu-3,2026-12-15,3,Adana Yeşiloba Hipodromu,1300.0,ZÜMRÜTCAN,SALİH ÇELİK,YUNUS TUNCAY,57.0,1,20.0,14.0,14.0,,14.0,37.333,6.02,2,38.0
+2026-12-15-Adana Yeşiloba Hipodromu-3,2026-12-15,3,Adana Yeşiloba Hipodromu,1300.0,ÖZERSOY,KEREM CAN ABİŞ,YUSUF KAYA,56.0,3,0.0,0.0,0.0,,0.0,45.333,8.28,1,45.0
+2026-12-15-Adana Yeşiloba Hipodromu-3,2026-12-15,3,Adana Yeşiloba Hipodromu,1300.0,İLTER,MERT GÖKALP ARSLAN,MÜSLÜM YARDIMCI,54.0,12,10.0,0.0,0.0,,0.0,61.333,1.54,1,15.0
+2026-12-15-Adana Yeşiloba Hipodromu-4,2026-12-15,4,Adana Yeşiloba Hipodromu,2000.0,ARAMİTH,SALİH ÇELİK,HASAN TEKİNALP,60.0,3,0.0,,0.0,,,21.5,3.9,1,66.0
+2026-12-15-Adana Yeşiloba Hipodromu-4,2026-12-15,4,Adana Yeşiloba Hipodromu,2000.0,BLUE RANSOM,ÖZCAN YILDIRIM,HASAN TEKİNALP,58.5,1,40.0,28.0,28.0,,28.0,33.5,18.15,1,67.0
+2026-12-15-Adana Yeşiloba Hipodromu-4,2026-12-15,4,Adana Yeşiloba Hipodromu,2000.0,DİNAMİT KIZ,MEHMET TAHA COŞKUN,MUSTAFA ÖZYİĞİT,53.5,2,31.667,0.0,0.0,,0.0,73.5,5.09,3,61.0
+2026-12-15-Adana Yeşiloba Hipodromu-4,2026-12-15,4,Adana Yeşiloba Hipodromu,2000.0,DİPLOMAT ZAFER,SERHAT ÇELİK,HÜSEYİN TEKİNALP,58.0,6,62.5,,,,10.0,37.5,8.3,2,72.0
+2026-12-15-Adana Yeşiloba Hipodromu-4,2026-12-15,4,Adana Yeşiloba Hipodromu,2000.0,MERT KHAN,MÜSLÜM ÇELİK,YUNUS TUNCAY,52.0,5,55.0,46.0,46.0,46.0,46.0,85.5,17.64,1,46.0
+2026-12-15-Adana Yeşiloba Hipodromu-4,2026-12-15,4,Adana Yeşiloba Hipodromu,2000.0,MY SON NADİR,MEHMET KESKİN,RAMAZAN TAŞDELEN,52.5,4,20.0,14.0,0.0,,14.0,81.5,27.48,2,51.0
+2026-12-15-Adana Yeşiloba Hipodromu-4,2026-12-15,4,Adana Yeşiloba Hipodromu,2000.0,SECRET MAN,MEHMET AKYAVUZ,ERDAL AKYAVUZ,63.0,8,63.75,82.0,82.0,82.0,61.5,0.0,14.95,4,72.0
+2026-12-15-Adana Yeşiloba Hipodromu-4,2026-12-15,4,Adana Yeşiloba Hipodromu,2000.0,TURBO FANI,MEHMET ALİ AKGÖBEK,YUNUS TUNCAY,54.0,7,25.0,,,,10.0,69.5,3.05,1,54.0
+2026-12-15-Adana Yeşiloba Hipodromu-5,2026-12-15,5,Adana Yeşiloba Hipodromu,1400.0,BİZON,MEHMET AKYAVUZ,EMEL PUL,58.0,4,,,,,,50.0,14.04,0,77.0
+2026-12-15-Adana Yeşiloba Hipodromu-5,2026-12-15,5,Adana Yeşiloba Hipodromu,1400.0,CANİKLİ BEYLER,MERT GÖKALP ARSLAN,HASAN YILDIRIM,56.0,5,,,,,,66.0,11.16,0,76.0
+2026-12-15-Adana Yeşiloba Hipodromu-5,2026-12-15,5,Adana Yeşiloba Hipodromu,1400.0,DESRUCTOR,VEDAT ABİŞ,UĞUR KULAK,60.0,1,,,,,,34.0,14.2,0,69.0
+2026-12-15-Adana Yeşiloba Hipodromu-5,2026-12-15,5,Adana Yeşiloba Hipodromu,1400.0,MAMDANI,MÜSLÜM ÇELİK,YUSUF CAN KARATOPRAK,58.0,2,40.0,,28.0,,28.0,50.0,3.66,1,52.0
+2026-12-15-Adana Yeşiloba Hipodromu-5,2026-12-15,5,Adana Yeşiloba Hipodromu,1400.0,MASTER OF RACE,ÖZCAN YILDIRIM,İSMET TEKİNALP,61.0,8,70.0,,64.0,46.0,64.0,26.0,16.61,2,82.0
+2026-12-15-Adana Yeşiloba Hipodromu-5,2026-12-15,5,Adana Yeşiloba Hipodromu,1400.0,MY BOY GÖKSU,MEHMET TAHA COŞKUN,SABİT EREN,58.0,7,0.0,0.0,0.0,,0.0,50.0,2.04,2,51.0
+2026-12-15-Adana Yeşiloba Hipodromu-5,2026-12-15,5,Adana Yeşiloba Hipodromu,1400.0,OĞLUM GALİBEY,MERT ALİ SOLMAZ,SEİT KAN,55.0,3,51.25,,34.0,,41.5,74.0,4.11,4,76.0
+2026-12-15-Adana Yeşiloba Hipodromu-5,2026-12-15,5,Adana Yeşiloba Hipodromu,1400.0,SERAHİRA,SALİH ÇELİK,İLKER KÖROĞLU,58.0,9,,,,,,50.0,12.88,0,77.0
+2026-12-15-Adana Yeşiloba Hipodromu-5,2026-12-15,5,Adana Yeşiloba Hipodromu,1400.0,TELGRAF,AHMET ÇELİK,ENVER KOÇAK,58.0,6,100.0,100.0,100.0,,,50.0,21.29,2,84.0
+2026-12-15-Adana Yeşiloba Hipodromu-6,2026-12-15,6,Adana Yeşiloba Hipodromu,2000.0,BOĞAZİÇİ BEYİ,ÖZCAN YILDIRIM,İSMET TEKİNALP,58.0,2,0.0,,,,0.0,26.0,38.45,1,59.0
+2026-12-15-Adana Yeşiloba Hipodromu-6,2026-12-15,6,Adana Yeşiloba Hipodromu,2000.0,KÜLÜNÇE BEYİ,MÜSLÜM ÇELİK,HÜSEYİN TEKİNALP,55.0,4,,,,,,50.0,7.42,0,31.0
+2026-12-15-Adana Yeşiloba Hipodromu-6,2026-12-15,6,Adana Yeşiloba Hipodromu,2000.0,SERPENÇE,ROJHAT KURT,MEHMET DAŞ,58.0,3,12.5,10.0,10.0,,,26.0,20.74,2,69.0
+2026-12-15-Adana Yeşiloba Hipodromu-6,2026-12-15,6,Adana Yeşiloba Hipodromu,2000.0,TEPELİ,VEDAT ABİŞ,HASAN YILDIRIM,55.0,1,,,,,,50.0,30.28,0,55.0
+2026-12-15-Adana Yeşiloba Hipodromu-6,2026-12-15,6,Adana Yeşiloba Hipodromu,2000.0,VETCİHAN,MERT UYAR,MEHMET GÜNEŞ,52.0,5,41.667,36.667,55.0,,36.667,74.0,1.29,3,34.0
+2026-12-15-Adana Yeşiloba Hipodromu-6,2026-12-15,6,Adana Yeşiloba Hipodromu,2000.0,YOSUNKAYA,MEHMET TAHA COŞKUN,RAMAZAN KAYA,52.0,6,,,,,,74.0,1.81,0,34.0
+2026-12-15-Adana Yeşiloba Hipodromu-7,2026-12-15,7,Adana Yeşiloba Hipodromu,1200.0,BALTAZARR,ÖZCAN YILDIRIM,HASAN YILDIRIM,57.0,1,,,,,,52.286,24.21,0,28.0
+2026-12-15-Adana Yeşiloba Hipodromu-7,2026-12-15,7,Adana Yeşiloba Hipodromu,1200.0,LET IT BE,MÜSLÜM ÇELİK,UMUT ÇİÇEK,57.0,2,,,,,,52.286,11.53,0,0.0
+2026-12-15-Adana Yeşiloba Hipodromu-7,2026-12-15,7,Adana Yeşiloba Hipodromu,1200.0,LO SIENTO BB,MEHMET ALİ AKGÖBEK,HÜSEYİN SUNKAR,60.0,6,85.0,82.0,82.0,82.0,82.0,28.286,7.47,1,33.0
+2026-12-15-Adana Yeşiloba Hipodromu-7,2026-12-15,7,Adana Yeşiloba Hipodromu,1200.0,RAZOR GIRL,KEREM CAN ABİŞ,ERTAN ACER,53.0,4,,,,,,84.286,1.13,0,0.0
+2026-12-15-Adana Yeşiloba Hipodromu-7,2026-12-15,7,Adana Yeşiloba Hipodromu,1200.0,ROMAN HAN,MEHMET AKYAVUZ,HASAN YILDIRIM,57.0,3,,,,,,52.286,13.14,0,32.0
+2026-12-15-Adana Yeşiloba Hipodromu-7,2026-12-15,7,Adana Yeşiloba Hipodromu,1200.0,STAR FACE,MERT GÖKALP ARSLAN,MUSTAFA ÖZYİĞİT,57.0,5,,,,,,52.286,6.77,0,23.0
+2026-12-15-Adana Yeşiloba Hipodromu-7,2026-12-15,7,Adana Yeşiloba Hipodromu,1200.0,TEMERARIO,SALİH ÇELİK,HÜSEYİN SUNKAR,60.0,7,0.0,,0.0,,,28.286,3.47,1,30.0
+2026-12-15-Adana Yeşiloba Hipodromu-8,2026-12-15,8,Adana Yeşiloba Hipodromu,1200.0,ASIL OĞUL,KEREM CAN ABİŞ,RAMAZAN KAYA,57.0,5,,,,,,65.273,9.4,0,50.0
+2026-12-15-Adana Yeşiloba Hipodromu-8,2026-12-15,8,Adana Yeşiloba Hipodromu,1200.0,EFRUZKIZI,MEHMET TAHA COŞKUN,AYHAN DİNÇ,57.0,7,12.5,28.0,14.0,,28.0,65.273,7.57,4,51.0
+2026-12-15-Adana Yeşiloba Hipodromu-8,2026-12-15,8,Adana Yeşiloba Hipodromu,1200.0,GAZNELİ,ÖZGÜR ORDU,MEHMET ARSLAN,63.0,4,41.667,0.0,,,0.0,17.273,2.34,3,63.0
+2026-12-15-Adana Yeşiloba Hipodromu-8,2026-12-15,8,Adana Yeşiloba Hipodromu,1200.0,GÜLÜMSE BİRAZ,MURAT AKDAĞ,YUSUF KAYA,54.0,11,55.0,64.0,46.0,,46.0,89.273,7.03,4,45.0
+2026-12-15-Adana Yeşiloba Hipodromu-8,2026-12-15,8,Adana Yeşiloba Hipodromu,1200.0,GÜVENABİ,İLKER AKIN,RECEP BECENE,57.0,6,3.333,,0.0,,,65.273,8.55,3,50.0
+2026-12-15-Adana Yeşiloba Hipodromu-8,2026-12-15,8,Adana Yeşiloba Hipodromu,1200.0,GÜZELMİNE,SERHAT ÇELİK,SÜLEYMAN KARAKEÇİLİ,61.5,8,50.0,50.0,50.0,,50.0,29.273,19.8,2,60.0
+2026-12-15-Adana Yeşiloba Hipodromu-8,2026-12-15,8,Adana Yeşiloba Hipodromu,1200.0,KRAKEN,ROJHAT KURT,HASAN YILDIRIM,61.0,3,100.0,,,,,33.273,20.63,1,59.0
+2026-12-15-Adana Yeşiloba Hipodromu-8,2026-12-15,8,Adana Yeşiloba Hipodromu,1200.0,LAVİSTAKAYA,DOĞUKAN KONUK,MEVLÜT TEK,61.0,10,42.5,,82.0,,,33.273,1.3,2,58.0
+2026-12-15-Adana Yeşiloba Hipodromu-8,2026-12-15,8,Adana Yeşiloba Hipodromu,1200.0,ODABAŞI,MEHMET ÇELİK,ADNAN POLAT,62.5,9,37.5,10.0,64.0,,18.667,21.273,5.94,4,61.0
+2026-12-15-Adana Yeşiloba Hipodromu-8,2026-12-15,8,Adana Yeşiloba Hipodromu,1200.0,SEVDA MEVSİMİ,TAMER BALİ,RAMAZAN KAYA,60.0,1,70.0,,,,64.0,41.273,5.92,2,57.0
+2026-12-15-Adana Yeşiloba Hipodromu-8,2026-12-15,8,Adana Yeşiloba Hipodromu,1200.0,ÇELİK PARÇASI,MERT UYAR,YUNUS TUNCAY,54.0,2,36.667,30.667,64.0,,30.667,89.273,11.53,3,45.0
+2026-12-15-Antalya Hipodromu-1,2026-12-15,1,Antalya Hipodromu,2000.0,AKLIMCAN,ONUR YILDIZ,KIVANÇ KINAY,55.5,4,0.0,0.0,,,0.0,70.571,0.0,1,84.0
+2026-12-15-Antalya Hipodromu-1,2026-12-15,1,Antalya Hipodromu,2000.0,ANKA ATEŞİ,RECEP KETME,İZZET TURAN,59.5,3,27.5,,23.0,,,38.571,0.0,2,85.0
+2026-12-15-Antalya Hipodromu-1,2026-12-15,1,Antalya Hipodromu,2000.0,AĞASAÇAN,MAHMUT TURAN,İZZET TURAN,59.5,7,100.0,,,,,38.571,0.0,1,62.0
+2026-12-15-Antalya Hipodromu-1,2026-12-15,1,Antalya Hipodromu,2000.0,CİHANA BEDEL,GÖRKEM ÖZÇELİK,ÇETİN ARSLAN,59.5,1,35.0,,32.0,,32.0,38.571,0.0,2,87.0
+2026-12-15-Antalya Hipodromu-1,2026-12-15,1,Antalya Hipodromu,2000.0,ERSOYHAN,BEKİR MERT MIRIK,SERVET CEYLAN,57.5,5,,,,,,54.571,0.0,0,45.0
+2026-12-15-Antalya Hipodromu-1,2026-12-15,1,Antalya Hipodromu,2000.0,KÖKŞUBAR,AKIN SÖZEN,HASAN ALTUNBAŞ,59.5,6,,,,,,38.571,0.0,0,67.0
+2026-12-15-Antalya Hipodromu-1,2026-12-15,1,Antalya Hipodromu,2000.0,NALDÖKEN AĞASI,UĞUR TEMUR,TOLGA SÜSLÜ,55.5,2,0.0,0.0,0.0,,0.0,70.571,0.0,2,39.0
+2026-12-15-Antalya Hipodromu-2,2026-12-15,2,Antalya Hipodromu,1400.0,ALL THE STARS,TOLGA YILDIZ,KENAN KORKMAZ,59.0,7,46.667,,42.667,64.0,,36.667,3.37,3,31.0
+2026-12-15-Antalya Hipodromu-2,2026-12-15,2,Antalya Hipodromu,1400.0,ANATOLIAN SEA,SERKAN YILDIZ,MEHMET KANAT,57.0,11,0.0,0.0,0.0,,0.0,52.667,0.77,1,9.0
+2026-12-15-Antalya Hipodromu-2,2026-12-15,2,Antalya Hipodromu,1400.0,AURORA NOVA,ADEM CEYLAN,ALİ RIZA YILDIZ,58.0,5,47.5,,37.0,,,44.667,19.9,2,31.0
+2026-12-15-Antalya Hipodromu-2,2026-12-15,2,Antalya Hipodromu,1400.0,MAGIC SURPRISE,BEKİR MERT MIRIK,SEÇKİN YANIK,59.0,2,62.5,,55.0,28.0,28.0,36.667,20.97,2,35.0
+2026-12-15-Antalya Hipodromu-2,2026-12-15,2,Antalya Hipodromu,1400.0,SEPTEMBER FALL,GÖRKEM ÖZÇELİK,ALİ RIZA YILDIZ,57.0,12,,,,,,52.667,1.12,0,0.0
+2026-12-15-Antalya Hipodromu-2,2026-12-15,2,Antalya Hipodromu,1400.0,SHA CARRI,AKIN SÖZEN,MÜSLÜM DOLAK,57.0,4,27.5,,23.0,,32.0,52.667,6.01,4,30.0
+2026-12-15-Antalya Hipodromu-2,2026-12-15,2,Antalya Hipodromu,1400.0,SILENT ALLIANCE,ADEM ASLAN,AHMET SEYFİ,57.0,6,40.0,28.0,28.0,28.0,28.0,52.667,8.85,1,19.0
+2026-12-15-Antalya Hipodromu-2,2026-12-15,2,Antalya Hipodromu,1400.0,TATLI AKYÜZ,AYHAN KURŞUN,ULVİ YOĞURTCU,60.0,8,50.0,,40.0,,,28.667,5.88,3,32.0
+2026-12-15-Antalya Hipodromu-2,2026-12-15,2,Antalya Hipodromu,1400.0,VOOSİGYN,MEHMET NURİ SUNKAR,SEVGİ BEKTAŞ,57.0,10,,,,,,52.667,1.66,0,0.0
+2026-12-15-Antalya Hipodromu-2,2026-12-15,2,Antalya Hipodromu,1400.0,WARDEN OF ROMANCE,MEHMET SALİH ÇELİK,SEÇKİN YANIK,57.0,3,,,,,,52.667,3.26,0,31.0
+2026-12-15-Antalya Hipodromu-2,2026-12-15,2,Antalya Hipodromu,1400.0,YÜKSEL BAŞKAN,NURETTİN ŞEN,ULVİ YOĞURTCU,57.0,1,,,,,,52.667,26.07,0,0.0
+2026-12-15-Antalya Hipodromu-2,2026-12-15,2,Antalya Hipodromu,1400.0,ÇİKOK POWER,ÇAĞLAR TAŞCI,TUNCAY ATEŞ,53.0,9,0.0,,0.0,,0.0,84.667,2.15,2,16.0
+2026-12-15-Antalya Hipodromu-3,2026-12-15,3,Antalya Hipodromu,1400.0,BELLA FIGLIA,BEKİR MERT MIRIK,NİHAT YILDIRIM,57.0,5,,,,,,45.077,15.31,0,32.0
+2026-12-15-Antalya Hipodromu-3,2026-12-15,3,Antalya Hipodromu,1400.0,CARITA LINDA,AKIN SÖZEN,MÜSLÜM DOLAK,57.0,4,85.0,82.0,82.0,82.0,82.0,45.077,24.01,1,32.0
+2026-12-15-Antalya Hipodromu-3,2026-12-15,3,Antalya Hipodromu,1400.0,CLOVE,ERHAN AKTUĞ,OZAN BULUT,57.0,3,,,,,,45.077,8.49,0,20.0
+2026-12-15-Antalya Hipodromu-3,2026-12-15,3,Antalya Hipodromu,1400.0,DRAGON STAR,MEHMET NURİ SUNKAR,RAMAZAN BARMAN,57.0,13,10.0,,0.0,,,45.077,0.52,1,8.0
+2026-12-15-Antalya Hipodromu-3,2026-12-15,3,Antalya Hipodromu,1400.0,ELLİBİR,BERKAY BÜLBÜL,ORHAN BOZYEL,53.0,10,,,,,,77.077,4.54,0,0.0
+2026-12-15-Antalya Hipodromu-3,2026-12-15,3,Antalya Hipodromu,1400.0,HEBUBA,ATAKAN VURAL,ALİ KARATOPRAK,53.0,12,,,,,,77.077,0.28,0,7.0
+2026-12-15-Antalya Hipodromu-3,2026-12-15,3,Antalya Hipodromu,1400.0,KANERA,AYHAN KURŞUN,TOLGA SÜSLÜ,57.0,6,,,,,,45.077,17.41,0,0.0
+2026-12-15-Antalya Hipodromu-3,2026-12-15,3,Antalya Hipodromu,1400.0,LADY ESRA,ADEM ASLAN,ORHAN BOZYEL,57.0,7,,,,,,45.077,1.41,0,0.0
+2026-12-15-Antalya Hipodromu-3,2026-12-15,3,Antalya Hipodromu,1400.0,LADY SURVIVOR,GÖRKEM ÖZÇELİK,FEHMİ DİZDAROĞLU,57.0,8,,,,,,45.077,1.63,0,0.0
+2026-12-15-Antalya Hipodromu-3,2026-12-15,3,Antalya Hipodromu,1400.0,SINISTRA DERMAN,NURETTİN ŞEN,HASAN ALTUNBAŞ,57.0,2,55.0,,46.0,,46.0,45.077,3.34,1,23.0
+2026-12-15-Antalya Hipodromu-3,2026-12-15,3,Antalya Hipodromu,1400.0,SKY DAY,MEHMET SALİH ÇELİK,VEYSEL AKBAŞ,57.0,9,,,,,,45.077,9.49,0,0.0
+2026-12-15-Antalya Hipodromu-3,2026-12-15,3,Antalya Hipodromu,1400.0,WELL SUPPORTED,ONUR YILDIZ,ARZU KILIÇ,59.0,1,85.0,,82.0,,82.0,29.077,13.28,1,36.0
+2026-12-15-Antalya Hipodromu-3,2026-12-15,3,Antalya Hipodromu,1400.0,YILDIZLAR PRENSESİ,ADEM CEYLAN,ALİ RIZA YILDIZ,55.0,11,,,,,,61.077,0.3,0,7.0
+2026-12-15-Antalya Hipodromu-4,2026-12-15,4,Antalya Hipodromu,1400.0,ALCANBERK,ERHAN AKTUĞ,MURAT ALAÇAM,59.0,10,62.5,,55.0,82.0,,27.2,10.79,2,54.0
+2026-12-15-Antalya Hipodromu-4,2026-12-15,4,Antalya Hipodromu,1400.0,ANKARA GÜZELİ,MEHMET NURİ SUNKAR,İSMAİL ÇEÇAN,58.0,5,0.0,,0.0,0.0,0.0,35.2,3.59,1,52.0
+2026-12-15-Antalya Hipodromu-4,2026-12-15,4,Antalya Hipodromu,1400.0,ARDAPAŞA,ONUR YILDIZ,MEHMET KANAT,57.0,9,10.0,,0.0,,,43.2,3.72,1,50.0
+2026-12-15-Antalya Hipodromu-4,2026-12-15,4,Antalya Hipodromu,1400.0,BALKIZIM,MEHMET SALİH ÇELİK,AYKUT ECEVİT BAŞ,57.5,3,,,,,,39.2,19.8,0,51.0
+2026-12-15-Antalya Hipodromu-4,2026-12-15,4,Antalya Hipodromu,1400.0,PARSIBEY,GÖRKEM ÖZÇELİK,UĞUR ARSLAN,54.5,2,25.0,,14.0,,,63.2,16.85,2,45.0
+2026-12-15-Antalya Hipodromu-4,2026-12-15,4,Antalya Hipodromu,1400.0,SEYYARETAY,MURAT KEÇECİ,ESER YILDIRIM,57.0,7,41.25,0.0,34.5,,34.5,43.2,4.56,4,50.0
+2026-12-15-Antalya Hipodromu-4,2026-12-15,4,Antalya Hipodromu,1400.0,STARŞAH,AYHAN KURŞUN,ALİ KARATOPRAK,59.5,4,,,,,,23.2,21.6,0,55.0
+2026-12-15-Antalya Hipodromu-4,2026-12-15,4,Antalya Hipodromu,1400.0,URFA BEYİ,UĞUR TEMUR,SEVGİ BEKTAŞ,52.0,6,25.0,,10.0,,,83.2,5.59,1,38.0
+2026-12-15-Antalya Hipodromu-4,2026-12-15,4,Antalya Hipodromu,1400.0,YAYLA ÇİÇEĞİ,AKIN SÖZEN,MÜSLÜM DOLAK,56.0,8,33.333,0.0,33.333,0.0,50.0,51.2,6.53,3,48.0
+2026-12-15-Antalya Hipodromu-4,2026-12-15,4,Antalya Hipodromu,1400.0,ÇAĞIM,RÜZGAR YILDIZ,ENGİN ALTIN,51.0,1,0.0,,0.0,,,91.2,6.97,1,38.0
+2026-12-15-Antalya Hipodromu-5,2026-12-15,5,Antalya Hipodromu,2100.0,AKBELHAN,ERHAN AKTUĞ,SEVGİ BEKTAŞ,59.5,3,,,,,,46.8,2.92,0,80.0
+2026-12-15-Antalya Hipodromu-5,2026-12-15,5,Antalya Hipodromu,2100.0,ASLAN YAĞIZ,MAHMUT TURAN,ALİ KARATOPRAK,59.5,9,,,,,,46.8,0.48,0,90.0
+2026-12-15-Antalya Hipodromu-5,2026-12-15,5,Antalya Hipodromu,2100.0,AZERBAYCANLI,TOLGA YILDIZ,ŞAHİN İPEK,59.5,7,5.0,,0.0,,,46.8,2.31,2,89.0
+2026-12-15-Antalya Hipodromu-5,2026-12-15,5,Antalya Hipodromu,2100.0,BEYAZIŞIK,MEHMET SALİH ÇELİK,TAMER OĞUZHAN KARA,59.5,5,70.0,,64.0,64.0,,46.8,28.63,1,108.0
+2026-12-15-Antalya Hipodromu-5,2026-12-15,5,Antalya Hipodromu,2100.0,BOĞAZ ÇOCUĞU,AKIN SÖZEN,MEHMET TEKİNALP,59.5,10,25.0,,10.0,10.0,,46.8,6.6,1,102.0
+2026-12-15-Antalya Hipodromu-5,2026-12-15,5,Antalya Hipodromu,2100.0,ERKŞAN,GÖRKEM ÖZÇELİK,UĞUR ARSLAN,59.5,2,70.0,,46.0,,,46.8,7.34,2,98.0
+2026-12-15-Antalya Hipodromu-5,2026-12-15,5,Antalya Hipodromu,2100.0,KRALKARINCA,AYHAN KURŞUN,HAKAN YÜZBAŞI,59.5,1,100.0,,100.0,,100.0,46.8,38.59,1,107.0
+2026-12-15-Antalya Hipodromu-5,2026-12-15,5,Antalya Hipodromu,2100.0,MUZATCAN,ONUR YILDIZ,KIVANÇ KINAY,59.5,6,10.0,,,,,46.8,1.75,1,99.0
+2026-12-15-Antalya Hipodromu-5,2026-12-15,5,Antalya Hipodromu,2100.0,OLGUN VEDAT,DENİZ YILDIZ,MEHMET AKKUŞ,57.5,8,10.0,0.0,0.0,,0.0,62.8,0.97,1,74.0
+2026-12-15-Antalya Hipodromu-5,2026-12-15,5,Antalya Hipodromu,2100.0,ŞAHLANTAY,BEKİR MERT MIRIK,TOLGA SÜSLÜ,57.5,4,50.0,,100.0,,50.0,62.8,10.41,2,94.0
+2026-12-15-Antalya Hipodromu-6,2026-12-15,6,Antalya Hipodromu,1400.0,CENTURIES VICTORY,ÇAĞLAR TAŞCI,ENGİN ALTIN,52.0,4,55.0,28.0,64.0,,28.0,78.8,1.21,2,33.0
+2026-12-15-Antalya Hipodromu-6,2026-12-15,6,Antalya Hipodromu,1400.0,DORUKLAR BEYİ,TOLGA YILDIZ,TUNCAY ATEŞ,54.5,3,55.0,,46.0,,46.0,58.8,31.44,1,50.0
+2026-12-15-Antalya Hipodromu-6,2026-12-15,6,Antalya Hipodromu,1400.0,EL QUİMİCO,AKIN SÖZEN,MÜSLÜM DOLAK,58.0,9,0.0,,0.0,,,30.8,7.3,1,57.0
+2026-12-15-Antalya Hipodromu-6,2026-12-15,6,Antalya Hipodromu,1400.0,GOLDEN REIGN,RÜZGAR YILDIZ,RAMAZAN BARMAN,50.0,10,,,,,,94.8,2.62,0,40.0
+2026-12-15-Antalya Hipodromu-6,2026-12-15,6,Antalya Hipodromu,1400.0,KING MAHİR,SERKAN YILDIZ,MAHMUT DOĞAN,60.5,1,55.0,28.0,,,28.0,10.8,10.9,2,66.0
+2026-12-15-Antalya Hipodromu-6,2026-12-15,6,Antalya Hipodromu,1400.0,SENSEİ BAHA,MENNAN BAL,MAHMUT DOĞAN,52.0,7,,,,,,78.8,1.13,0,35.0
+2026-12-15-Antalya Hipodromu-6,2026-12-15,6,Antalya Hipodromu,1400.0,SÜPER ELOŞ,MEHMET SALİH ÇELİK,HÜSEYİN ATAŞ,57.0,8,41.25,46.0,41.0,,46.0,38.8,12.53,4,55.0
+2026-12-15-Antalya Hipodromu-6,2026-12-15,6,Antalya Hipodromu,1400.0,SİHİRLİ JOVANKA,RECEP KETME,ORHAN BOZYEL,60.5,5,85.0,82.0,,82.0,82.0,10.8,28.95,1,66.0
+2026-12-15-Antalya Hipodromu-6,2026-12-15,6,Antalya Hipodromu,1400.0,VAN KALESİ,MEHMET NURİ SUNKAR,İZZET TURAN,59.5,2,55.0,46.0,,,46.0,18.8,2.81,1,60.0
+2026-12-15-Antalya Hipodromu-6,2026-12-15,6,Antalya Hipodromu,1400.0,YOU GOT THIS,SAMETCAN YAZICIOĞLU,SEÇKİN YANIK,52.0,6,,,,,,78.8,1.13,0,39.0
+2026-12-15-Antalya Hipodromu-7,2026-12-15,7,Antalya Hipodromu,2100.0,AĞA HALİL,AYHAN KURŞUN,TOLGA SÜSLÜ,56.0,3,31.667,0.0,64.0,,0.0,44.154,14.23,3,47.0
+2026-12-15-Antalya Hipodromu-7,2026-12-15,7,Antalya Hipodromu,2100.0,BLACK RUBY,MURAT KEÇECİ,VEYSEL AKBAŞ,56.5,10,0.0,0.0,0.0,,0.0,40.154,2.79,1,48.0
+2026-12-15-Antalya Hipodromu-7,2026-12-15,7,Antalya Hipodromu,2100.0,DEEP OF ANCESTOR,SAMETCAN YAZICIOĞLU,HÜSEYİN ATAŞ,52.0,11,0.0,0.0,,,0.0,76.154,0.93,1,32.0
+2026-12-15-Antalya Hipodromu-7,2026-12-15,7,Antalya Hipodromu,2100.0,FIRE CROWN,BERKAY BÜLBÜL,BATUHAN TURGUL,50.0,6,,,,,,92.154,1.13,0,27.0
+2026-12-15-Antalya Hipodromu-7,2026-12-15,7,Antalya Hipodromu,2100.0,LORD SENTINEL,GÖRKEM ÖZÇELİK,ÖMER FARUK ÇEVİK,52.5,9,70.0,64.0,,,,72.154,8.96,1,44.0
+2026-12-15-Antalya Hipodromu-7,2026-12-15,7,Antalya Hipodromu,2100.0,MAEGELLE,MAHMUT TURAN,AYDIN DEMİRKIRAN,57.5,2,0.0,,,,,32.154,15.4,1,54.0
+2026-12-15-Antalya Hipodromu-7,2026-12-15,7,Antalya Hipodromu,2100.0,ROZERYA,RECEP KETME,FEHMİ DİZDAROĞLU,58.5,8,23.333,,,,,24.154,6.72,3,56.0
+2026-12-15-Antalya Hipodromu-7,2026-12-15,7,Antalya Hipodromu,2100.0,SHAERA,ATAKAN VURAL,KENAN KORKMAZ,50.0,13,50.0,0.0,,,0.0,92.154,0.93,2,41.0
+2026-12-15-Antalya Hipodromu-7,2026-12-15,7,Antalya Hipodromu,2100.0,SHEVCHENKO,ADEM CEYLAN,ALİ RIZA YILDIZ,61.0,4,,,,,,4.154,7.87,0,61.0
+2026-12-15-Antalya Hipodromu-7,2026-12-15,7,Antalya Hipodromu,2100.0,SILVEN,MEHMET SALİH ÇELİK,İSMAİL ÇEÇAN,53.5,1,63.75,82.0,41.0,,82.0,64.154,31.35,4,46.0
+2026-12-15-Antalya Hipodromu-7,2026-12-15,7,Antalya Hipodromu,2100.0,SOLİDO HERMANOS,SERKAN YILDIZ,VEYSEL AKBAŞ,59.0,5,0.0,,0.0,,,20.154,3.39,2,57.0
+2026-12-15-Antalya Hipodromu-7,2026-12-15,7,Antalya Hipodromu,2100.0,SOSAN,İBRAHİM SEFA SÖĞÜT,İZZET TURAN,52.0,7,31.667,10.0,,,37.0,76.154,3.17,3,31.0
+2026-12-15-Antalya Hipodromu-7,2026-12-15,7,Antalya Hipodromu,2100.0,YAMATAİ,ÇAĞLAR TAŞCI,KENAN KORKMAZ,60.0,12,40.0,,28.0,,,12.154,3.14,2,61.0
+2026-12-16-İstanbul Veliefendi Hipodromu-1,2026-12-16,1,İstanbul Veliefendi Hipodromu,2000.0,BRILLIANCE,RECEP KETME,ERGÜN USLU,52.0,7,,,,,,82.5,1.27,0,11.0
+2026-12-16-İstanbul Veliefendi Hipodromu-1,2026-12-16,1,İstanbul Veliefendi Hipodromu,2000.0,DANCING KING,ALİ KAÇMAZ,CEMİL TURAN,54.0,2,,,,,,66.5,28.13,0,47.0
+2026-12-16-İstanbul Veliefendi Hipodromu-1,2026-12-16,1,İstanbul Veliefendi Hipodromu,2000.0,DARKROK,ERHAN AKTUĞ,TEZCAN TAŞAR,59.0,6,25.0,10.0,,,10.0,26.5,4.1,1,57.0
+2026-12-16-İstanbul Veliefendi Hipodromu-1,2026-12-16,1,İstanbul Veliefendi Hipodromu,2000.0,DRAGON BREATH,ADEM ASLAN,GÜVEN GÖKÇE,57.0,3,100.0,,,,100.0,42.5,18.77,1,53.0
+2026-12-16-İstanbul Veliefendi Hipodromu-1,2026-12-16,1,İstanbul Veliefendi Hipodromu,2000.0,STORMER,GÖKHAN BEKTAŞ,YASİN DEMİRKIRAN,52.0,1,0.0,,,,,82.5,1.84,1,37.0
+2026-12-16-İstanbul Veliefendi Hipodromu-1,2026-12-16,1,İstanbul Veliefendi Hipodromu,2000.0,SWEET LADY,ENES ATLAMAZ,CEMİL TURAN,52.0,8,55.0,46.0,46.0,,46.0,82.5,9.56,1,27.0
+2026-12-16-İstanbul Veliefendi Hipodromu-1,2026-12-16,1,İstanbul Veliefendi Hipodromu,2000.0,VALTROX,VEDAT ABİŞ,TEZCAN TAŞAR,62.0,4,25.0,10.0,10.0,,10.0,2.5,20.51,1,63.0
+2026-12-16-İstanbul Veliefendi Hipodromu-1,2026-12-16,1,İstanbul Veliefendi Hipodromu,2000.0,VENUS DOOM,KAANCAN GÖKÇE,ERGÜN USLU,60.5,5,85.0,64.0,82.0,,82.0,14.5,12.26,2,64.0
+2026-12-16-İstanbul Veliefendi Hipodromu-2,2026-12-16,2,İstanbul Veliefendi Hipodromu,1500.0,AHMOZE,ALİ YILDIZ,KEREM BALTACI,55.0,4,,,,,,50.727,17.58,0,27.0
+2026-12-16-İstanbul Veliefendi Hipodromu-2,2026-12-16,2,İstanbul Veliefendi Hipodromu,1500.0,AHİADAM,MUHAMMED BARAN SUBAŞI,BARIŞ ÇAPKIN,53.0,7,,,,,,66.727,2.2,0,0.0
+2026-12-16-İstanbul Veliefendi Hipodromu-2,2026-12-16,2,İstanbul Veliefendi Hipodromu,1500.0,ALATON,GÖKHAN BEKTAŞ,TURGAY ÇEKİCİ,57.0,8,,,,,,34.727,0.71,0,0.0
+2026-12-16-İstanbul Veliefendi Hipodromu-2,2026-12-16,2,İstanbul Veliefendi Hipodromu,1500.0,BURUKHAN,BURAK AKÇAY,TUNCAY YILMAZ,57.0,5,,,,,,34.727,2.62,0,0.0
+2026-12-16-İstanbul Veliefendi Hipodromu-2,2026-12-16,2,İstanbul Veliefendi Hipodromu,1500.0,DEMİR VARGAS,EFE ALİ BAKICI,SEZEN GÜNAYDIN,50.0,9,0.0,,0.0,,,90.727,0.28,1,8.0
+2026-12-16-İstanbul Veliefendi Hipodromu-2,2026-12-16,2,İstanbul Veliefendi Hipodromu,1500.0,KARACA SELÇUK,VEDAT ABİŞ,CUMA GÜNEŞ,57.0,1,,,,,,34.727,12.4,0,0.0
+2026-12-16-İstanbul Veliefendi Hipodromu-2,2026-12-16,2,İstanbul Veliefendi Hipodromu,1500.0,KISRAĞINGÜCÜ,ZÜLFÜKAR AYDOĞDİ,AHMET NECDET HINÇ,51.0,11,,,,,,82.727,0.37,0,0.0
+2026-12-16-İstanbul Veliefendi Hipodromu-2,2026-12-16,2,İstanbul Veliefendi Hipodromu,1500.0,KORMAN ŞAH,AKIN SÖZEN,SABRİ BEKTAŞ,60.0,6,,,,,,10.727,48.52,0,34.0
+2026-12-16-İstanbul Veliefendi Hipodromu-2,2026-12-16,2,İstanbul Veliefendi Hipodromu,1500.0,MESUT REİS,YİĞİTCAN GÖKÇE,HAKAN DEMİRBAŞ,54.0,3,0.0,,0.0,,0.0,58.727,3.05,1,0.0
+2026-12-16-İstanbul Veliefendi Hipodromu-2,2026-12-16,2,İstanbul Veliefendi Hipodromu,1500.0,O BİR KARACA,GÖRKEM ÖZÇELİK,RASİM TETİK,57.0,2,,,,,,34.727,7.83,0,20.0
+2026-12-16-İstanbul Veliefendi Hipodromu-2,2026-12-16,2,İstanbul Veliefendi Hipodromu,1500.0,SAADIN IŞIĞI,ERHAN AKTUĞ,SADETTİN MUTLU,55.0,10,,,,,,50.727,3.8,0,0.0
+2026-12-16-İstanbul Veliefendi Hipodromu-3,2026-12-16,3,İstanbul Veliefendi Hipodromu,2000.0,ASRA İNAT,AKIN SÖZEN,MURAT AKKILIÇ,55.0,6,70.0,,64.0,64.0,,65.0,8.29,1,65.0
+2026-12-16-İstanbul Veliefendi Hipodromu-3,2026-12-16,3,İstanbul Veliefendi Hipodromu,2000.0,BELLICOSO,AYHAN KURŞUN,ZAFER TEMUÇİN,58.0,5,,,,,,41.0,13.44,0,84.0
+2026-12-16-İstanbul Veliefendi Hipodromu-3,2026-12-16,3,İstanbul Veliefendi Hipodromu,2000.0,BİKATİ,ALİ YILDIZ,SABRİ BEKTAŞ,55.0,2,,,,,,65.0,20.81,0,90.0
+2026-12-16-İstanbul Veliefendi Hipodromu-3,2026-12-16,3,İstanbul Veliefendi Hipodromu,2000.0,DRAGON RUNNER,MÜSLÜM ÇELİK,SARVEN ZADİK ATİLLA MİNASOĞLU,58.0,3,,,,,,41.0,11.52,0,71.0
+2026-12-16-İstanbul Veliefendi Hipodromu-3,2026-12-16,3,İstanbul Veliefendi Hipodromu,2000.0,GRANDE TEMPESTA,GÖRKEM ÖZÇELİK,MURAT AKKILIÇ,55.0,7,40.0,,28.0,,28.0,65.0,2.41,1,41.0
+2026-12-16-İstanbul Veliefendi Hipodromu-3,2026-12-16,3,İstanbul Veliefendi Hipodromu,2000.0,KOCAVEZİR,VEDAT ABİŞ,HALİS YILDIZ,60.0,1,70.0,64.0,64.0,,64.0,25.0,24.16,1,92.0
+2026-12-16-İstanbul Veliefendi Hipodromu-3,2026-12-16,3,İstanbul Veliefendi Hipodromu,2000.0,LION OF HONOUR,RECEP KETME,HASAN KAYA,58.0,4,41.667,,55.0,,36.667,41.0,18.94,3,94.0
+2026-12-16-İstanbul Veliefendi Hipodromu-3,2026-12-16,3,İstanbul Veliefendi Hipodromu,2000.0,MEADOW,MEHMET HARUN KAYACAN,ERGÜN USLU,56.0,8,,,,,,57.0,0.44,0,15.0
+2026-12-16-İstanbul Veliefendi Hipodromu-4,2026-12-16,4,İstanbul Veliefendi Hipodromu,1400.0,BEETHOVEN,ALİ KAÇMAZ,ERGÜN USLU,51.0,4,,,,,,86.5,18.36,0,37.0
+2026-12-16-İstanbul Veliefendi Hipodromu-4,2026-12-16,4,İstanbul Veliefendi Hipodromu,1400.0,BIG AVALANCHE,YİĞİTCAN GÖKÇE,YILMAZ ÖZTAŞ,60.0,7,0.0,0.0,,,0.0,14.5,1.9,1,61.0
+2026-12-16-İstanbul Veliefendi Hipodromu-4,2026-12-16,4,İstanbul Veliefendi Hipodromu,1400.0,BOLD RUNNER,AYHAN KURŞUN,GÖKMEN GÖKÇE,55.0,6,0.0,,,,0.0,54.5,3.92,1,47.0
+2026-12-16-İstanbul Veliefendi Hipodromu-4,2026-12-16,4,İstanbul Veliefendi Hipodromu,1400.0,DARMADUMAN,GÖKHAN YILDIZ,YILMAZ ÖZTAŞ,52.0,5,,,,,,78.5,10.16,0,41.0
+2026-12-16-İstanbul Veliefendi Hipodromu-4,2026-12-16,4,İstanbul Veliefendi Hipodromu,1400.0,MISS CALIFORNIA,ALİ YILDIZ,SABRİ BEKTAŞ,57.5,3,85.0,,82.0,,82.0,34.5,13.43,1,52.0
+2026-12-16-İstanbul Veliefendi Hipodromu-4,2026-12-16,4,İstanbul Veliefendi Hipodromu,1400.0,NOX ATRA,BERKAY BÜLBÜL,MAHMUT BAYKARA,60.0,1,,,,,,14.5,6.07,0,61.0
+2026-12-16-İstanbul Veliefendi Hipodromu-4,2026-12-16,4,İstanbul Veliefendi Hipodromu,1400.0,THIEF IN MARRAKESH,HALİS KARATAŞ,CEM FİLİKSAÇ,57.0,2,,,,,,38.5,41.85,0,51.0
+2026-12-16-İstanbul Veliefendi Hipodromu-4,2026-12-16,4,İstanbul Veliefendi Hipodromu,1400.0,ŞAHİKA MARA,ZÜLFÜKAR KARABULUT,METİN TEKDOĞAN,52.0,8,47.5,0.0,82.0,41.0,41.0,78.5,0.7,2,33.0
+2026-12-16-İstanbul Veliefendi Hipodromu-5,2026-12-16,5,İstanbul Veliefendi Hipodromu,1500.0,ALLER YILDIZI,AKIN SÖZEN,SABRİ BEKTAŞ,57.0,4,,,,,,41.385,4.15,0,32.0
+2026-12-16-İstanbul Veliefendi Hipodromu-5,2026-12-16,5,İstanbul Veliefendi Hipodromu,1500.0,DEMİR KÜTÜK,MÜSLÜM ÇELİK,SABRİ BEKTAŞ,57.0,7,,,,,,41.385,13.37,0,27.0
+2026-12-16-İstanbul Veliefendi Hipodromu-5,2026-12-16,5,İstanbul Veliefendi Hipodromu,1500.0,GÜNDOĞAR,VEDAT ABİŞ,CEMİL TURAN,57.0,11,,,,,,41.385,8.27,0,0.0
+2026-12-16-İstanbul Veliefendi Hipodromu-5,2026-12-16,5,İstanbul Veliefendi Hipodromu,1500.0,GÜNEŞÇEKER,ADEM ASLAN,VELAT KARAKUŞ,55.0,6,,,,,,57.385,8.41,0,31.0
+2026-12-16-İstanbul Veliefendi Hipodromu-5,2026-12-16,5,İstanbul Veliefendi Hipodromu,1500.0,MAVİ HAKAN,ERAY ÇİZİK,CUMA GÜNEŞ,57.0,1,10.0,,0.0,,0.0,41.385,7.03,1,30.0
+2026-12-16-İstanbul Veliefendi Hipodromu-5,2026-12-16,5,İstanbul Veliefendi Hipodromu,1500.0,MİMOZA,ALİ YILDIZ,YILMAZ ÖZTAŞ,55.0,12,0.0,0.0,0.0,,0.0,57.385,2.57,1,28.0
+2026-12-16-İstanbul Veliefendi Hipodromu-5,2026-12-16,5,İstanbul Veliefendi Hipodromu,1500.0,NARENKA,GÖRKEM ÖZÇELİK,EKREM ÇİLEK,58.0,3,55.0,,46.0,,46.0,33.385,19.35,1,33.0
+2026-12-16-İstanbul Veliefendi Hipodromu-5,2026-12-16,5,İstanbul Veliefendi Hipodromu,1500.0,PARADOR,YİĞİTCAN GÖKÇE,MAHMUT BAYKARA,54.0,10,,,,,,65.385,0.52,0,0.0
+2026-12-16-İstanbul Veliefendi Hipodromu-5,2026-12-16,5,İstanbul Veliefendi Hipodromu,1500.0,SERT KOŞU,ONUR YILDIZ,NİHAT KAYA,57.0,9,0.0,,,,0.0,41.385,3.5,1,27.0
+2026-12-16-İstanbul Veliefendi Hipodromu-5,2026-12-16,5,İstanbul Veliefendi Hipodromu,1500.0,VANADYUM,BURAK AKÇAY,UĞUR TEMUÇİN,57.0,13,,,,,,41.385,1.37,0,0.0
+2026-12-16-İstanbul Veliefendi Hipodromu-5,2026-12-16,5,İstanbul Veliefendi Hipodromu,1500.0,YALKINOĞLU,RECEP KETME,MAHMUT PEKİN,54.0,8,10.0,,,,0.0,65.385,1.72,1,29.0
+2026-12-16-İstanbul Veliefendi Hipodromu-5,2026-12-16,5,İstanbul Veliefendi Hipodromu,1500.0,YARIKKAYA FIRTINASI,HÜSEYİN TURAN,HAKAN DEMİRBAŞ,55.0,5,40.0,,28.0,28.0,28.0,57.385,2.67,1,0.0
+2026-12-16-İstanbul Veliefendi Hipodromu-5,2026-12-16,5,İstanbul Veliefendi Hipodromu,1500.0,ÖZOĞUL,BERKANT GÖKÇE,GÖKMEN GÖKÇE,54.0,2,,,,,,65.385,27.06,0,34.0
+2026-12-16-İstanbul Veliefendi Hipodromu-6,2026-12-16,6,İstanbul Veliefendi Hipodromu,1300.0,ARCANE SOVEREIGN,ONUR ÖZTÜRK,AHMET ÖCAL,55.0,6,100.0,,100.0,100.0,100.0,66.0,1.16,1,40.0
+2026-12-16-İstanbul Veliefendi Hipodromu-6,2026-12-16,6,İstanbul Veliefendi Hipodromu,1300.0,ARISTOCAT,AKIN SÖZEN,SEDAT ÇİFTÇİ,57.0,1,,,,,,50.0,8.54,0,49.0
+2026-12-16-İstanbul Veliefendi Hipodromu-6,2026-12-16,6,İstanbul Veliefendi Hipodromu,1300.0,ATOMIC AGE,VEDAT ABİŞ,TEZCAN TAŞAR,59.0,3,,,,,,34.0,12.68,0,56.0
+2026-12-16-İstanbul Veliefendi Hipodromu-6,2026-12-16,6,İstanbul Veliefendi Hipodromu,1300.0,IMMOBILIARE,AYHAN KURŞUN,TARKAN ŞİT,57.0,5,,,,,,50.0,46.42,0,57.0
+2026-12-16-İstanbul Veliefendi Hipodromu-6,2026-12-16,6,İstanbul Veliefendi Hipodromu,1300.0,QUEEN ÇINAR,ERAY ÇİZİK,MEHMET ARICI,57.0,4,70.0,,64.0,,64.0,50.0,3.56,1,55.0
+2026-12-16-İstanbul Veliefendi Hipodromu-6,2026-12-16,6,İstanbul Veliefendi Hipodromu,1300.0,ROLLING STONE,HALİS KARATAŞ,MEHMET EMİN AVCI,59.0,2,,,,,,34.0,23.4,0,57.0
+2026-12-16-İstanbul Veliefendi Hipodromu-6,2026-12-16,6,İstanbul Veliefendi Hipodromu,1300.0,SHIMMER,ALİ YILDIZ,SEDAT ÇİFTÇİ,57.0,8,,,,,,50.0,1.93,0,47.0
+2026-12-16-İstanbul Veliefendi Hipodromu-6,2026-12-16,6,İstanbul Veliefendi Hipodromu,1300.0,WHITE CASTLE,MÜSLÜM ÇELİK,MAHMUT BAYKARA,55.0,7,,,,,,66.0,2.31,0,44.0
+2026-12-16-İstanbul Veliefendi Hipodromu-7,2026-12-16,7,İstanbul Veliefendi Hipodromu,1400.0,AYAZ DEFNE,YİĞİTCAN GÖKÇE,MEHMET ARICI,56.5,9,35.0,,32.0,,32.0,62.333,4.91,2,76.0
+2026-12-16-İstanbul Veliefendi Hipodromu-7,2026-12-16,7,İstanbul Veliefendi Hipodromu,1400.0,BEŞİR ÇAVUŞ,RECEP KETME,RAMAZAN KAYA,60.5,7,40.0,,30.0,28.0,30.667,30.333,5.69,4,84.0
+2026-12-16-İstanbul Veliefendi Hipodromu-7,2026-12-16,7,İstanbul Veliefendi Hipodromu,1400.0,CEMHAN,BERKAY BÜLBÜL,CUMA GÖNÜLTAŞ,59.5,1,10.0,,0.0,,,38.333,5.93,1,84.0
+2026-12-16-İstanbul Veliefendi Hipodromu-7,2026-12-16,7,İstanbul Veliefendi Hipodromu,1400.0,DESPOTLU,VEDAT ABİŞ,BETÜL YILDIRIM,56.5,3,55.0,,46.0,,46.0,62.333,16.14,1,70.0
+2026-12-16-İstanbul Veliefendi Hipodromu-7,2026-12-16,7,İstanbul Veliefendi Hipodromu,1400.0,ERKURT,HALİS KARATAŞ,ADNAN POLAT,60.0,4,28.333,,41.0,,27.333,34.333,21.09,3,79.0
+2026-12-16-İstanbul Veliefendi Hipodromu-7,2026-12-16,7,İstanbul Veliefendi Hipodromu,1400.0,FISTIK ÇAMI,ALİ YILDIZ,YILMAZ ÖZTAŞ,59.0,1,85.0,,82.0,,82.0,42.333,10.46,1,77.0
+2026-12-16-İstanbul Veliefendi Hipodromu-7,2026-12-16,7,İstanbul Veliefendi Hipodromu,1400.0,GÖREME BEYİ,AKIN SÖZEN,OKTAY DEMİR,61.0,11,0.0,0.0,0.0,,0.0,26.333,8.11,2,81.0
+2026-12-16-İstanbul Veliefendi Hipodromu-7,2026-12-16,7,İstanbul Veliefendi Hipodromu,1400.0,KIR PAPATYASI,ENES BOZDAĞ,ERGÜN USLU,52.0,10,,,,,,98.333,3.67,0,63.0
+2026-12-16-İstanbul Veliefendi Hipodromu-7,2026-12-16,7,İstanbul Veliefendi Hipodromu,1400.0,SÜKANBEY,MÜSLÜM ÇELİK,MAHMUT PEKİN,55.5,6,0.0,,,,0.0,70.333,3.33,1,70.0
+2026-12-16-İstanbul Veliefendi Hipodromu-7,2026-12-16,7,İstanbul Veliefendi Hipodromu,1400.0,TOZYUTTURAN,AYHAN KURŞUN,GÖKMEN GÖKÇE,61.0,5,40.0,28.0,,,28.0,26.333,9.6,1,81.0
+2026-12-16-İstanbul Veliefendi Hipodromu-7,2026-12-16,7,İstanbul Veliefendi Hipodromu,1400.0,ZEMBEREK,ADEM ASLAN,YASİN DEMİRKIRAN,52.0,8,10.0,,0.0,,,98.333,9.77,1,61.0
+2026-12-16-İstanbul Veliefendi Hipodromu-7,2026-12-16,7,İstanbul Veliefendi Hipodromu,1400.0,ŞAH DRAGON,ERAY ÇİZİK,ÖMER AHMET ALAKUŞTEKİN,63.0,12,0.0,,0.0,,,10.333,1.31,1,83.0
+2026-12-16-İstanbul Veliefendi Hipodromu-8,2026-12-16,8,İstanbul Veliefendi Hipodromu,2000.0,AĞA TALİP,HALİT GÖKÇE,RANA SUNA,57.5,10,25.0,0.0,0.0,,0.0,57.333,12.23,3,90.0
+2026-12-16-İstanbul Veliefendi Hipodromu-8,2026-12-16,8,İstanbul Veliefendi Hipodromu,2000.0,BAKA BABA,BERKAY BÜLBÜL,MEHMET EMİN AVCI,62.5,2,25.0,28.0,28.0,,14.0,17.333,18.3,2,91.0
+2026-12-16-İstanbul Veliefendi Hipodromu-8,2026-12-16,8,İstanbul Veliefendi Hipodromu,2000.0,CEBEBEY,HÜSEYİN TURAN,HALİS YILDIZ,57.5,12,,,,,,57.333,2.83,0,85.0
+2026-12-16-İstanbul Veliefendi Hipodromu-8,2026-12-16,8,İstanbul Veliefendi Hipodromu,2000.0,DAMLA SUYU,MUSTAFA TEKPETEK,GÜVEN GÖKÇE,59.5,9,40.0,,28.0,,28.0,41.333,1.14,1,49.0
+2026-12-16-İstanbul Veliefendi Hipodromu-8,2026-12-16,8,İstanbul Veliefendi Hipodromu,2000.0,GÖKSAGUN,UĞUR LEVENT,GÖKMEN GÖKÇE,57.5,4,,,,,,57.333,0.67,0,40.0
+2026-12-16-İstanbul Veliefendi Hipodromu-8,2026-12-16,8,İstanbul Veliefendi Hipodromu,2000.0,KALEM KIRAN,MAHMUT BAĞ,SEDAT ÇİFTÇİ,60.5,3,,,,,,33.333,2.7,0,46.0
+2026-12-16-İstanbul Veliefendi Hipodromu-8,2026-12-16,8,İstanbul Veliefendi Hipodromu,2000.0,KORKUTELİ BEYİ,MERT UYAR,MİRAÇ İPEK,59.5,6,17.5,0.0,0.0,,5.0,41.333,9.83,2,76.0
+2026-12-16-İstanbul Veliefendi Hipodromu-8,2026-12-16,8,İstanbul Veliefendi Hipodromu,2000.0,THOTH,ERAY KARAGÖZ,OSMAN ALTUNTAŞ,54.5,11,,,,,,81.333,0.41,0,36.0
+2026-12-16-İstanbul Veliefendi Hipodromu-8,2026-12-16,8,İstanbul Veliefendi Hipodromu,2000.0,TILISIM,METE GÖL,ÖMER GÜNELİ,62.5,7,77.5,,82.0,82.0,,17.333,8.06,2,78.0
+2026-12-16-İstanbul Veliefendi Hipodromu-8,2026-12-16,8,İstanbul Veliefendi Hipodromu,2000.0,TUTKUNLAR,ENES ATLAMAZ,CEMİL TURAN,57.5,5,,,,,,57.333,32.41,0,62.0
+2026-12-16-İstanbul Veliefendi Hipodromu-8,2026-12-16,8,İstanbul Veliefendi Hipodromu,2000.0,İNZİBAT,ZÜLFÜKAR AYDOĞDİ,ZÜLFÜKAR GÜNELİ,54.5,8,0.0,0.0,0.0,,0.0,81.333,5.66,1,51.0
+2026-12-16-İstanbul Veliefendi Hipodromu-8,2026-12-16,8,İstanbul Veliefendi Hipodromu,2000.0,ŞAFAK BEY,KEREM CAN ABİŞ,BEYDA TANRIKULU,57.5,1,20.0,,28.0,,,57.333,5.75,2,74.0
+2026-12-16-İstanbul Veliefendi Hipodromu-9,2026-12-16,9,İstanbul Veliefendi Hipodromu,1500.0,AKÇAALİ,VEDAT ABİŞ,MİRAÇ İPEK,60.0,5,,,,,,20.462,26.31,0,34.0
+2026-12-16-İstanbul Veliefendi Hipodromu-9,2026-12-16,9,İstanbul Veliefendi Hipodromu,1500.0,ASLAN ARAS,RECEP KETME,NEJMİ GÜNDÜZ,54.0,2,25.0,,10.0,,,68.462,4.37,1,30.0
+2026-12-16-İstanbul Veliefendi Hipodromu-9,2026-12-16,9,İstanbul Veliefendi Hipodromu,1500.0,BİGASİ,ADEM ASLAN,MURAT AKKILIÇ,60.0,4,,,,,,20.462,28.1,0,34.0
+2026-12-16-İstanbul Veliefendi Hipodromu-9,2026-12-16,9,İstanbul Veliefendi Hipodromu,1500.0,ECVET,BERKAY BÜLBÜL,KAAN GÜNEŞ,53.0,7,,,,,,76.462,1.71,0,15.0
+2026-12-16-İstanbul Veliefendi Hipodromu-9,2026-12-16,9,İstanbul Veliefendi Hipodromu,1500.0,EDİ,BURAK AKÇAY,SEZEN GÜNAYDIN,55.0,6,,,,,,60.462,1.45,0,0.0
+2026-12-16-İstanbul Veliefendi Hipodromu-9,2026-12-16,9,İstanbul Veliefendi Hipodromu,1500.0,HAMZA KIZI,YİĞİTCAN GÖKÇE,KEMAL ALTIN,56.0,3,,,,,,52.462,4.16,0,29.0
+2026-12-16-İstanbul Veliefendi Hipodromu-9,2026-12-16,9,İstanbul Veliefendi Hipodromu,1500.0,KARANLIK,ONUR YILDIZ,BARIŞ ÇAPKIN,59.0,10,0.0,,,,0.0,28.462,0.91,1,32.0
+2026-12-16-İstanbul Veliefendi Hipodromu-9,2026-12-16,9,İstanbul Veliefendi Hipodromu,1500.0,KAYZE,AKIN SÖZEN,HAKAN ACAR,57.0,1,,,,,,44.462,12.81,0,17.0
+2026-12-16-İstanbul Veliefendi Hipodromu-9,2026-12-16,9,İstanbul Veliefendi Hipodromu,1500.0,MAVİ KENT,MÜSLÜM ÇELİK,SEDAT ÇİFTÇİ,57.0,8,,,,,,44.462,3.11,0,27.0
+2026-12-16-İstanbul Veliefendi Hipodromu-9,2026-12-16,9,İstanbul Veliefendi Hipodromu,1500.0,NAİFSEDA,GÖRKEM ÖZÇELİK,MURAT AKKILIÇ,55.0,13,,,,,,60.462,1.39,0,18.0
+2026-12-16-İstanbul Veliefendi Hipodromu-9,2026-12-16,9,İstanbul Veliefendi Hipodromu,1500.0,NESLİHAN HATUN,GÖKHAN BEKTAŞ,SEZEN GÜNAYDIN,55.0,9,25.0,,,,10.0,60.462,0.26,1,11.0
+2026-12-16-İstanbul Veliefendi Hipodromu-9,2026-12-16,9,İstanbul Veliefendi Hipodromu,1500.0,RÜZGARSELİ,MAHMUT BAĞ,SEDAT ÇİFTÇİ,54.0,12,,,,,,68.462,0.31,0,9.0
+2026-12-16-İstanbul Veliefendi Hipodromu-9,2026-12-16,9,İstanbul Veliefendi Hipodromu,1500.0,UFUKTEPE,ERAY ÇİZİK,CUMA GÜNEŞ,57.0,11,,,,,,44.462,15.11,0,32.0
+2026-12-16-Şanlıurfa Hipodromu-1,2026-12-16,1,Şanlıurfa Hipodromu,1200.0,BALİ GIRL,FERİT YARDIMCI,ZEKERİYA AKDEMİR,57.0,2,,,,,,51.455,30.53,0,0.0
+2026-12-16-Şanlıurfa Hipodromu-1,2026-12-16,1,Şanlıurfa Hipodromu,1200.0,CEYLAN,MEHMET DOĞAN,MEHMET DEMİROL,57.0,5,12.5,,0.0,,,51.455,3.62,2,24.0
+2026-12-16-Şanlıurfa Hipodromu-1,2026-12-16,1,Şanlıurfa Hipodromu,1200.0,EMAN DILO,YUSUF CENGİZ,MEHMET HANİFİ ELĞAÇ,57.0,9,,,,,,51.455,5.53,0,8.0
+2026-12-16-Şanlıurfa Hipodromu-1,2026-12-16,1,Şanlıurfa Hipodromu,1200.0,KING WOMAN,MEHMET ŞAKİR,SAMET AKYAVUZ,55.0,8,,,,,,67.455,1.48,0,7.0
+2026-12-16-Şanlıurfa Hipodromu-1,2026-12-16,1,Şanlıurfa Hipodromu,1200.0,LADY ALİS,AZİZ AKDEMİR,RECEP BECENE,57.0,1,10.0,,0.0,,,51.455,9.68,1,20.0
+2026-12-16-Şanlıurfa Hipodromu-1,2026-12-16,1,Şanlıurfa Hipodromu,1200.0,LADY SCAR,MUSTAFA IŞIK,MEHRİBAN ÇİÇEK,57.0,10,,,,,,51.455,0.56,0,0.0
+2026-12-16-Şanlıurfa Hipodromu-1,2026-12-16,1,Şanlıurfa Hipodromu,1200.0,MONICA SULTAN,İSA KATAR,ZEKERİYA AKDEMİR,59.0,7,40.0,,46.0,,28.0,35.455,10.91,2,23.0
+2026-12-16-Şanlıurfa Hipodromu-1,2026-12-16,1,Şanlıurfa Hipodromu,1200.0,NEBULA STAR,SAMİ KAPLAN,KADİR TAŞDEMİR,59.0,6,20.0,,14.0,,,35.455,18.2,2,29.0
+2026-12-16-Şanlıurfa Hipodromu-1,2026-12-16,1,Şanlıurfa Hipodromu,1200.0,PRINCESS AZRA,ABDULLAH ÇANKAYA,YELİZ BAYSAL,57.0,11,32.5,,23.0,,,51.455,4.61,2,23.0
+2026-12-16-Şanlıurfa Hipodromu-1,2026-12-16,1,Şanlıurfa Hipodromu,1200.0,RISING DANCE,MEHMET EMİN DOĞAN,ELİF AÇMAZ,57.0,4,,,,,,51.455,6.55,0,0.0
+2026-12-16-Şanlıurfa Hipodromu-1,2026-12-16,1,Şanlıurfa Hipodromu,1200.0,VESPERLUNA,İSA AKYAVUZ,MEHMET GÜNDÜZ,57.0,3,,,,,,51.455,8.32,0,15.0
+2026-12-16-Şanlıurfa Hipodromu-2,2026-12-16,2,Şanlıurfa Hipodromu,2100.0,CEKU BALIM,ÖZGÜR ORDU,CENGİZ SUBAY,60.5,6,35.0,64.0,,,,51.143,11.56,2,73.0
+2026-12-16-Şanlıurfa Hipodromu-2,2026-12-16,2,Şanlıurfa Hipodromu,2100.0,FOTOROMAN,MEHMET TAHA COŞKUN,SÜLEYMAN KARAKEÇİLİ,56.5,5,,,,,,83.143,13.74,0,70.0
+2026-12-16-Şanlıurfa Hipodromu-2,2026-12-16,2,Şanlıurfa Hipodromu,2100.0,GECE IŞIĞI,DOĞUKAN KONUK,SÜLEYMAN KARAKEÇİLİ,62.5,3,0.0,,0.0,,,35.143,3.43,1,54.0
+2026-12-16-Şanlıurfa Hipodromu-2,2026-12-16,2,Şanlıurfa Hipodromu,2100.0,KARAŞİMŞEK,TAMER BALİ,MEHMET KAYA,62.5,4,31.667,82.0,82.0,,82.0,35.143,42.45,3,73.0
+2026-12-16-Şanlıurfa Hipodromu-2,2026-12-16,2,Şanlıurfa Hipodromu,2100.0,SADIKEFE,İLKER AKIN,ZEKERİYA AKDEMİR,59.5,7,56.667,82.0,41.0,,82.0,59.143,18.16,3,48.0
+2026-12-16-Şanlıurfa Hipodromu-2,2026-12-16,2,Şanlıurfa Hipodromu,2100.0,SON AKTAŞ,CANER YILDIRIM,MEHMET KAYA,62.5,1,26.667,10.0,,10.0,18.667,35.143,3.61,3,44.0
+2026-12-16-Şanlıurfa Hipodromu-2,2026-12-16,2,Şanlıurfa Hipodromu,2100.0,TAYKUTBEY,MURAT AKDAĞ,ELİF AÇMAZ,60.5,2,0.0,,,,0.0,51.143,7.05,1,47.0
+2026-12-16-Şanlıurfa Hipodromu-3,2026-12-16,3,Şanlıurfa Hipodromu,1200.0,AGRESİF LADY,NECMİ ALTIN,AHMET AKBABA,57.0,7,20.0,,14.0,,14.0,48.545,8.46,2,22.0
+2026-12-16-Şanlıurfa Hipodromu-3,2026-12-16,3,Şanlıurfa Hipodromu,1200.0,ATTACK GIRL,İSA KATAR,ELİF AÇMAZ,57.0,10,,,,,,48.545,4.21,0,23.0
+2026-12-16-Şanlıurfa Hipodromu-3,2026-12-16,3,Şanlıurfa Hipodromu,1200.0,BROOS WIN,İSA AKYAVUZ,ELİF AÇMAZ,57.0,8,,,,,,48.545,16.96,0,22.0
+2026-12-16-Şanlıurfa Hipodromu-3,2026-12-16,3,Şanlıurfa Hipodromu,1200.0,DARKNESS GIRL,MEHMET ŞAKİR,OSMAN DEMİR,55.0,2,,,,,,64.545,26.03,0,0.0
+2026-12-16-Şanlıurfa Hipodromu-3,2026-12-16,3,Şanlıurfa Hipodromu,1200.0,MONSTERA,ABDULLAH ÇANKAYA,MEHMET ASLAN,57.0,9,,,,,,48.545,1.33,0,7.0
+2026-12-16-Şanlıurfa Hipodromu-3,2026-12-16,3,Şanlıurfa Hipodromu,1200.0,MOONFLARE,MEHMET DOĞAN,OSMAN DEMİR,57.0,11,,,,,,48.545,1.45,0,0.0
+2026-12-16-Şanlıurfa Hipodromu-3,2026-12-16,3,Şanlıurfa Hipodromu,1200.0,MY MIRAGE,AZİZ AKDEMİR,ZEKERİYA AKDEMİR,57.0,4,,,,,,48.545,15.96,0,23.0
+2026-12-16-Şanlıurfa Hipodromu-3,2026-12-16,3,Şanlıurfa Hipodromu,1200.0,PEARL GRAIN,YUNUS ÇELİKBAŞ,MEHMET ASLAN,57.0,6,12.5,5.0,5.0,,10.0,48.545,2.46,2,20.0
+2026-12-16-Şanlıurfa Hipodromu-3,2026-12-16,3,Şanlıurfa Hipodromu,1200.0,PORSHIA,YUSUF CENGİZ,ELİF AÇMAZ,57.0,1,,,,,,48.545,9.89,0,0.0
+2026-12-16-Şanlıurfa Hipodromu-3,2026-12-16,3,Şanlıurfa Hipodromu,1200.0,QUEEN LAGERTHA,REMZİ DOĞAN,ŞEREF OLĞAÇ,57.0,5,55.0,46.0,46.0,46.0,46.0,48.545,5.67,1,16.0
+2026-12-16-Şanlıurfa Hipodromu-3,2026-12-16,3,Şanlıurfa Hipodromu,1200.0,ŞAKRAK,FERİT YARDIMCI,YUSUF UÇAR,57.0,3,,,,,,48.545,7.58,0,0.0
+2026-12-16-Şanlıurfa Hipodromu-4,2026-12-16,4,Şanlıurfa Hipodromu,1300.0,AYSEL HANIM,ÖZGÜR ORDU,EKREM YARDIMCI,54.0,10,0.0,0.0,0.0,,,60.286,0.53,1,42.0
+2026-12-16-Şanlıurfa Hipodromu-4,2026-12-16,4,Şanlıurfa Hipodromu,1300.0,BALLIBİKE,NECMİ ALTIN,ALİ ŞEKER,58.0,5,,,,,,28.286,13.3,0,50.0
+2026-12-16-Şanlıurfa Hipodromu-4,2026-12-16,4,Şanlıurfa Hipodromu,1300.0,ELİFİN IŞIĞI,ABDULLAH ÇANKAYA,EYYÜP YARDIMCI,56.5,11,92.5,,91.0,,,40.286,11.44,2,47.0
+2026-12-16-Şanlıurfa Hipodromu-4,2026-12-16,4,Şanlıurfa Hipodromu,1300.0,FİRİYOZA,AZİZ AKDEMİR,CENGİZ SUBAY,54.5,9,40.0,,28.0,28.0,,56.286,3.9,1,43.0
+2026-12-16-Şanlıurfa Hipodromu-4,2026-12-16,4,Şanlıurfa Hipodromu,1300.0,GÜNÇİÇEK,SAMİ KAPLAN,BAHATTİN DEMİRKAPU,53.5,13,0.0,0.0,0.0,,0.0,64.286,3.08,2,41.0
+2026-12-16-Şanlıurfa Hipodromu-4,2026-12-16,4,Şanlıurfa Hipodromu,1300.0,KALBİN,İLKER AKIN,HASAN TEKİNALP,52.0,14,,,,,,76.286,6.73,0,31.0
+2026-12-16-Şanlıurfa Hipodromu-4,2026-12-16,4,Şanlıurfa Hipodromu,1300.0,KAZAN GİRİL,YUSUF CENGİZ,BÜNYAMİN CENGİZ,56.0,8,85.0,,82.0,,,44.286,7.42,2,46.0
+2026-12-16-Şanlıurfa Hipodromu-4,2026-12-16,4,Şanlıurfa Hipodromu,1300.0,PİRNAZIN KIZI,İSA AKYAVUZ,OSMAN DEMİR,59.5,2,,,,,,16.286,14.8,0,53.0
+2026-12-16-Şanlıurfa Hipodromu-4,2026-12-16,4,Şanlıurfa Hipodromu,1300.0,RAHİME ABLA,İSA KATAR,SÜLEYMAN KARAKEÇİLİ,55.5,1,47.5,,41.0,,,48.286,3.84,2,45.0
+2026-12-16-Şanlıurfa Hipodromu-4,2026-12-16,4,Şanlıurfa Hipodromu,1300.0,SEDERİ GÜZELİ,EMRE AKKILIÇ,CENGİZ SUBAY,55.0,3,47.5,,10.0,,,52.286,3.14,2,44.0
+2026-12-16-Şanlıurfa Hipodromu-4,2026-12-16,4,Şanlıurfa Hipodromu,1300.0,SON KRALİÇE,ÇETİN CANPOLAT,RECEP BECENE,53.0,7,77.5,,100.0,,,68.286,0.63,2,41.0
+2026-12-16-Şanlıurfa Hipodromu-4,2026-12-16,4,Şanlıurfa Hipodromu,1300.0,ZENGHAT,FERİT YARDIMCI,SALİH BECENE,58.5,6,70.0,64.0,64.0,,64.0,24.286,23.13,1,51.0
+2026-12-16-Şanlıurfa Hipodromu-4,2026-12-16,4,Şanlıurfa Hipodromu,1300.0,ÇEŞNİGİR,MEHMET EMİN DOĞAN,SALİH BECENE,54.5,12,,,,,,56.286,2.06,0,43.0
+2026-12-16-Şanlıurfa Hipodromu-4,2026-12-16,4,Şanlıurfa Hipodromu,1300.0,İLKBAHAR KIZI,MURAT AKDAĞ,İBRAHİM ATMACA,53.5,4,62.5,100.0,55.0,,55.0,64.286,6.0,2,47.0
+2026-12-16-Şanlıurfa Hipodromu-5,2026-12-16,5,Şanlıurfa Hipodromu,1700.0,BAY UTKU,FERİT YARDIMCI,HALİL TÜRKMAN,63.0,11,,,,,,13.2,6.35,0,45.0
+2026-12-16-Şanlıurfa Hipodromu-5,2026-12-16,5,Şanlıurfa Hipodromu,1700.0,BOLGA,İLKER AKIN,RECEP BECENE,55.0,14,,,,,,77.2,1.58,0,38.0
+2026-12-16-Şanlıurfa Hipodromu-5,2026-12-16,5,Şanlıurfa Hipodromu,1700.0,DODOKAN,MEHMET EMİN DOĞAN,ELİF AÇMAZ,60.5,15,0.0,,,,,33.2,1.78,1,43.0
+2026-12-16-Şanlıurfa Hipodromu-5,2026-12-16,5,Şanlıurfa Hipodromu,1700.0,GEZGİNÇ BEY,AZİZ AKDEMİR,SÜLEYMAN KARAKEÇİLİ,60.5,9,,,,,,33.2,9.41,0,43.0
+2026-12-16-Şanlıurfa Hipodromu-5,2026-12-16,5,Şanlıurfa Hipodromu,1700.0,GÜLLÜ BAHÇE,İSA KATAR,RESUL KAYA,54.5,8,70.0,,64.0,64.0,64.0,81.2,1.18,1,31.0
+2026-12-16-Şanlıurfa Hipodromu-5,2026-12-16,5,Şanlıurfa Hipodromu,1700.0,KARA MAHO,MEHMET DOĞAN,MEHMET KAYA,58.0,13,0.0,,,,,53.2,2.72,1,38.0
+2026-12-16-Şanlıurfa Hipodromu-5,2026-12-16,5,Şanlıurfa Hipodromu,1700.0,KRAL AHMET,ABDULLAH ÇANKAYA,YELİZ BAYSAL,59.0,12,18.333,46.0,15.333,,15.333,45.2,7.33,3,37.0
+2026-12-16-Şanlıurfa Hipodromu-5,2026-12-16,5,Şanlıurfa Hipodromu,1700.0,KRALİÇE SEZİN,MUSTAFA IŞIK,EMRAH ÇİZİK,58.5,10,,,,,,49.2,1.94,0,39.0
+2026-12-16-Şanlıurfa Hipodromu-5,2026-12-16,5,Şanlıurfa Hipodromu,1700.0,KRALİÇEANNA,MURAT AKDAĞ,HASAN TEKİNALP,54.0,5,13.333,0.0,9.333,,,85.2,0.69,3,34.0
+2026-12-16-Şanlıurfa Hipodromu-5,2026-12-16,5,Şanlıurfa Hipodromu,1700.0,MANGA PARBAT,İSA AKYAVUZ,RECEP BECENE,59.0,1,0.0,,,,,45.2,47.58,1,40.0
+2026-12-16-Şanlıurfa Hipodromu-5,2026-12-16,5,Şanlıurfa Hipodromu,1700.0,NANDAR,SAMİ KAPLAN,RESUL KAYA,55.0,7,,,,,,77.2,1.11,0,32.0
+2026-12-16-Şanlıurfa Hipodromu-5,2026-12-16,5,Şanlıurfa Hipodromu,1700.0,PINAR RÜZGARI,YUNUS ÇELİKBAŞ,CENGİZ SUBAY,63.0,2,62.5,55.0,64.0,,64.0,13.2,5.27,2,45.0
+2026-12-16-Şanlıurfa Hipodromu-5,2026-12-16,5,Şanlıurfa Hipodromu,1700.0,SULTAN FERMANI,NECMİ ALTIN,MEHMET DEMİROL,55.0,6,,,,,,77.2,0.86,0,32.0
+2026-12-16-Şanlıurfa Hipodromu-5,2026-12-16,5,Şanlıurfa Hipodromu,1700.0,TURBO BEYİ,REMZİ DOĞAN,MEHMET KAYA,61.0,4,25.0,10.0,10.0,,10.0,29.2,8.39,2,44.0
+2026-12-16-Şanlıurfa Hipodromu-5,2026-12-16,5,Şanlıurfa Hipodromu,1700.0,ÇERMİKŞAH,YUSUF CENGİZ,KADİR TAŞDEMİR,60.0,3,55.0,46.0,,46.0,46.0,37.2,3.79,1,42.0
+2026-12-16-Şanlıurfa Hipodromu-6,2026-12-16,6,Şanlıurfa Hipodromu,1200.0,AMALASUNTA,AZİZ AKDEMİR,ELİF AÇMAZ,60.0,5,,,,,,28.909,17.78,0,29.0
+2026-12-16-Şanlıurfa Hipodromu-6,2026-12-16,6,Şanlıurfa Hipodromu,1200.0,ARES GOLD,ABDULLAH ÇANKAYA,MEHMET KAYA,57.0,11,,,,,,52.909,4.93,0,16.0
+2026-12-16-Şanlıurfa Hipodromu-6,2026-12-16,6,Şanlıurfa Hipodromu,1200.0,KRALİÇE MATRA,YUNUS ÇELİKBAŞ,ZEKERİYA AKDEMİR,57.0,2,,,,,,52.909,21.66,0,0.0
+2026-12-16-Şanlıurfa Hipodromu-6,2026-12-16,6,Şanlıurfa Hipodromu,1200.0,MI OJOS OLIVA,İSA KATAR,RESUL KAYA,57.0,1,,,,,,52.909,12.78,0,23.0
+2026-12-16-Şanlıurfa Hipodromu-6,2026-12-16,6,Şanlıurfa Hipodromu,1200.0,MYSARIA,NECMİ ALTIN,RECEP BECENE,57.0,9,,,,,,52.909,3.84,0,15.0
+2026-12-16-Şanlıurfa Hipodromu-6,2026-12-16,6,Şanlıurfa Hipodromu,1200.0,QOUNTM CAT,MEHMET DOĞAN,EKREM YARDIMCI,57.0,4,32.5,,19.0,,,52.909,0.92,2,13.0
+2026-12-16-Şanlıurfa Hipodromu-6,2026-12-16,6,Şanlıurfa Hipodromu,1200.0,SUFERING,İSA AKYAVUZ,SAMET AKYAVUZ,60.0,6,55.0,,46.0,,46.0,28.909,18.44,1,30.0
+2026-12-16-Şanlıurfa Hipodromu-6,2026-12-16,6,Şanlıurfa Hipodromu,1200.0,THE BIG RUNNER,FERİT YARDIMCI,SÜLEYMAN KARAKEÇİLİ,57.0,3,,,,,,52.909,15.06,0,27.0
+2026-12-16-Şanlıurfa Hipodromu-6,2026-12-16,6,Şanlıurfa Hipodromu,1200.0,WALLEY OF DAWN,MEHMET ŞAKİR,OSMAN DEMİR,55.0,8,0.0,0.0,0.0,,0.0,68.909,2.0,1,15.0
+2026-12-16-Şanlıurfa Hipodromu-6,2026-12-16,6,Şanlıurfa Hipodromu,1200.0,WIT FOCAL,SAMİ KAPLAN,BAHATTİN DEMİRKAPU,57.0,7,,,,,,52.909,1.75,0,0.0
+2026-12-16-Şanlıurfa Hipodromu-6,2026-12-16,6,Şanlıurfa Hipodromu,1200.0,ZİANADA,YUSUF CENGİZ,BAHATTİN DEMİRKAPU,57.0,10,,,,,,52.909,0.84,0,14.0
+2026-12-16-Şanlıurfa Hipodromu-7,2026-12-16,7,Şanlıurfa Hipodromu,1900.0,CANDIA,MURAT AKDAĞ,SÜLEYMAN KARAKEÇİLİ,52.0,8,0.0,,0.0,,,85.6,0.72,1,15.0
+2026-12-16-Şanlıurfa Hipodromu-7,2026-12-16,7,Şanlıurfa Hipodromu,1900.0,DREAM CHASER,FERİT YARDIMCI,SÜLEYMAN KARAKEÇİLİ,59.0,2,62.5,,46.0,,55.0,29.6,31.93,2,36.0
+2026-12-16-Şanlıurfa Hipodromu-7,2026-12-16,7,Şanlıurfa Hipodromu,1900.0,FEEL THE BEAT,YUSUF CENGİZ,ELİF AÇMAZ,62.5,7,,,,,,1.6,3.46,0,43.0
+2026-12-16-Şanlıurfa Hipodromu-7,2026-12-16,7,Şanlıurfa Hipodromu,1900.0,HELLO KUTTY,ÖZGÜR ORDU,ELİF AÇMAZ,53.5,6,0.0,,,,0.0,73.6,1.56,1,25.0
+2026-12-16-Şanlıurfa Hipodromu-7,2026-12-16,7,Şanlıurfa Hipodromu,1900.0,KIZIM RABİA,MEHMET DOĞAN,HALİL TÜRKMAN,58.0,10,0.0,,,,,37.6,4.39,1,34.0
+2026-12-16-Şanlıurfa Hipodromu-7,2026-12-16,7,Şanlıurfa Hipodromu,1900.0,LADY ATAŞ,SAMİ KAPLAN,KADİR TAŞDEMİR,56.0,5,0.0,,0.0,,,53.6,6.3,2,30.0
+2026-12-16-Şanlıurfa Hipodromu-7,2026-12-16,7,Şanlıurfa Hipodromu,1900.0,LUXUARY,ÇETİN CANPOLAT,İBRAHİM DEMİR,56.5,9,41.667,,36.667,82.0,,49.6,14.71,3,35.0
+2026-12-16-Şanlıurfa Hipodromu-7,2026-12-16,7,Şanlıurfa Hipodromu,1900.0,RONNIE,NECMİ ALTIN,ELİF AÇMAZ,53.5,3,0.0,,,,,73.6,4.31,1,25.0
+2026-12-16-Şanlıurfa Hipodromu-7,2026-12-16,7,Şanlıurfa Hipodromu,1900.0,ÜNLÜ EKİN,İSA AKYAVUZ,BEKİR ÜNLÜ,61.5,1,0.0,,,,,9.6,22.81,1,41.0
+2026-12-16-Şanlıurfa Hipodromu-7,2026-12-16,7,Şanlıurfa Hipodromu,1900.0,İSMERİA,İLKER AKIN,BEKİR ÜNLÜ,52.0,4,10.0,,0.0,,,85.6,9.81,1,22.0
+2026-12-16-Şanlıurfa Hipodromu-8,2026-12-16,8,Şanlıurfa Hipodromu,2000.0,BÖRÜTAY,YUSUF CENGİZ,EYYÜP YARDIMCI,62.5,7,85.0,82.0,,82.0,82.0,9.077,9.84,1,64.0
+2026-12-16-Şanlıurfa Hipodromu-8,2026-12-16,8,Şanlıurfa Hipodromu,2000.0,DEMİR ATLAS,MURAT AKDAĞ,BAHATTİN DEMİRKAPU,53.5,10,2.5,0.0,0.0,,0.0,81.077,1.01,4,46.0
+2026-12-16-Şanlıurfa Hipodromu-8,2026-12-16,8,Şanlıurfa Hipodromu,2000.0,EYBERK,ABDULLAH ÇANKAYA,ELİF AÇMAZ,58.0,4,23.333,0.0,0.0,,21.333,45.077,3.58,3,55.0
+2026-12-16-Şanlıurfa Hipodromu-8,2026-12-16,8,Şanlıurfa Hipodromu,2000.0,GÜNMETE,ÖZGÜR ORDU,İBRAHİM ATMACA,57.5,3,,,,,,49.077,0.52,0,54.0
+2026-12-16-Şanlıurfa Hipodromu-8,2026-12-16,8,Şanlıurfa Hipodromu,2000.0,HİVE SULTAN,İLKER AKIN,CENGİZ SUBAY,58.0,8,0.0,,,,,45.077,1.24,1,61.0
+2026-12-16-Şanlıurfa Hipodromu-8,2026-12-16,8,Şanlıurfa Hipodromu,2000.0,PERVARİ,İSA AKYAVUZ,MEHMET DEMİROL,54.5,1,40.0,,46.0,,28.0,73.077,22.63,2,48.0
+2026-12-16-Şanlıurfa Hipodromu-8,2026-12-16,8,Şanlıurfa Hipodromu,2000.0,POWER OF RED,SAMİ KAPLAN,RECEP BECENE,55.0,6,23.75,28.0,14.0,0.0,28.0,69.077,7.31,4,49.0
+2026-12-16-Şanlıurfa Hipodromu-8,2026-12-16,8,Şanlıurfa Hipodromu,2000.0,SANATKAR,MEHMET EMİN DOĞAN,YELİZ BAYSAL,60.0,5,,,,,,29.077,2.5,0,59.0
+2026-12-16-Şanlıurfa Hipodromu-8,2026-12-16,8,Şanlıurfa Hipodromu,2000.0,YAĞTU,AZİZ AKDEMİR,ELİF AÇMAZ,60.0,2,100.0,,100.0,,,29.077,11.28,1,59.0
+2026-12-16-Şanlıurfa Hipodromu-8,2026-12-16,8,Şanlıurfa Hipodromu,2000.0,YENAL,MEHMET ŞAKİR,EMRE KARATOPRAK,56.0,11,70.0,64.0,,,,61.077,0.9,1,55.0
+2026-12-16-Şanlıurfa Hipodromu-8,2026-12-16,8,Şanlıurfa Hipodromu,2000.0,ZIMBA GİBİ,FERİT YARDIMCI,SALİH BECENE,53.5,9,0.0,0.0,,,0.0,81.077,23.01,1,46.0
+2026-12-16-Şanlıurfa Hipodromu-8,2026-12-16,8,Şanlıurfa Hipodromu,2000.0,ÇILGIN HEME,YUNUS ÇELİKBAŞ,EYYÜP YARDIMCI,58.5,12,0.0,0.0,,,0.0,41.077,1.18,2,56.0
+2026-12-16-Şanlıurfa Hipodromu-8,2026-12-16,8,Şanlıurfa Hipodromu,2000.0,ÜNSALBEYİM,NECMİ ALTIN,YELİZ BAYSAL,59.0,13,,,,,,37.077,15.01,0,57.0
+2026-12-16-Şanlıurfa Hipodromu-9,2026-12-16,9,Şanlıurfa Hipodromu,1900.0,AEMOND,ÇETİN CANPOLAT,RECEP BECENE,53.0,7,56.667,64.0,82.0,64.0,64.0,86.235,5.57,3,40.0
+2026-12-16-Şanlıurfa Hipodromu-9,2026-12-16,9,Şanlıurfa Hipodromu,1900.0,BLACK BREEZE,İSA AKYAVUZ,SAMET AKYAVUZ,59.0,6,0.0,,,,,38.235,28.03,1,47.0
+2026-12-16-Şanlıurfa Hipodromu-9,2026-12-16,9,Şanlıurfa Hipodromu,1900.0,BY CURA,YUSUF CENGİZ,SALİH BECENE,60.0,1,55.0,,,,46.0,30.235,3.39,2,49.0
+2026-12-16-Şanlıurfa Hipodromu-9,2026-12-16,9,Şanlıurfa Hipodromu,1900.0,DESERT FEVER,TAMER BALİ,ELİF AÇMAZ,59.5,9,21.667,0.0,5.0,0.0,0.0,34.235,1.02,3,54.0
+2026-12-16-Şanlıurfa Hipodromu-9,2026-12-16,9,Şanlıurfa Hipodromu,1900.0,DOUBLE HEART,FERİT YARDIMCI,AHMET AKBABA,61.0,10,8.333,,3.333,,,22.235,5.65,3,51.0
+2026-12-16-Şanlıurfa Hipodromu-9,2026-12-16,9,Şanlıurfa Hipodromu,1900.0,EAGLE KHAN,MUSTAFA IŞIK,CENGİZ SUBAY,63.0,4,10.0,,,,,6.235,1.04,1,55.0
+2026-12-16-Şanlıurfa Hipodromu-9,2026-12-16,9,Şanlıurfa Hipodromu,1900.0,IRISH MILLIONS,REMZİ DOĞAN,EMRAH ÇİZİK,63.0,13,0.0,,0.0,,,6.235,1.4,3,55.0
+2026-12-16-Şanlıurfa Hipodromu-9,2026-12-16,9,Şanlıurfa Hipodromu,1900.0,KATANA BOY,YUNUS ÇELİKBAŞ,DİLBER DEMİRKAPU,55.5,17,27.5,46.0,46.0,,,66.235,4.6,2,40.0
+2026-12-16-Şanlıurfa Hipodromu-9,2026-12-16,9,Şanlıurfa Hipodromu,1900.0,KING BOREAS,AZİZ AKDEMİR,MEHMET KAYA,57.0,3,36.667,28.0,30.667,,30.667,54.235,8.88,3,46.0
+2026-12-16-Şanlıurfa Hipodromu-9,2026-12-16,9,Şanlıurfa Hipodromu,1900.0,KING GENARAL,İLKER AKIN,HASAN TEKİNALP,52.0,14,,,,,,94.235,1.33,0,30.0
+2026-12-16-Şanlıurfa Hipodromu-9,2026-12-16,9,Şanlıurfa Hipodromu,1900.0,PROMISE ME DELIGHT,CANER YILDIRIM,ELİF AÇMAZ,54.0,16,12.5,,0.0,,5.0,78.235,1.08,2,37.0
+2026-12-16-Şanlıurfa Hipodromu-9,2026-12-16,9,Şanlıurfa Hipodromu,1900.0,SEASMOKE,MEHMET ŞAKİR,AHMET AKBABA,55.0,12,,,,,,70.235,1.88,0,39.0
+2026-12-16-Şanlıurfa Hipodromu-9,2026-12-16,9,Şanlıurfa Hipodromu,1900.0,SERT RÜZGAR,MEHMET DOĞAN,MEHMET KAYA,55.5,8,0.0,0.0,0.0,,0.0,66.235,1.66,1,43.0
+2026-12-16-Şanlıurfa Hipodromu-9,2026-12-16,9,Şanlıurfa Hipodromu,1900.0,SUPER HAPPY,ABDULLAH ÇANKAYA,MEHMET KAYA,63.0,11,,,,,,6.235,9.06,0,55.0
+2026-12-16-Şanlıurfa Hipodromu-9,2026-12-16,9,Şanlıurfa Hipodromu,1900.0,THE SNAKE PIT,NECMİ ALTIN,RECEP BECENE,56.0,5,50.0,,0.0,,,62.235,13.24,2,41.0
+2026-12-16-Şanlıurfa Hipodromu-9,2026-12-16,9,Şanlıurfa Hipodromu,1900.0,ZAEDNO,İSA KATAR,İBRAHİM DEMİR,57.5,2,6.667,,0.0,0.0,0.0,50.235,11.54,3,47.0
+2026-12-16-Şanlıurfa Hipodromu-9,2026-12-16,9,Şanlıurfa Hipodromu,1900.0,ÜÇ MATRA,SAMİ KAPLAN,BAHATTİN DEMİRKAPU,54.0,15,0.0,,,,0.0,78.235,0.63,3,37.0
