@@ -1,10 +1,10 @@
 {
   "status": "usable",
-  "rows": 7619,
-  "races": 1299,
-  "winners": 746,
+  "rows": 7992,
+  "races": 1346,
+  "winners": 780,
   "date_min": "2026-08-22",
-  "date_max": "2026-12-28",
+  "date_max": "2026-12-30",
   "feature_missing_rate": {
     "race_id": 0.0,
     "race_date": 0.0,
@@ -16,15 +16,15 @@
     "trainer": 0.0,
     "weight": 0.0,
     "finish_position": 0.0,
-    "recent_form": 0.5093,
-    "track_form": 0.706,
-    "distance_form": 0.6339,
-    "jockey_form": 0.8689,
-    "trainer_form": 0.6456,
+    "recent_form": 0.4914,
+    "track_form": 0.6877,
+    "distance_form": 0.6187,
+    "jockey_form": 0.8634,
+    "trainer_form": 0.6291,
     "weight_score": 0.0,
-    "agf_score": 0.0434,
+    "agf_score": 0.0423,
     "history_count": 0.0,
-    "hp": 0.0291
+    "hp": 0.0288
   },
   "warnings": []
 }
